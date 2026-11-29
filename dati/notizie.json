@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T13:55:15+00:00",
+ "aggiornato": "2026-11-29T22:57:36+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -119,6 +119,15 @@
    "id": "fine-openai-o3"
   },
   {
+   "tag": "ok",
+   "tagT": "Prezzo giu'",
+   "data": "2026-11-29",
+   "titolo": "MiniMax M3.1 Flash: il prezzo in entrata scende del 50%",
+   "testo": "Da $0,15 a $0,075 per milione di token in entrata.",
+   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
+   "id": "prezzo-minimax-minimax-m3-1-flashprompt"
+  },
+  {
    "tag": "warn",
    "tagT": "Prezzo su'",
    "data": "2026-11-29",
@@ -126,15 +135,6 @@
    "testo": "Da $0,24 a $0,253 per milione di token in entrata.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo sale: vale la pena rifare due conti.",
    "id": "prezzo-moonshotai-kimi-k3-1-proprompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-11-28",
-   "titolo": "MiniMax M3.1 Flash: il prezzo in entrata scende del 50%",
-   "testo": "Da $0,15 a $0,075 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-minimax-minimax-m3-1-flashprompt"
   },
   {
    "tag": "ok",
