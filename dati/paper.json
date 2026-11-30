@@ -1,6 +1,55 @@
 {
- "aggiornato": "2026-11-29T22:57:36+00:00",
+ "aggiornato": "2026-11-30T03:58:52+00:00",
  "paper": [
+  {
+   "titolo": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
+   "data": "2026-11-26",
+   "url": "http://arxiv.org/abs/2611.36044v1",
+   "id": "2611.36044v1",
+   "sommario": "Causal attention must prevent future tokens from influencing earlier predictions, including during parallel training and prompt prefill. Its cost grows quadratically with sequence length, making lower-precision arithmetic an attractive way to accelerate these computations. MXFP8 "
+  },
+  {
+   "titolo": "TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design",
+   "data": "2026-11-26",
+   "url": "http://arxiv.org/abs/2611.35704v1",
+   "id": "2611.35704v1",
+   "sommario": "Evaluating large language model (LLM) serving policies and emerging hardware architectures directly on physical multi-node clusters is slow and prohibitively expensive. Simulation provides a fast alternative, yet existing simulators largely target single-node execution with flat "
+  },
+  {
+   "titolo": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+   "data": "2026-11-26",
+   "url": "http://arxiv.org/abs/2611.35587v1",
+   "id": "2611.35587v1",
+   "sommario": "Tree speculative decoding verifies many draft branches in one target call, but common implementations assume dynamic query shapes and direct control over the KV cache. Static-graph NPUs offer neither: each compiled graph fixes its query length, and the runtime owns the physical K"
+  },
+  {
+   "titolo": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+   "data": "2026-11-26",
+   "url": "http://arxiv.org/abs/2611.35534v1",
+   "id": "2611.35534v1",
+   "sommario": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at ever"
+  },
+  {
+   "titolo": "ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion",
+   "data": "2026-11-25",
+   "url": "http://arxiv.org/abs/2611.35314v1",
+   "id": "2611.35314v1",
+   "sommario": "In long-video generation, streaming video diffusion models spend up to 58% of denoising time attending to a key-value (KV) cache of past frames at every step. Keeping both the cache and the attention computation in 4-bit precision would save substantial memory and time, yet exist"
+  },
+  {
+   "titolo": "UniCoRn: A Benchmark for Unified Compression and Reranking",
+   "data": "2026-11-25",
+   "url": "http://arxiv.org/abs/2611.35302v1",
+   "id": "2611.35302v1",
+   "sommario": "Reranking and context compression are complementary strategies for identifying relevant document context in retrieval-augmented generation. Despite recent methods that combine both, their joint evaluation remains limited. Existing benchmarks measure end-task accuracy in clean ret"
+  },
+  {
+   "titolo": "When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents",
+   "data": "2026-11-25",
+   "url": "http://arxiv.org/abs/2611.35172v1",
+   "id": "2611.35172v1",
+   "sommario": "Agents built on LLMs are becoming a major workload for inference-serving systems. Because a single attempt often fails, operators run many replicas of the same agent on each task. Each replica, however, is a stateful stream whose context grows over time. When many such streams sh"
+  },
   {
    "titolo": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
    "data": "2026-11-25",
@@ -32,58 +81,9 @@
   {
    "titolo": "TACC: Target-Aware Carrier Compression for Dense-Context Novel View Synthesis",
    "data": "2026-11-25",
-   "url": "http://arxiv.org/abs/2611.34476v1",
-   "id": "2611.34476v1",
+   "url": "http://arxiv.org/abs/2611.34476v2",
+   "id": "2611.34476v2",
    "sommario": "Recent feed-forward approaches mark a paradigm shift in novel view synthesis by eliminating the reliance on per-scene optimization, directly inferring 3D representations from input views. However, their reliance on global scene-token context incurs substantial memory and latency "
-  },
-  {
-   "titolo": "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems",
-   "data": "2026-11-25",
-   "url": "http://arxiv.org/abs/2611.34278v1",
-   "id": "2611.34278v1",
-   "sommario": "As large language models increasingly collaborate in heterogeneous multi-agent systems, latent communication has emerged as an efficient alternative to exchanging natural-language messages. By sharing internal representations, agents can avoid repeatedly processing the same conte"
-  },
-  {
-   "titolo": "TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech",
-   "data": "2026-11-25",
-   "url": "http://arxiv.org/abs/2611.34241v1",
-   "id": "2611.34241v1",
-   "sommario": "Autoregressive speech-token language models enable high-quality TTS but suffer from latency growth with sequence length, word omission or repetition without explicit alignment, and fidelity limits from discrete codebooks. We present TigerTTS, a production-grade LLM TTS system bui"
-  },
-  {
-   "titolo": "Letting Models Manage Their Own Context: Where We Stand",
-   "data": "2026-11-25",
-   "url": "http://arxiv.org/abs/2611.34147v1",
-   "id": "2611.34147v1",
-   "sommario": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, \\emph{model-driven} context management, in which the model itself decides when and what to compact through a"
-  },
-  {
-   "titolo": "VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates",
-   "data": "2026-11-25",
-   "url": "http://arxiv.org/abs/2611.33751v1",
-   "id": "2611.33751v1",
-   "sommario": "Multimodal large language models (MLLMs) have made substantial progress in visual reasoning, but extended generation over large visual contexts remains computationally expensive. During autoregressive decoding, visual attention is recomputed for every generated token, even when c"
-  },
-  {
-   "titolo": "State Space Attention: Learning Context-Dependent Memory Retention",
-   "data": "2026-11-25",
-   "url": "http://arxiv.org/abs/2611.33625v1",
-   "id": "2611.33625v1",
-   "sommario": "Standard attention's key-value cache grows linearly with context length. Bounding it raises the question of what a sequence model should retain for long-context reasoning. We argue this choice should be learned, and introduce State Space Attention (SSA), which learns to keep a bo"
-  },
-  {
-   "titolo": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving",
-   "data": "2026-11-24",
-   "url": "http://arxiv.org/abs/2611.32954v1",
-   "id": "2611.32954v1",
-   "sommario": "Large language model (LLM) serving engines offload the key/value (KV) cache from GPU memory to host DRAM and SSD so multi-turn and agent requests can reuse prompt prefixes. Capacity then limits service at two levels: external tiers govern prefix reuse before eviction, while the G"
-  },
-  {
-   "titolo": "Bathys: Advancing Deep Search Agents",
-   "data": "2026-11-24",
-   "url": "http://arxiv.org/abs/2611.32660v1",
-   "id": "2611.32660v1",
-   "sommario": "Deep search is a critical capability for agents tackling complex, open-ended tasks, where solving a problem requires iterative information gathering, query reformulation, and evidence-based verification rather than a single retrieval step. To address these requirements, we presen"
   }
  ]
 }
