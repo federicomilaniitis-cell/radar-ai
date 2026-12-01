@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-11-30T16:28:50+00:00",
+ "aggiornato": "2026-12-01T07:27:50+00:00",
  "paper": [
   {
-   "titolo": "Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation",
-   "data": "2026-11-27",
-   "url": "http://arxiv.org/abs/2611.37541v1",
-   "id": "2611.37541v1",
-   "sommario": "Collaborative Forcing is a training-free framework that coordinates a smaller Draft and a larger Target for autoregressive video generation. RankPulse detects relative drops in the effective rank of Draft features and schedules later Target bursts within a fixed budget. StateBrid"
+   "titolo": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.41446v1",
+   "id": "2611.41446v1",
+   "sommario": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries "
   },
   {
-   "titolo": "Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning",
-   "data": "2026-11-27",
-   "url": "http://arxiv.org/abs/2611.37419v1",
-   "id": "2611.37419v1",
-   "sommario": "Visual tokens dominate the KV cache of Video-LLMs, making their pruning a common efficiency strategy whose validity is typically established by showing that task accuracy is preserved. A flat accuracy curve does not imply preserved behaviour: across twelve pruning configurations "
+   "titolo": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.41395v1",
+   "id": "2611.41395v1",
+   "sommario": "Documents, codebases and agent histories are read long before their questions arrive and are then queried many times. Their memory may serve any later question. Compressing the KV cache before the questions keeps this memory small but loses the evidence. Storing the full cache ke"
   },
   {
-   "titolo": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B",
-   "data": "2026-11-27",
-   "url": "http://arxiv.org/abs/2611.37273v1",
-   "id": "2611.37273v1",
-   "sommario": "Three widely used 7B-class language models, original LLaMA 7B, Mistral 7B v0.1, and Qwen2.5-7B, differ in three design choices that decide what fits on a small GPU: how many key-value (KV) heads the attention layers keep (32, 8, and 4), whether attention is limited to a sliding w"
+   "titolo": "Calibrate to the Clock, Not to FLOPs: Token Reduction Schedules for Vision Transformers",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.41038v1",
+   "id": "2611.41038v1",
+   "sommario": "Vision Transformers (ViTs) are commonly sped up by removing tokens at inference. Most methods fix the policy in advance, for example by merging a constant number of tokens per block, and ignore what the reduction costs on the target hardware. A reduction that lowers FLOPs can the"
   },
   {
-   "titolo": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
-   "data": "2026-11-27",
-   "url": "http://arxiv.org/abs/2611.37247v1",
-   "id": "2611.37247v1",
-   "sommario": "Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstream adaptation. We conduct a systematic empirical study of expert connectivity red"
+   "titolo": "State-Dependent Hybrid Computing for Robust and Efficient LLaMA 3.2-1B Inference Under Noisy Compute Models",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40920v1",
+   "id": "2611.40920v1",
+   "sommario": "Large language models (LLMs) rely on compute-intensive matrix operations, making efficient inference increasingly difficult as sequence length and model size grow. Analog computation can improve efficiency, but may also degrade model accuracy. This paper proposes a dynamic hybrid"
   },
   {
-   "titolo": "Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven Training-Rollout Co-Orchestration",
-   "data": "2026-11-27",
-   "url": "http://arxiv.org/abs/2611.37166v1",
-   "id": "2611.37166v1",
-   "sommario": "Long-horizon agentic reinforcement learning (agentic RL) trains LLMs over multi-turn inference and tool execution. Under group-relative algorithms such as GRPO, wide variance in interaction depth and tool latency creates a two-level long tail: a single straggler stalls its entire"
+   "titolo": "Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40679v1",
+   "id": "2611.40679v1",
+   "sommario": "Inter-agent communication has become a key factor for the efficiency of growing multi-agent systems. KV-cache communication has recently emerged as a promising alternative, as it avoids the computational overhead of repeated prefill and enables layer-wise information propagation."
   },
   {
-   "titolo": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
-   "data": "2026-11-27",
-   "url": "http://arxiv.org/abs/2611.36893v1",
-   "id": "2611.36893v1",
-   "sommario": "A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix reuse across turns and branches, creating substantial GPU-memory pressure and co"
+   "titolo": "GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40597v1",
+   "id": "2611.40597v1",
+   "sommario": "Streaming spatial question answering requires vision-language models (VLMs) to reason over causally observed RGB streams, where relevant spatial evidence may precede a query. Despite progress in geometry-enhanced VLMs, integrating multilevel geometry during streaming observation "
   },
   {
-   "titolo": "EviCastKV: Query-Conditioned Multimodal KV Cache Compression",
-   "data": "2026-11-26",
-   "url": "http://arxiv.org/abs/2611.36649v1",
-   "id": "2611.36649v1",
-   "sommario": "Multimodal large language models produce large key--value (KV) caches, making compression a joint problem of evidence retention, physical allocation, and execution cost. We present EviCastKV, a training-free approach to query-conditioned cache construction with exact-retention an"
+   "titolo": "A Shared Future-Attention Direction in Key Space for KV Cache Eviction",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40486v1",
+   "id": "2611.40486v1",
+   "sommario": "Long-context inference is increasingly constrained by the memory and computation of the key-value (KV) cache. We show that cumulative future attention can be accurately approximated by a single linear direction in key space. After correcting for RoPE-induced rotations, this direc"
   },
   {
-   "titolo": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-   "data": "2026-11-26",
-   "url": "http://arxiv.org/abs/2611.36517v1",
-   "id": "2611.36517v1",
-   "sommario": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have dem"
+   "titolo": "EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40472v1",
+   "id": "2611.40472v1",
+   "sommario": "Generating narrated explainer videos by writing executable animation code yields sharp typography, crisp vector diagrams, and exact mathematical visuals, yet existing declarative pipelines and native VLM agents remain slow, costly, and prone to spatial layout collisions and audio"
   },
   {
-   "titolo": "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG",
-   "data": "2026-11-26",
-   "url": "http://arxiv.org/abs/2611.36349v1",
-   "id": "2611.36349v1",
-   "sommario": "In retrieval-augmented generation (RAG) scenarios, the prefill delay of long inputs to large language models (LLMs) is the dominant component of the time-to-first-token (TTFT). Reusing KV caches across different LLM inputs reduces this cost, but the resulting cross-context mismat"
+   "titolo": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40469v1",
+   "id": "2611.40469v1",
+   "sommario": "Long context is what lets an LLM serve real workloads: a single request can carry an entire repository, a document collection, or a long agent trajectory. It also makes the KV Cache, rather than the model weights, the dominant serving cost, because the cache grows linearly with t"
   },
   {
-   "titolo": "Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models",
-   "data": "2026-11-26",
-   "url": "http://arxiv.org/abs/2611.36226v1",
-   "id": "2611.36226v1",
-   "sommario": "Vision-language models (VLMs) incur substantial computational costs during prefilling for long-context visual understanding. Many visual token reduction methods rely on fixed-budgets or predefined training schedules without sparsity-adaptivity, while content-adaptive approaches m"
+   "titolo": "TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40457v1",
+   "id": "2611.40457v1",
+   "sommario": "High-bandwidth flash (HBF) offers read bandwidth comparable to that of high-bandwidth memory at a much higher capacity, enough to hold the weights and the key-value (KV) cache of large language models (LLMs). However, flash wears out after a limited number of program/erase cycles"
   },
   {
-   "titolo": "Fast Weights Recurrent Transformer",
-   "data": "2026-11-26",
-   "url": "http://arxiv.org/abs/2611.36210v1",
-   "id": "2611.36210v1",
-   "sommario": "The key--value (KV) cache of softmax attention can be viewed as a nonlinear fast-weight network, yet standard sliding-window caching updates it through first-in-first-out (FIFO) replacement. By dropping the requirement for sequence-parallel training, we build on recurrent Transfo"
+   "titolo": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40368v1",
+   "id": "2611.40368v1",
+   "sommario": "Production coding agent harnesses routinely reinvent five subsets of version control: session trees, file snapshots, context compaction, subagent worktrees, and memory folders. Because these subsystems live in separate logs and mutable directories, rewinding files desynchronizes "
   },
   {
-   "titolo": "A Dynamic Joint Latent Class Model For Longitudinal and Survival Data",
-   "data": "2026-11-26",
-   "url": "http://arxiv.org/abs/2611.36172v1",
-   "id": "2611.36172v1",
-   "sommario": "In this paper, we propose a new Dynamic Joint Latent Class Model (DJLCM) by extending the traditional JLCM to incorporate a time-varying class membership submodel. We use a first-order discrete time Hidden Markov Model to govern covariate-dependent transitions. The longitudinal o"
+   "titolo": "PrefixChain: Compact Prefix Caching for Hybrid LLMs",
+   "data": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40264v1",
+   "id": "2611.40264v1",
+   "sommario": "Hybrid LLMs combine linear attention with full attention to bound memory growth during long-context inference. Each linear-attention layer summarizes token history in a fixed-size recurrent state instead of a growing KV cache. However, this design creates a severe capacity bottle"
   }
  ]
 }
