@@ -1,9 +1,115 @@
 {
- "aggiornato": "2026-12-01T07:27:50+00:00",
- "aggiornato_it": "1 dicembre 2026",
+ "aggiornato": "2026-12-02T08:24:47+00:00",
+ "aggiornato_it": "2 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 371,
+ "totale": 368,
  "modelli": [
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "Z.ai: GLM 5.4",
+   "created": 1796186836,
+   "context_length": 1048576,
+   "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+   "hugging_face_id": "zai-org/GLM-5.4",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+video->text"
+   },
+   "pricing": {
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000026"
+   },
+   "top_provider": {
+    "max_completion_tokens": 943718
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "high",
+     "low"
+    ],
+    "default_effort": "max"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "created": 1796147413,
+   "context_length": 1048576,
+   "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+   "hugging_face_id": "Amazon-FMR/Ergo",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0.000001",
+    "completion": "0.000003",
+    "input_cache_read": "0.00000003",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 131072
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "default_enabled": true
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "name": "ScaleDown: Toolcall (free)",
+   "created": 1796133865,
+   "context_length": 1000000,
+   "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "max_completion_tokens": 900000
+   },
+   "supported_parameters": [
+    "tools"
+   ],
+   "ha_versione_gratuita": true
+  },
   {
    "id": "~google/gemini-hydrogen-latest",
    "name": "Google: Gemini Hydrogen Latest",
@@ -72,12 +178,12 @@
     "modality": "text+image+file+audio+video->text"
    },
    "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.00001",
-    "input_cache_read": "0.0000001",
-    "input_cache_write": "0.0000001875",
-    "image": "0.000002",
-    "audio": "0.000002",
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.000000375",
+    "image": "0.000004",
+    "audio": "0.000004",
     "web_search": "0.014"
    },
    "top_provider": {
@@ -323,7 +429,7 @@
   },
   {
    "id": "upstage/solar-mini-4-5",
-   "name": "Upstage: Solar Mini 4.5 (Preview)",
+   "name": "Upstage: Solar Mini 4.5",
    "created": 1795562304,
    "context_length": 524288,
    "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
@@ -958,42 +1064,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "inclusionai/ling-3.2-flash",
-   "name": "inclusionAI: Ling 3.2 Flash",
-   "created": 1794591958,
-   "context_length": 1048576,
-   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-   "hugging_face_id": "inclusionAI/Ling-3.2-flash",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image->text"
-   },
-   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000009",
-    "input_cache_read": "0.00000006"
-   },
-   "top_provider": {
-    "max_completion_tokens": 262144
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "google/gemini-4-hydrogen",
    "name": "Google: Gemini 4 Hydrogen",
    "created": 1794506460,
@@ -1160,12 +1230,12 @@
     "modality": "text+image+file+audio+video->text"
    },
    "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.00001",
-    "input_cache_read": "0.0000001",
-    "input_cache_write": "0.0000001875",
-    "image": "0.000002",
-    "audio": "0.000002",
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.000000375",
+    "image": "0.000004",
+    "audio": "0.000004",
     "web_search": "0.014"
    },
    "top_provider": {
@@ -1851,51 +1921,7 @@
     ],
     "default_effort": "high"
    },
-   "ha_versione_gratuita": true
-  },
-  {
-   "id": "particle-ai/particle-1:free",
-   "name": "Particle AI: Particle-1 (free)",
-   "created": 1793207893,
-   "context_length": 1048576,
-   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image->text"
-   },
-   "pricing": {
-    "prompt": "0",
-    "completion": "0"
-   },
-   "top_provider": {
-    "max_completion_tokens": 943718
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true,
-    "supported_efforts": [
-     "max",
-     "xhigh",
-     "high",
-     "medium",
-     "low",
-     "minimal",
-     "none"
-    ],
-    "default_effort": "high"
-   },
-   "ha_versione_gratuita": true
+   "ha_versione_gratuita": false
   },
   {
    "id": "openai/gpt-6.1-terra-pro",
@@ -2598,12 +2624,12 @@
     "modality": "text+image+file+audio+video->text"
    },
    "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.00001",
-    "input_cache_read": "0.0000001",
-    "input_cache_write": "0.0000001875",
-    "image": "0.000002",
-    "audio": "0.000002",
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.000000375",
+    "image": "0.000004",
+    "audio": "0.000004",
     "web_search": "0.014"
    },
    "top_provider": {
@@ -2811,7 +2837,7 @@
      "healthcare_and_medical_index": 47,
      "engineering_index": 47.8,
      "economics_index": 48,
-     "cyber_index": 47.7,
+     "cyber_index": 54.9,
      "openness_index": 33.3,
      "multilingual_index": null,
      "decision_index": null
@@ -4250,7 +4276,7 @@
    },
    "pricing": {
     "prompt": "0.0000000999",
-    "completion": "0.000005",
+    "completion": "0.0000044",
     "input_cache_read": "0.0000000999"
    },
    "top_provider": {
@@ -5380,12 +5406,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000356",
-    "completion": "0.0000000815",
+    "prompt": "0.00000015",
+    "completion": "0.0000005",
     "input_cache_read": "0.00000003"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -5571,17 +5597,19 @@
    "description": "This model always redirects to the latest GLM model from Z.ai.",
    "architecture": {
     "input_modalities": [
-     "text"
+     "text",
+     "image",
+     "video"
     ],
     "output_modalities": [
      "text"
     ],
-    "modality": "text->text"
+    "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000698",
-    "completion": "0.00000132",
-    "input_cache_read": "0.0000000703"
+    "prompt": "0.0000004",
+    "completion": "0.000002464",
+    "input_cache_read": "0.0000000744"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -6026,12 +6054,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000007",
-    "completion": "0.0000002",
-    "input_cache_read": "0.00000004"
+    "prompt": "0.00000005",
+    "completion": "0.00000016",
+    "input_cache_read": "0.00000001"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -6230,12 +6258,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000012",
-    "input_cache_read": "0.00000004"
+    "prompt": "0.00000025",
+    "completion": "0.0000011",
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 117964
    },
    "supported_parameters": [
     "reasoning",
@@ -7154,10 +7182,10 @@
     "modality": "text+image+file->text"
    },
    "pricing": {
-    "prompt": "0.000004",
-    "completion": "0.00002",
-    "input_cache_read": "0.0000004",
-    "input_cache_write": "0.000005",
+    "prompt": "0.000005",
+    "completion": "0.00003",
+    "input_cache_read": "0.0000005",
+    "input_cache_write": "0.00000625",
     "web_search": "0.01"
    },
    "top_provider": {
@@ -7201,10 +7229,10 @@
     "modality": "text+image+file->text"
    },
    "pricing": {
-    "prompt": "0.000004",
-    "completion": "0.00002",
-    "input_cache_read": "0.0000004",
-    "input_cache_write": "0.000005",
+    "prompt": "0.000005",
+    "completion": "0.00003",
+    "input_cache_read": "0.0000005",
+    "input_cache_write": "0.00000625",
     "web_search": "0.01"
    },
    "top_provider": {
@@ -8610,12 +8638,12 @@
     "modality": "text+image+file+audio+video->text"
    },
    "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.00001",
-    "input_cache_read": "0.0000001",
-    "input_cache_write": "0.0000001875",
-    "image": "0.000002",
-    "audio": "0.000002",
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.000000375",
+    "image": "0.000004",
+    "audio": "0.000004",
     "web_search": "0.014"
    },
    "top_provider": {
@@ -8916,11 +8944,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000032",
-    "completion": "0.0000032"
+    "prompt": "0.00000025",
+    "completion": "0.000002",
+    "input_cache_read": "0.000000025"
    },
    "top_provider": {
-    "max_completion_tokens": 81920
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -9112,12 +9141,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000018",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.00000012",
+    "completion": "0.00000017",
+    "input_cache_read": "0.000000024"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -10235,9 +10264,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000083",
+    "completion": "0.000000122",
+    "input_cache_read": "0.000000074"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -12672,44 +12701,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "openai/gpt-5-image-mini",
-   "name": "OpenAI: GPT-5 Image Mini",
-   "created": 1760624583,
-   "context_length": 400000,
-   "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-01",
-   "architecture": {
-    "input_modalities": [
-     "file",
-     "image",
-     "text"
-    ],
-    "output_modalities": [
-     "image",
-     "text"
-    ],
-    "modality": "text+image+file->text+image"
-   },
-   "pricing": {
-    "prompt": "0.0000025",
-    "completion": "0.000002",
-    "input_cache_read": "0.00000025",
-    "web_search": "0.01"
-   },
-   "top_provider": {
-    "max_completion_tokens": 128000
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs"
-   ],
-   "reasoning": {
-    "mandatory": true
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "anthropic/claude-haiku-4.5",
    "name": "Anthropic: Claude Haiku 4.5",
    "created": 1760547638,
@@ -13366,6 +13357,7 @@
    "context_length": 262144,
    "description": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32...",
    "hugging_face_id": "moonshotai/Kimi-K2-Instruct-0905",
+   "expiration_date": "2026-12-31",
    "architecture": {
     "input_modalities": [
      "text"
@@ -13744,9 +13736,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000025",
-    "input_cache_read": "0.00000005"
+    "prompt": "0.00000003",
+    "completion": "0.000000187",
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
     "max_completion_tokens": 117964
@@ -14429,126 +14421,6 @@
     "structured_outputs",
     "tools"
    ],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "google/gemini-2.5-flash",
-   "name": "Google: Gemini 2.5 Flash",
-   "created": 1750172488,
-   "context_length": 1048576,
-   "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-01",
-   "architecture": {
-    "input_modalities": [
-     "file",
-     "image",
-     "text",
-     "audio",
-     "video"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file+audio+video->text"
-   },
-   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000025",
-    "input_cache_read": "0.00000003",
-    "input_cache_write": "0.0000000833333333333333",
-    "image": "0.0000003",
-    "audio": "0.000001",
-    "web_search": "0.014"
-   },
-   "top_provider": {
-    "max_completion_tokens": 65535
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 5.6,
-     "multilingual_index": 0.888,
-     "decision_index": null
-    }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "google/gemini-2.5-pro",
-   "name": "Google: Gemini 2.5 Pro",
-   "created": 1750169544,
-   "context_length": 1048576,
-   "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-01",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image",
-     "file",
-     "audio",
-     "video"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file+audio+video->text"
-   },
-   "pricing": {
-    "prompt": "0.00000125",
-    "completion": "0.00001",
-    "input_cache_read": "0.000000125",
-    "input_cache_write": "0.000000375",
-    "image": "0.00000125",
-    "audio": "0.00000125",
-    "web_search": "0.014"
-   },
-   "top_provider": {
-    "max_completion_tokens": 65536
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 5.6,
-     "multilingual_index": 0.903,
-     "decision_index": null
-    }
-   },
    "ha_versione_gratuita": false
   },
   {
@@ -15653,6 +15525,7 @@
    "context_length": 16384,
    "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
    "hugging_face_id": "microsoft/phi-4",
+   "expiration_date": "2026-12-31",
    "architecture": {
     "input_modalities": [
      "text"
@@ -16195,42 +16068,12 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "sao10k/l3.1-euryale-70b",
-   "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-   "created": 1724803200,
-   "context_length": 131072,
-   "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).",
-   "hugging_face_id": "Sao10K/L3.1-70B-Euryale-v2.2",
-   "expiration_date": "2026-12-01",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.00000085",
-    "completion": "0.00000085"
-   },
-   "top_provider": {
-    "max_completion_tokens": 16384
-   },
-   "supported_parameters": [
-    "structured_outputs"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "sao10k/l3-lunaris-8b",
    "name": "Sao10K: Llama 3 8B Lunaris",
    "created": 1723507200,
    "context_length": 8192,
    "description": "Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3. It's a strategic merge of multiple models, designed to balance creativity with improved logic and general knowledge....",
    "hugging_face_id": "Sao10K/L3-8B-Lunaris-v1",
-   "expiration_date": "2026-12-01",
    "architecture": {
     "input_modalities": [
      "text"
