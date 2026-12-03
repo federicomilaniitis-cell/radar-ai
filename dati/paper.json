@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-01T07:27:50+00:00",
+ "aggiornato": "2026-12-03T13:03:31+00:00",
  "paper": [
   {
-   "titolo": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.41446v1",
-   "id": "2611.41446v1",
-   "sommario": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries "
+   "titolo": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.04275v1",
+   "id": "2612.04275v1",
+   "sommario": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and "
   },
   {
-   "titolo": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.41395v1",
-   "id": "2611.41395v1",
-   "sommario": "Documents, codebases and agent histories are read long before their questions arrive and are then queried many times. Their memory may serve any later question. Compressing the KV cache before the questions keeps this memory small but loses the evidence. Storing the full cache ke"
+   "titolo": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.04169v1",
+   "id": "2612.04169v1",
+   "sommario": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving "
   },
   {
-   "titolo": "Calibrate to the Clock, Not to FLOPs: Token Reduction Schedules for Vision Transformers",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.41038v1",
-   "id": "2611.41038v1",
-   "sommario": "Vision Transformers (ViTs) are commonly sped up by removing tokens at inference. Most methods fix the policy in advance, for example by merging a constant number of tokens per block, and ignore what the reduction costs on the target hardware. A reduction that lowers FLOPs can the"
+   "titolo": "VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03959v1",
+   "id": "2612.03959v1",
+   "sommario": "Visual token pruning reduces the prefill computation and KV-cache cost of multimodal language models, but selecting a compact subset alone does not account for changes in visual coverage and attention aggregation. We propose VP-OBS, which models visual token pruning as coupled se"
   },
   {
-   "titolo": "State-Dependent Hybrid Computing for Robust and Efficient LLaMA 3.2-1B Inference Under Noisy Compute Models",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40920v1",
-   "id": "2611.40920v1",
-   "sommario": "Large language models (LLMs) rely on compute-intensive matrix operations, making efficient inference increasingly difficult as sequence length and model size grow. Analog computation can improve efficiency, but may also degrade model accuracy. This paper proposes a dynamic hybrid"
+   "titolo": "Recurloop Transformer: Superposition Across Depth and Tokens",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03907v1",
+   "id": "2612.03907v1",
+   "sommario": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple co"
   },
   {
-   "titolo": "Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40679v1",
-   "id": "2611.40679v1",
-   "sommario": "Inter-agent communication has become a key factor for the efficiency of growing multi-agent systems. KV-cache communication has recently emerged as a promising alternative, as it avoids the computational overhead of repeated prefill and enables layer-wise information propagation."
+   "titolo": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03697v1",
+   "id": "2612.03697v1",
+   "sommario": "Multi-agent software engineering increasingly relies on specialized agents to generate, review, and validate code, creating redundancy when the same program is processed across different contexts. Cross-context key-value (KV) cache reuse can reduce this cost, but whether it prese"
   },
   {
-   "titolo": "GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40597v1",
-   "id": "2611.40597v1",
-   "sommario": "Streaming spatial question answering requires vision-language models (VLMs) to reason over causally observed RGB streams, where relevant spatial evidence may precede a query. Despite progress in geometry-enhanced VLMs, integrating multilevel geometry during streaming observation "
+   "titolo": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03679v1",
+   "id": "2612.03679v1",
+   "sommario": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression pr"
   },
   {
-   "titolo": "A Shared Future-Attention Direction in Key Space for KV Cache Eviction",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40486v1",
-   "id": "2611.40486v1",
-   "sommario": "Long-context inference is increasingly constrained by the memory and computation of the key-value (KV) cache. We show that cumulative future attention can be accurately approximated by a single linear direction in key space. After correcting for RoPE-induced rotations, this direc"
+   "titolo": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03651v1",
+   "id": "2612.03651v1",
+   "sommario": "Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable prefixes grow, however, limited cache capacity forces evictions and expensive rec"
   },
   {
-   "titolo": "EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40472v1",
-   "id": "2611.40472v1",
-   "sommario": "Generating narrated explainer videos by writing executable animation code yields sharp typography, crisp vector diagrams, and exact mathematical visuals, yet existing declarative pipelines and native VLM agents remain slow, costly, and prone to spatial layout collisions and audio"
+   "titolo": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03308v1",
+   "id": "2612.03308v1",
+   "sommario": "In this paper, we present CHARM, a Compressible Hilbert Order AutoRegressive Model that jointly considers spatial locality and inference efficiency in generation-order design. CHARM adopts the Hilbert order, a recursively constructed traversal that keeps contiguous intervals in t"
   },
   {
-   "titolo": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40469v1",
-   "id": "2611.40469v1",
-   "sommario": "Long context is what lets an LLM serve real workloads: a single request can carry an entire repository, a document collection, or a long agent trajectory. It also makes the KV Cache, rather than the model weights, the dominant serving cost, because the cache grows linearly with t"
+   "titolo": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03240v1",
+   "id": "2612.03240v1",
+   "sommario": "Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and propagate errors under promp"
   },
   {
-   "titolo": "TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40457v1",
-   "id": "2611.40457v1",
-   "sommario": "High-bandwidth flash (HBF) offers read bandwidth comparable to that of high-bandwidth memory at a much higher capacity, enough to hold the weights and the key-value (KV) cache of large language models (LLMs). However, flash wears out after a limited number of program/erase cycles"
+   "titolo": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.03029v1",
+   "id": "2612.03029v1",
+   "sommario": "Local four-bit KV-cache quantization preserves language-model quality on some models and fails severely on others. Across eight models, we find small value penalties but widely varying key sensitivity. We investigate a source of this variation: persistent channel offsets that con"
   },
   {
-   "titolo": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40368v1",
-   "id": "2611.40368v1",
-   "sommario": "Production coding agent harnesses routinely reinvent five subsets of version control: session trees, file snapshots, context compaction, subagent worktrees, and memory folders. Because these subsystems live in separate logs and mutable directories, rewinding files desynchronizes "
+   "titolo": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.02987v1",
+   "id": "2612.02987v1",
+   "sommario": "The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators. High bandwidth flash (HBF) addresses this capacity gap by stacking NAND flash dies in the form factor of high bandwidth memory (HBM). Howeve"
   },
   {
-   "titolo": "PrefixChain: Compact Prefix Caching for Hybrid LLMs",
-   "data": "2026-11-30",
-   "url": "http://arxiv.org/abs/2611.40264v1",
-   "id": "2611.40264v1",
-   "sommario": "Hybrid LLMs combine linear attention with full attention to bound memory growth during long-context inference. Each linear-attention layer summarizes token history in a fixed-size recurrent state instead of a growing KV cache. However, this design creates a severe capacity bottle"
+   "titolo": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+   "data": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.02985v1",
+   "id": "2612.02985v1",
+   "sommario": "Speculative decoding speeds up vision-language models (VLMs) without changing their outputs, but block drafters such as DFlash scale poorly with context: each keeps its own key-value (KV) cache of the prompt, which costs GPU memory and prefill, and its acceptance falls as documen"
   }
  ]
 }
