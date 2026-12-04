@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-03T13:03:31+00:00",
+ "aggiornato": "2026-12-04T09:03:52+00:00",
  "paper": [
   {
-   "titolo": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.04275v1",
-   "id": "2612.04275v1",
-   "sommario": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and "
+   "titolo": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.06310v1",
+   "id": "2612.06310v1",
+   "sommario": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional co"
   },
   {
-   "titolo": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.04169v1",
-   "id": "2612.04169v1",
-   "sommario": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving "
+   "titolo": "Not Every Token Deserves Softmax",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.06276v1",
+   "id": "2612.06276v1",
+   "sommario": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that "
   },
   {
-   "titolo": "VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03959v1",
-   "id": "2612.03959v1",
-   "sommario": "Visual token pruning reduces the prefill computation and KV-cache cost of multimodal language models, but selecting a compact subset alone does not account for changes in visual coverage and attention aggregation. We propose VP-OBS, which models visual token pruning as coupled se"
+   "titolo": "The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z &gt; 9$ JADES NIRCam galaxies",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.06269v1",
+   "id": "2612.06269v1",
+   "sommario": "The first stars and black holes power extremely hard radiation fields, traceable through high ionisation emission lines in the ultraviolet. We conduct a photometric search for such signatures of massive star formation / AGN activity at $z &gt; 9$, identified through subtle photom"
   },
   {
-   "titolo": "Recurloop Transformer: Superposition Across Depth and Tokens",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03907v1",
-   "id": "2612.03907v1",
-   "sommario": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple co"
+   "titolo": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05921v1",
+   "id": "2612.05921v1",
+   "sommario": "Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before long-context decoding saturates compute. Existing offloaders adopt a host-backed multi-tier KV cache (GPU-as-Cache) in which GPU-cached entries dupl"
   },
   {
-   "titolo": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03697v1",
-   "id": "2612.03697v1",
-   "sommario": "Multi-agent software engineering increasingly relies on specialized agents to generate, review, and validate code, creating redundancy when the same program is processed across different contexts. Cross-context key-value (KV) cache reuse can reduce this cost, but whether it prese"
+   "titolo": "Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05828v1",
+   "id": "2612.05828v1",
+   "sommario": "Neural Processes (NPs) provide a flexible framework for learning distributions over functions from sparse observations. Existing approaches often face a tradeoff between expressive uncertainty modeling and efficient inference. We address this challenge with a unified flow-based f"
   },
   {
-   "titolo": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03679v1",
-   "id": "2612.03679v1",
-   "sommario": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression pr"
+   "titolo": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05645v1",
+   "id": "2612.05645v1",
+   "sommario": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and iso"
   },
   {
-   "titolo": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03651v1",
-   "id": "2612.03651v1",
-   "sommario": "Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable prefixes grow, however, limited cache capacity forces evictions and expensive rec"
+   "titolo": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05634v1",
+   "id": "2612.05634v1",
+   "sommario": "Autonomous-driving MLLMs take long videos from multiple high-resolution cameras as visual input. These inputs are encoded into extensive visual-token sequences that substantially increase computational cost and inference latency. Existing methods reduce this overhead by retaining"
   },
   {
-   "titolo": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03308v1",
-   "id": "2612.03308v1",
-   "sommario": "In this paper, we present CHARM, a Compressible Hilbert Order AutoRegressive Model that jointly considers spatial locality and inference efficiency in generation-order design. CHARM adopts the Hilbert order, a recursively constructed traversal that keeps contiguous intervals in t"
+   "titolo": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05370v1",
+   "id": "2612.05370v1",
+   "sommario": "KV cache management is critical for efficient LLM serving, enabling computational reduction and request-level reuse in autoregressive decoding. However, as context lengths and model sizes increase, host-to-device KV cache transfer has emerged as a latency-critical bottleneck. Con"
   },
   {
-   "titolo": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03240v1",
-   "id": "2612.03240v1",
-   "sommario": "Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and propagate errors under promp"
+   "titolo": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05322v1",
+   "id": "2612.05322v1",
+   "sommario": "Vision-language models (VLMs) spend most of their inference cost on visual tokens, so a natural strategy is to answer from a low-resolution view and look again only when needed. We study a training-free second look, question-conditioned visual zooming: the question-to-image atten"
   },
   {
-   "titolo": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.03029v1",
-   "id": "2612.03029v1",
-   "sommario": "Local four-bit KV-cache quantization preserves language-model quality on some models and fails severely on others. Across eight models, we find small value penalties but widely varying key sensitivity. We investigate a source of this variation: persistent channel offsets that con"
+   "titolo": "SensiTeX: Sensitivity-Guided Recovery of Temperature, Emissivity, and Texture from Thermal Hyperspectral Images",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05254v1",
+   "id": "2612.05254v1",
+   "sommario": "Thermal imaging enables passive perception day and night, yet observed radiance entangles temperature-emissivity-texture (TeX) fields, obscuring the rich physical information it carries. Existing model-based TeX recovery methods rely on manual spectral priors and auxiliary enviro"
   },
   {
-   "titolo": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.02987v1",
-   "id": "2612.02987v1",
-   "sommario": "The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators. High bandwidth flash (HBF) addresses this capacity gap by stacking NAND flash dies in the form factor of high bandwidth memory (HBM). Howeve"
+   "titolo": "CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05248v1",
+   "id": "2612.05248v1",
+   "sommario": "Multimodal large language models (MLLMs) have made substantial progress in video understanding. However, continuously accumulated visual tokens in streaming inputs create growing computation and memory costs. Most existing streaming methods typically select or compress tokens onl"
   },
   {
-   "titolo": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
-   "data": "2026-12-02",
-   "url": "http://arxiv.org/abs/2612.02985v1",
-   "id": "2612.02985v1",
-   "sommario": "Speculative decoding speeds up vision-language models (VLMs) without changing their outputs, but block drafters such as DFlash scale poorly with context: each keeps its own key-value (KV) cache of the prompt, which costs GPU memory and prefill, and its acceptance falls as documen"
+   "titolo": "xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference",
+   "data": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.05145v1",
+   "id": "2612.05145v1",
+   "sommario": "Offline LLM inference issues a fixed batch of requests at once and optimizes whole-batch completion time rather than the latency of any single request. It underpins many LLM applications, e.g., data curation, model evaluation, and reinforcement-learning rollout. Their highly skew"
   }
  ]
 }

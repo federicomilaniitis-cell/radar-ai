@@ -1,9 +1,52 @@
 {
- "aggiornato": "2026-12-03T13:03:31+00:00",
- "aggiornato_it": "3 dicembre 2026",
+ "aggiornato": "2026-12-04T09:03:52+00:00",
+ "aggiornato_it": "4 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 367,
  "modelli": [
+  {
+   "id": "minimax/minimax-m4",
+   "name": "MiniMax: MiniMax M4",
+   "created": 1796311489,
+   "context_length": 1000000,
+   "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+   "hugging_face_id": "",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+video->text"
+   },
+   "pricing": {
+    "prompt": "0.0000008",
+    "completion": "0.0000031",
+    "input_cache_read": "0.00000005"
+   },
+   "top_provider": {
+    "max_completion_tokens": 524288
+   },
+   "supported_parameters": [
+    "reasoning",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "max"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "~recursive/flint-latest:free",
    "name": "Recursive: Flint Latest (free)",
@@ -129,8 +172,7 @@
    "pricing": {
     "prompt": "0.000001",
     "completion": "0.000003",
-    "input_cache_read": "0.00000003",
-    "web_search": "0.01"
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -380,8 +422,9 @@
    "id": "stepfun/step-5",
    "name": "StepFun: Step 5",
    "created": 1796019325,
-   "context_length": 1000000,
+   "context_length": 1048576,
    "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+   "hugging_face_id": "stepfun-ai/Step-5",
    "architecture": {
     "input_modalities": [
      "text",
@@ -399,7 +442,7 @@
     "input_cache_read": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 64000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -1516,8 +1559,7 @@
    "pricing": {
     "prompt": "0.0000001",
     "completion": "0.0000005",
-    "input_cache_read": "0.000000004",
-    "web_search": "0.01"
+    "input_cache_read": "0.000000004"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -1791,7 +1833,7 @@
    "id": "ricursiveai/ripple-65b-preview",
    "name": "Ricursive: Ripple 65B Preview",
    "created": 1793818990,
-   "context_length": 1048576,
+   "context_length": 131072,
    "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
    "hugging_face_id": "ricursiveAI/Ripple-65B-Preview",
    "architecture": {
@@ -1804,17 +1846,16 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000003",
-    "input_cache_read": "0.000000025"
+    "prompt": "0.0000002",
+    "completion": "0.0000006",
+    "input_cache_read": "0.00000002"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 117964
    },
    "supported_parameters": [
     "reasoning",
-    "structured_outputs",
-    "tools"
+    "structured_outputs"
    ],
    "reasoning": {
     "mandatory": false,
@@ -2852,8 +2893,7 @@
    "pricing": {
     "prompt": "0.000004",
     "completion": "0.00002",
-    "input_cache_read": "0.0000002",
-    "web_search": "0.01"
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -3074,9 +3114,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.0000003",
+    "completion": "0.0000009",
+    "input_cache_read": "0.00000006"
    },
    "top_provider": {
     "max_completion_tokens": 262144
@@ -4262,9 +4302,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000025608",
-    "completion": "0.00000076824",
-    "input_cache_read": "0.000000008148"
+    "prompt": "0.0000002943",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000029"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -4407,8 +4447,7 @@
     "prompt": "0.000008",
     "completion": "0.00004",
     "input_cache_read": "0.0000004",
-    "input_cache_write": "0.00001",
-    "web_search": "0.01"
+    "input_cache_write": "0.00001"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -4453,8 +4492,7 @@
     "prompt": "0.000002",
     "completion": "0.00001",
     "input_cache_read": "0.0000001",
-    "input_cache_write": "0.0000025",
-    "web_search": "0.01"
+    "input_cache_write": "0.0000025"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -4499,8 +4537,7 @@
     "prompt": "0.000001",
     "completion": "0.000005",
     "input_cache_read": "0.00000005",
-    "input_cache_write": "0.00000125",
-    "web_search": "0.01"
+    "input_cache_write": "0.00000125"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -4546,8 +4583,7 @@
     "prompt": "0.0000001",
     "completion": "0.0000005",
     "input_cache_read": "0.00000001",
-    "input_cache_write": "0.000000125",
-    "web_search": "0.01"
+    "input_cache_write": "0.000000125"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -5009,8 +5045,7 @@
    "pricing": {
     "prompt": "0.00000125",
     "completion": "0.00000425",
-    "input_cache_read": "0.00000015",
-    "web_search": "0.01"
+    "input_cache_read": "0.00000015"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -5594,12 +5629,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000007",
-    "completion": "0.0000022",
-    "input_cache_read": "0.00000013"
+    "prompt": "0.0000012",
+    "completion": "0.000004",
+    "input_cache_read": "0.00000022"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 131072
    },
    "supported_parameters": [
     "reasoning",
@@ -5922,9 +5957,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002566",
+    "prompt": "0.0000002943",
     "completion": "0.0000044",
-    "input_cache_read": "0.00000026"
+    "input_cache_read": "0.00000029"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -6028,7 +6063,7 @@
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "created": 1786452751,
-   "context_length": 1048576,
+   "context_length": 262144,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
    "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
    "architecture": {
@@ -6041,12 +6076,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000005",
+    "prompt": "0.00000006",
     "completion": "0.00000016",
-    "input_cache_read": "0.00000001"
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 32768
    },
    "supported_parameters": [
     "reasoning",
@@ -6142,9 +6177,9 @@
     "modality": "text+image+file->text"
    },
    "pricing": {
-    "prompt": "0.00000095",
-    "completion": "0.000004",
-    "input_cache_read": "0.00000015",
+    "prompt": "0.0000019",
+    "completion": "0.000006",
+    "input_cache_read": "0.0000003",
     "web_search": "0.007"
    },
    "top_provider": {
@@ -6245,12 +6280,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000025",
-    "completion": "0.0000011",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000004"
    },
    "top_provider": {
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "reasoning",
@@ -6347,12 +6382,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000045",
+    "prompt": "0.0000000456",
     "completion": "0.00000027",
     "input_cache_read": "0.000000035"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 384000
    },
    "supported_parameters": [
     "reasoning",
@@ -6389,7 +6424,7 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000045",
+    "prompt": "0.0000000458",
     "completion": "0.00000027",
     "input_cache_read": "0.000000035"
    },
@@ -7309,8 +7344,7 @@
     "prompt": "0.000002",
     "completion": "0.000006",
     "input_cache_read": "0.0000005",
-    "input_cache_write": "0",
-    "web_search": "0.01"
+    "input_cache_write": "0"
    },
    "top_provider": {
     "max_completion_tokens": 450000
@@ -8580,8 +8614,7 @@
    "pricing": {
     "prompt": "0.00000075",
     "completion": "0.0000045",
-    "input_cache_read": "0.000000075",
-    "web_search": "0.01"
+    "input_cache_read": "0.000000075"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -8877,9 +8910,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000116",
-    "completion": "0.000000867",
-    "input_cache_read": "0.000000104"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9071,8 +9104,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000087725",
-    "completion": "0.0000015082",
+    "prompt": "0.00000089",
+    "completion": "0.0000015069",
     "input_cache_read": "0.0000002"
    },
    "top_provider": {
@@ -10251,9 +10284,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000083",
-    "completion": "0.000000122",
-    "input_cache_read": "0.000000075"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -11486,8 +11519,7 @@
    "pricing": {
     "prompt": "0.00000175",
     "completion": "0.000014",
-    "input_cache_read": "0.000000175",
-    "web_search": "0.01"
+    "input_cache_read": "0.000000175"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -11700,8 +11732,7 @@
    "pricing": {
     "prompt": "0.00000175",
     "completion": "0.000014",
-    "input_cache_read": "0.000000175",
-    "web_search": "0.01"
+    "input_cache_read": "0.000000175"
    },
    "top_provider": {
     "max_completion_tokens": 32000
@@ -11963,8 +11994,7 @@
    "pricing": {
     "prompt": "0.00000125",
     "completion": "0.00001",
-    "input_cache_read": "0.000000125",
-    "web_search": "0.01"
+    "input_cache_read": "0.000000125"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -12442,8 +12472,7 @@
    "pricing": {
     "prompt": "0.00000125",
     "completion": "0.00001",
-    "input_cache_read": "0.00000013",
-    "web_search": "0.01"
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -12501,8 +12530,7 @@
    "pricing": {
     "prompt": "0.00000025",
     "completion": "0.000002",
-    "input_cache_read": "0.00000003",
-    "web_search": "0.01"
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -14246,38 +14274,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "tngtech/deepseek-r1t2-chimera",
-   "name": "TNG: DeepSeek R1T2 Chimera",
-   "created": 1751986985,
-   "context_length": 131072,
-   "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
-   "hugging_face_id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.000001",
-    "completion": "0.000002625",
-    "input_cache_read": "0.00000002"
-   },
-   "top_provider": {
-    "max_completion_tokens": 32768
-   },
-   "supported_parameters": [
-    "reasoning"
-   ],
-   "reasoning": {
-    "mandatory": true
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "morph/morph-v3-large",
    "name": "Morph: Morph V3 Large",
    "created": 1751910858,
@@ -14761,8 +14757,7 @@
    "pricing": {
     "prompt": "0.0000001",
     "completion": "0.0000004",
-    "input_cache_read": "0.00000003",
-    "web_search": "0.01"
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
     "max_completion_tokens": 942818
