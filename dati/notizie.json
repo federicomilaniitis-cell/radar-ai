@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T09:03:52+00:00",
+ "aggiornato": "2026-12-04T19:32:58+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -101,6 +101,33 @@
    "id": "fine-microsoft-phi-4"
   },
   {
+   "tag": "ok",
+   "tagT": "Prezzo giu'",
+   "data": "2026-12-04",
+   "titolo": "MiniMax M3.1 Flash: il prezzo in entrata scende del 50%",
+   "testo": "Da $0,15 a $0,075 per milione di token in entrata.",
+   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
+   "id": "prezzo-minimax-minimax-m3-1-flashprompt"
+  },
+  {
+   "tag": "ok",
+   "tagT": "Prezzo giu'",
+   "data": "2026-12-04",
+   "titolo": "MiniMax M3.1 Flash: il prezzo in uscita scende del 50%",
+   "testo": "Da $0,6 a $0,3 per milione di token in uscita.",
+   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
+   "id": "prezzo-minimax-minimax-m3-1-flashcompletion"
+  },
+  {
+   "tag": "ok",
+   "tagT": "Prezzo giu'",
+   "data": "2026-12-04",
+   "titolo": "DeepSeek Pro Latest: il prezzo in entrata scende del 56%",
+   "testo": "Da $0,294 a $0,131 per milione di token in entrata.",
+   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
+   "id": "prezzo--deepseek-deepseek-pro-latestprompt"
+  },
+  {
    "tag": "warn",
    "tagT": "Prezzo su'",
    "data": "2026-12-04",
@@ -189,33 +216,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-01. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-google-gemini-2-5-flash"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-01",
-   "titolo": "Gemini 2.5 Pro viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-01. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-google-gemini-2-5-pro"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-01",
-   "titolo": "Llama 3.1 Euryale 70B v2.2 viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-01. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-sao10k-l3-1-euryale-70b"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-11-30",
-   "titolo": "Claude Sonnet 4.5 viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-11-30. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-anthropic-claude-sonnet-4-5"
   }
  ]
 }

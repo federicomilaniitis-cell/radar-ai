@@ -1,9 +1,53 @@
 {
- "aggiornato": "2026-12-04T09:03:52+00:00",
+ "aggiornato": "2026-12-04T19:32:58+00:00",
  "aggiornato_it": "4 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 367,
+ "totale": 370,
  "modelli": [
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "created": 1796350868,
+   "context_length": 1048576,
+   "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+   "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+video->text"
+   },
+   "pricing": {
+    "prompt": "0.00000006",
+    "completion": "0.00000036",
+    "input_cache_read": "0.000000003"
+   },
+   "top_provider": {
+    "max_completion_tokens": 65536
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "xhigh",
+     "high",
+     "low",
+     "none"
+    ],
+    "default_effort": "high"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "minimax/minimax-m4",
    "name": "MiniMax: MiniMax M4",
@@ -150,6 +194,23 @@
      "low"
     ],
     "default_effort": "max"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 42,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 51,
+     "strategy_and_ops_index": 52,
+     "legal_index": 43,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 48,
+     "economics_index": 47,
+     "cyber_index": null,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null
+    }
    },
    "ha_versione_gratuita": false
   },
@@ -2016,6 +2077,52 @@
    "ha_versione_gratuita": false
   },
   {
+   "id": "openai/gpt-5.6-cyber",
+   "name": "OpenAI: GPT-5.6 Cyber",
+   "created": 1793287256,
+   "context_length": 400000,
+   "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image->text"
+   },
+   "pricing": {
+    "prompt": "0.0000125",
+    "completion": "0.000075",
+    "input_cache_read": "0.00000125",
+    "input_cache_write": "0.000015625",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "none"
+    ],
+    "default_effort": "medium"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
    "id": "particle-ai/particle-1",
    "name": "Particle AI: Particle-1",
    "created": 1793207893,
@@ -2294,9 +2401,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -4302,9 +4409,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002943",
+    "prompt": "0.0000001307",
     "completion": "0.0000044",
-    "input_cache_read": "0.00000029"
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -4766,7 +4873,7 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000000505",
+    "prompt": "0.0000000503",
     "completion": "0.00000048",
     "input_cache_read": "0.000000018"
    },
@@ -5288,9 +5395,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000834",
-    "completion": "0.000002501",
-    "input_cache_read": "0.000000042"
+    "prompt": "0.0000007506",
+    "completion": "0.0000022509",
+    "input_cache_read": "0.0000000378"
    },
    "top_provider": {
     "max_completion_tokens": 64000
@@ -5957,9 +6064,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002943",
+    "prompt": "0.0000001307",
     "completion": "0.0000044",
-    "input_cache_read": "0.00000029"
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -6382,12 +6489,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000000456",
+    "prompt": "0.0000000458",
     "completion": "0.00000027",
     "input_cache_read": "0.000000035"
    },
    "top_provider": {
-    "max_completion_tokens": 384000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -6878,7 +6985,7 @@
    },
    "pricing": {
     "prompt": "0.000000192",
-    "completion": "0.000016",
+    "completion": "0.0000159",
     "input_cache_read": "0.000000182"
    },
    "top_provider": {
@@ -7448,9 +7555,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000132",
-    "completion": "0.000000528",
-    "input_cache_read": "0.000000033"
+    "prompt": "0.0000000825",
+    "completion": "0.00000033",
+    "input_cache_read": "0.000000020625"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -9104,9 +9211,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000089",
-    "completion": "0.0000015069",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000072684",
+    "completion": "0.0000015216",
+    "input_cache_read": "0.00000021"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9464,9 +9571,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.0000003",
-    "input_cache_read": "0.00000005"
+    "prompt": "0.0000000675",
+    "completion": "0.000000225",
+    "input_cache_read": "0.0000000375"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -11323,12 +11430,11 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000005",
-    "completion": "0.0000025",
-    "input_cache_read": "0.00000015"
+    "prompt": "0.0000006",
+    "completion": "0.000003"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 131072
    },
    "supported_parameters": [
     "reasoning",
@@ -14271,6 +14377,39 @@
     "max_completion_tokens": 8192
    },
    "supported_parameters": [],
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "tngtech/deepseek-r1t2-chimera",
+   "name": "TNG: DeepSeek R1T2 Chimera",
+   "created": 1751986985,
+   "context_length": 131072,
+   "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
+   "hugging_face_id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0.000001",
+    "completion": "0.000002625",
+    "input_cache_read": "0.00000002"
+   },
+   "top_provider": {
+    "max_completion_tokens": 32768
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs"
+   ],
+   "reasoning": {
+    "mandatory": true
+   },
    "ha_versione_gratuita": false
   },
   {
