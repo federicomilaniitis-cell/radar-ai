@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-05T13:57:48+00:00",
+ "aggiornato": "2026-12-05T22:54:08+00:00",
  "aggiornato_it": "5 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 371,
+ "totale": 363,
  "modelli": [
   {
    "id": "stealth/tinsel-alpha",
@@ -2550,7 +2550,7 @@
    },
    "pricing": {
     "prompt": "0.000000253",
-    "completion": "0.0000088",
+    "completion": "0.0000081",
     "input_cache_read": "0.00000018"
    },
    "top_provider": {
@@ -2610,9 +2610,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -3209,8 +3209,7 @@
    "pricing": {
     "prompt": "0.000004",
     "completion": "0.00002",
-    "input_cache_read": "0.0000002",
-    "web_search": "0.0025"
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -5605,9 +5604,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000834",
-    "completion": "0.000002501",
-    "input_cache_read": "0.000000042"
+    "prompt": "0.0000007506",
+    "completion": "0.0000022509",
+    "input_cache_read": "0.0000000378"
    },
    "top_provider": {
     "max_completion_tokens": 64000
@@ -7765,9 +7764,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000132",
-    "completion": "0.000000528",
-    "input_cache_read": "0.000000033"
+    "prompt": "0.0000000825",
+    "completion": "0.00000033",
+    "input_cache_read": "0.000000020625"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -9227,9 +9226,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000102",
-    "completion": "0.000000765",
-    "input_cache_read": "0.000000092"
+    "prompt": "0.000000116",
+    "completion": "0.000000867",
+    "input_cache_read": "0.000000104"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9421,9 +9420,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000025026",
-    "completion": "0.000001585",
-    "input_cache_read": "0.00000024"
+    "prompt": "0.00000089",
+    "completion": "0.0000015069",
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -12165,54 +12164,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "mistralai/devstral-2512",
-   "name": "Mistral: Devstral 2 2512",
-   "created": 1765285419,
-   "context_length": 262144,
-   "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-   "hugging_face_id": "mistralai/Devstral-2-123B-Instruct-2512",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+file->text"
-   },
-   "pricing": {
-    "prompt": "0.0000004",
-    "completion": "0.000002",
-    "input_cache_read": "0.00000004"
-   },
-   "top_provider": {
-    "max_completion_tokens": 209715
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 28,
-     "multilingual_index": 77,
-     "decision_index": null
-    }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "relace/relace-search",
    "name": "Relace: Relace Search",
    "created": 1765213560,
@@ -12578,12 +12529,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000259",
-    "completion": "0.0000008",
-    "input_cache_read": "0.00000014"
+    "prompt": "0.00000028",
+    "completion": "0.00000042",
+    "input_cache_read": "0.000000028"
    },
    "top_provider": {
-    "max_completion_tokens": 147456
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -14078,12 +14029,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000017",
-    "completion": "0.00000036",
-    "input_cache_read": "0.00000009"
+    "prompt": "0.00000003",
+    "completion": "0.00000013",
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 117964
    },
    "supported_parameters": [
     "reasoning",
@@ -15630,37 +15581,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "mistralai/mistral-saba",
-   "name": "Mistral: Saba",
-   "created": 1739803239,
-   "context_length": 32768,
-   "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-   "hugging_face_id": "",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+file->text"
-   },
-   "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.0000006",
-    "input_cache_read": "0.00000002"
-   },
-   "top_provider": {
-    "max_completion_tokens": 26214
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "aion-labs/aion-rp-llama-3.1-8b",
    "name": "AionLabs: Aion-RP 1.0 (8B)",
    "created": 1738696718,
@@ -16116,37 +16036,6 @@
    },
    "top_provider": {
     "max_completion_tokens": 16384
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "mistralai/mistral-large-2407",
-   "name": "Mistral Large 2407",
-   "created": 1731978415,
-   "context_length": 131072,
-   "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-   "hugging_face_id": "mistralai/Mistral-Large-Instruct-2407",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+file->text"
-   },
-   "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.000006",
-    "input_cache_read": "0.0000002"
-   },
-   "top_provider": {
-    "max_completion_tokens": 104857
    },
    "supported_parameters": [
     "structured_outputs",
@@ -16638,123 +16527,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "mistralai/mixtral-8x22b-instruct",
-   "name": "Mistral: Mixtral 8x22B Instruct",
-   "created": 1713312000,
-   "context_length": 65536,
-   "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-   "hugging_face_id": "mistralai/Mixtral-8x22B-Instruct-v0.1",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+file->text"
-   },
-   "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.000006",
-    "input_cache_read": "0.0000002"
-   },
-   "top_provider": {
-    "max_completion_tokens": 52428
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "mistralai/mistral-large",
-   "name": "Mistral Large",
-   "created": 1708905600,
-   "context_length": 128000,
-   "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+file->text"
-   },
-   "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.000006",
-    "input_cache_read": "0.0000002"
-   },
-   "top_provider": {
-    "max_completion_tokens": 102400
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-0613",
-   "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-   "created": 1706140800,
-   "context_length": 4095,
-   "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.000001",
-    "completion": "0.000002"
-   },
-   "top_provider": {
-    "max_completion_tokens": 3685
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-16k",
-   "name": "OpenAI: GPT-3.5 Turbo 16k",
-   "created": 1693180800,
-   "context_length": 16385,
-   "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.000003",
-    "completion": "0.000004"
-   },
-   "top_provider": {
-    "max_completion_tokens": 4096
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "gryphe/mythomax-l2-13b",
    "name": "MythoMax 13B",
    "created": 1688256000,
@@ -16779,33 +16551,6 @@
    },
    "supported_parameters": [
     "structured_outputs"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "openai/gpt-4",
-   "name": "OpenAI: GPT-4",
-   "created": 1685232000,
-   "context_length": 8191,
-   "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.00003",
-    "completion": "0.00006"
-   },
-   "top_provider": {
-    "max_completion_tokens": 4096
-   },
-   "supported_parameters": [
-    "tools"
    ],
    "ha_versione_gratuita": false
   }
