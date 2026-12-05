@@ -1,9 +1,49 @@
 {
- "aggiornato": "2026-12-04T19:32:58+00:00",
- "aggiornato_it": "4 dicembre 2026",
+ "aggiornato": "2026-12-05T04:01:14+00:00",
+ "aggiornato_it": "5 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 370,
+ "totale": 371,
  "modelli": [
+  {
+   "id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha",
+   "created": 1796352012,
+   "context_length": 1048576,
+   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "video",
+     "file",
+     "audio"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file+audio+video->text"
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "max_completion_tokens": 943718
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max"
+    ],
+    "default_effort": "max"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "qwen/qwen4-35b-a3b",
    "name": "Qwen: Qwen4 35B A3B",
@@ -45,6 +85,23 @@
      "none"
     ],
     "default_effort": "high"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 25,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 40,
+     "strategy_and_ops_index": 44,
+     "legal_index": 35,
+     "healthcare_and_medical_index": 34,
+     "engineering_index": 32,
+     "economics_index": 35,
+     "cyber_index": null,
+     "openness_index": 39,
+     "multilingual_index": null,
+     "decision_index": null
+    }
    },
    "ha_versione_gratuita": false
   },
@@ -88,6 +145,23 @@
      "low"
     ],
     "default_effort": "max"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 47,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 53,
+     "strategy_and_ops_index": 55,
+     "legal_index": 46,
+     "healthcare_and_medical_index": 47,
+     "engineering_index": 51,
+     "economics_index": 50,
+     "cyber_index": null,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null
+    }
    },
    "ha_versione_gratuita": false
   },
@@ -1196,7 +1270,7 @@
      "engineering_index": 30,
      "economics_index": 29,
      "cyber_index": null,
-     "openness_index": null,
+     "openness_index": 39,
      "multilingual_index": null,
      "decision_index": null
     }
@@ -1662,6 +1736,51 @@
    "ha_versione_gratuita": false
   },
   {
+   "id": "anthropic/claude-mythos-5.2",
+   "name": "Anthropic: Claude Mythos 5.2",
+   "created": 1794189415,
+   "context_length": 1000000,
+   "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file->text"
+   },
+   "pricing": {
+    "prompt": "0.000008",
+    "completion": "0.00004",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.00001",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "high"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
    "id": "liquid/lfm-3-1.7b",
    "name": "LiquidAI: LFM3-1.7B",
    "created": 1794009477,
@@ -1942,12 +2061,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000417",
-    "completion": "0.0000012505",
-    "input_cache_read": "0.000000021"
+    "prompt": "0.000000834",
+    "completion": "0.000002501",
+    "input_cache_read": "0.000000042"
    },
    "top_provider": {
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -2119,6 +2238,96 @@
      "none"
     ],
     "default_effort": "medium"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "name": "Anthropic: Claude Mythos 5",
+   "created": 1793287254,
+   "context_length": 1000000,
+   "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file->text"
+   },
+   "pricing": {
+    "prompt": "0.00001",
+    "completion": "0.00005",
+    "input_cache_read": "0.000001",
+    "input_cache_write": "0.0000125",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "high"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "name": "Anthropic: Claude Mythos 5.1",
+   "created": 1793287252,
+   "context_length": 1000000,
+   "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file->text"
+   },
+   "pricing": {
+    "prompt": "0.00001",
+    "completion": "0.00005",
+    "input_cache_read": "0.00000025",
+    "input_cache_write": "0.0000125",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "high"
    },
    "ha_versione_gratuita": false
   },
@@ -2401,9 +2610,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -3000,7 +3209,8 @@
    "pricing": {
     "prompt": "0.000004",
     "completion": "0.00002",
-    "input_cache_read": "0.0000002"
+    "input_cache_read": "0.0000002",
+    "web_search": "0.0025"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -5395,9 +5605,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000007506",
-    "completion": "0.0000022509",
-    "input_cache_read": "0.0000000378"
+    "prompt": "0.000000834",
+    "completion": "0.000002501",
+    "input_cache_read": "0.000000042"
    },
    "top_provider": {
     "max_completion_tokens": 64000
@@ -7555,9 +7765,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000000825",
-    "completion": "0.00000033",
-    "input_cache_read": "0.000000020625"
+    "prompt": "0.000000132",
+    "completion": "0.000000528",
+    "input_cache_read": "0.000000033"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -9017,9 +9227,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.00000011",
+    "completion": "0.000000824",
+    "input_cache_read": "0.000000099"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9211,9 +9421,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000072684",
-    "completion": "0.0000015216",
-    "input_cache_read": "0.00000021"
+    "prompt": "0.00000050376",
+    "completion": "0.0000015851",
+    "input_cache_read": "0.00000023"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9418,9 +9628,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000065",
-    "completion": "0.00000341",
-    "input_cache_read": "0.00000015"
+    "prompt": "0.00000095",
+    "completion": "0.000004",
+    "input_cache_read": "0.00000016"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10391,9 +10601,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000083",
+    "completion": "0.000000122",
+    "input_cache_read": "0.000000075"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -11430,11 +11640,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.000003"
+    "prompt": "0.0000005",
+    "completion": "0.0000025",
+    "input_cache_read": "0.00000015"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "reasoning",
@@ -12142,8 +12353,8 @@
     "modality": "text+image+file+video->text"
    },
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000025"
+    "prompt": "0.00000033",
+    "completion": "0.00000275"
    },
    "top_provider": {
     "max_completion_tokens": 65535
@@ -12367,9 +12578,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000026",
-    "completion": "0.00000038",
-    "input_cache_read": "0.00000013"
+    "prompt": "0.000000259",
+    "completion": "0.0000008",
+    "input_cache_read": "0.00000014"
    },
    "top_provider": {
     "max_completion_tokens": 147456
@@ -13811,9 +14022,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000003",
-    "completion": "0.000000187",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.00000009",
+    "completion": "0.00000036"
    },
    "top_provider": {
     "max_completion_tokens": 117964
@@ -15999,35 +16209,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "anthracite-org/magnum-v4-72b",
-   "name": "Magnum v4 72B",
-   "created": 1729555200,
-   "context_length": 32768,
-   "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-2.5-72b-instruct).",
-   "hugging_face_id": "anthracite-org/magnum-v4-72b",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.0000025",
-    "completion": "0.000005",
-    "input_cache_read": "0.0000025"
-   },
-   "top_provider": {
-    "max_completion_tokens": 4096
-   },
-   "supported_parameters": [
-    "structured_outputs"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "meta-llama/llama-3.2-3b-instruct",
    "name": "Meta: Llama 3.2 3B Instruct",
    "created": 1727222400,
@@ -16574,65 +16755,10 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "mancer/weaver",
-   "name": "Mancer: Weaver (alpha)",
-   "created": 1690934400,
-   "context_length": 8000,
-   "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000005",
-    "input_cache_read": "0.0000003"
-   },
-   "top_provider": {
-    "max_completion_tokens": 6000
-   },
-   "supported_parameters": [],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "undi95/remm-slerp-l2-13b",
-   "name": "ReMM SLERP 13B",
-   "created": 1689984000,
-   "context_length": 6144,
-   "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
-   "hugging_face_id": "Undi95/ReMM-SLERP-L2-13B",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000005",
-    "input_cache_read": "0.0000002"
-   },
-   "top_provider": {
-    "max_completion_tokens": 5529
-   },
-   "supported_parameters": [
-    "structured_outputs"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "gryphe/mythomax-l2-13b",
    "name": "MythoMax 13B",
    "created": 1688256000,
-   "context_length": 8192,
+   "context_length": 4096,
    "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
    "hugging_face_id": "Gryphe/MythoMax-L2-13b",
    "architecture": {
@@ -16645,12 +16771,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000005",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000008",
+    "completion": "0.00000011"
    },
    "top_provider": {
-    "max_completion_tokens": 7372
+    "max_completion_tokens": 3686
    },
    "supported_parameters": [
     "structured_outputs"
