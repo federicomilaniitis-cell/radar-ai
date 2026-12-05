@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T04:01:14+00:00",
+ "aggiornato": "2026-12-05T13:57:48+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -104,8 +104,8 @@
    "tag": "ok",
    "tagT": "Prezzo giu'",
    "data": "2026-12-05",
-   "titolo": "Qwen3.6 35B A3B: il prezzo in entrata scende del 8%",
-   "testo": "Da $0,12 a $0,11 per milione di token in entrata.",
+   "titolo": "Qwen3.6 35B A3B: il prezzo in entrata scende del 7%",
+   "testo": "Da $0,11 a $0,102 per milione di token in entrata.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
    "id": "prezzo-qwen-qwen3-6-35b-a3bprompt"
   },
@@ -113,8 +113,8 @@
    "tag": "ok",
    "tagT": "Prezzo giu'",
    "data": "2026-12-05",
-   "titolo": "Qwen3.6 35B A3B: il prezzo in uscita scende del 8%",
-   "testo": "Da $0,9 a $0,824 per milione di token in uscita.",
+   "titolo": "Qwen3.6 35B A3B: il prezzo in uscita scende del 7%",
+   "testo": "Da $0,824 a $0,765 per milione di token in uscita.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
    "id": "prezzo-qwen-qwen3-6-35b-a3bcompletion"
   },
@@ -122,8 +122,8 @@
    "tag": "ok",
    "tagT": "Prezzo giu'",
    "data": "2026-12-05",
-   "titolo": "DeepSeek V4 Pro 0423: il prezzo in entrata scende del 31%",
-   "testo": "Da $0,727 a $0,504 per milione di token in entrata.",
+   "titolo": "DeepSeek V4 Pro 0423: il prezzo in entrata scende del 50%",
+   "testo": "Da $0,504 a $0,25 per milione di token in entrata.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
    "id": "prezzo-deepseek-deepseek-v4-proprompt"
   },
