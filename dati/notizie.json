@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-05T22:54:08+00:00",
+ "aggiornato": "2026-12-06T03:39:30+00:00",
  "notizie": [
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "Mistral Medium 3.5 viene spento fra 57 giorni",
+   "data": "2026-12-06",
+   "titolo": "Mistral Medium 3.5 viene spento fra 56 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-mistralai-mistral-medium-3-5"
@@ -13,8 +13,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "GPT-5 Image viene spento fra 6 giorni",
+   "data": "2026-12-06",
+   "titolo": "GPT-5 Image viene spento fra 5 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-11. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-gpt-5-image"
@@ -22,8 +22,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "GPT-5 Pro viene spento fra 6 giorni",
+   "data": "2026-12-06",
+   "titolo": "GPT-5 Pro viene spento fra 5 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-11. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-gpt-5-pro"
@@ -31,8 +31,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "GLM 4.5V viene spento fra 26 giorni",
+   "data": "2026-12-06",
+   "titolo": "GLM 4.5V viene spento fra 25 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-4-5v"
@@ -40,8 +40,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "GPT-5 viene spento fra 6 giorni",
+   "data": "2026-12-06",
+   "titolo": "GPT-5 viene spento fra 5 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-11. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-gpt-5"
@@ -49,8 +49,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "GPT-5 Mini viene spento fra 6 giorni",
+   "data": "2026-12-06",
+   "titolo": "GPT-5 Mini viene spento fra 5 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-11. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-gpt-5-mini"
@@ -58,8 +58,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "GPT-5 Nano viene spento fra 6 giorni",
+   "data": "2026-12-06",
+   "titolo": "GPT-5 Nano viene spento fra 5 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-11. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-gpt-5-nano"
@@ -67,8 +67,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "GLM 4.5 viene spento fra 26 giorni",
+   "data": "2026-12-06",
+   "titolo": "GLM 4.5 viene spento fra 25 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-4-5"
@@ -76,8 +76,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "o3 Pro viene spento fra 6 giorni",
+   "data": "2026-12-06",
+   "titolo": "o3 Pro viene spento fra 5 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-11. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-o3-pro"
@@ -85,8 +85,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "o3 viene spento fra 6 giorni",
+   "data": "2026-12-06",
+   "titolo": "o3 viene spento fra 5 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-11. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-o3"
@@ -94,11 +94,38 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-05",
-   "titolo": "Phi 4 viene spento fra 26 giorni",
+   "data": "2026-12-06",
+   "titolo": "Phi 4 viene spento fra 25 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-microsoft-phi-4"
+  },
+  {
+   "tag": "ok",
+   "tagT": "Prezzo giu'",
+   "data": "2026-12-06",
+   "titolo": "DeepSeek V4 Flash 0731: il prezzo in uscita scende del 33%",
+   "testo": "Da $0,27 a $0,18 per milione di token in uscita.",
+   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
+   "id": "prezzo-deepseek-deepseek-v4-flash-0731completion"
+  },
+  {
+   "tag": "ok",
+   "tagT": "Prezzo giu'",
+   "data": "2026-12-06",
+   "titolo": "Qwen3.6 35B A3B: il prezzo in entrata scende del 8%",
+   "testo": "Da $0,116 a $0,107 per milione di token in entrata.",
+   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
+   "id": "prezzo-qwen-qwen3-6-35b-a3bprompt"
+  },
+  {
+   "tag": "ok",
+   "tagT": "Prezzo giu'",
+   "data": "2026-12-06",
+   "titolo": "Qwen3.6 35B A3B: il prezzo in uscita scende del 7%",
+   "testo": "Da $0,867 a $0,805 per milione di token in uscita.",
+   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
+   "id": "prezzo-qwen-qwen3-6-35b-a3bcompletion"
   },
   {
    "tag": "ok",
@@ -126,24 +153,6 @@
    "testo": "Da $0,6 a $0,3 per milione di token in uscita.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
    "id": "prezzo-minimax-minimax-m3-1-flashcompletion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-05",
-   "titolo": "Qwen3.6 35B A3B: il prezzo in entrata scende del 7%",
-   "testo": "Da $0,11 a $0,102 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-qwen-qwen3-6-35b-a3bprompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-05",
-   "titolo": "Qwen3.6 35B A3B: il prezzo in uscita scende del 7%",
-   "testo": "Da $0,824 a $0,765 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-qwen-qwen3-6-35b-a3bcompletion"
   },
   {
    "tag": "ok",
@@ -207,15 +216,6 @@
    "testo": "Da $1 a $0,5 per milione di token in uscita.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
    "id": "prezzo-xiaomi-mimo-v2-6-flash-mopdcompletion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-03",
-   "titolo": "DeepSeek Pro Latest: il prezzo in uscita scende del 83%",
-   "testo": "Da $4,4 a $0,768 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo--deepseek-deepseek-pro-latestcompletion"
   }
  ]
 }
