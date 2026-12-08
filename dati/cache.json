@@ -1,16 +1,57 @@
 {
- "aggiornato": "2026-12-08T05:30:48+00:00",
+ "aggiornato": "2026-12-08T22:10:49+00:00",
  "aggiornato_it": "8 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 363,
+ "totale": 364,
  "modelli": [
   {
-   "id": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "created": 1796352012,
+   "id": "google/gemini-nano-banana-3",
+   "name": "Google: Nano Banana 3",
+   "created": 1796749366,
+   "context_length": 131072,
+   "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+   "architecture": {
+    "input_modalities": [
+     "image",
+     "text"
+    ],
+    "output_modalities": [
+     "image",
+     "text"
+    ],
+    "modality": "text+image->text+image"
+   },
+   "pricing": {
+    "prompt": "0.0000015",
+    "completion": "0.0000075",
+    "web_search": "0.014"
+   },
+   "top_provider": {
+    "max_completion_tokens": 65536
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "high",
+     "minimal",
+     "none"
+    ],
+    "default_effort": "minimal"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "meta/muse-ember-1.1:free",
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "created": 1796741635,
    "context_length": 1048576,
-   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-   "expiration_date": "2026-12-08",
+   "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
    "architecture": {
     "input_modalities": [
      "text",
@@ -29,7 +70,7 @@
     "completion": "0"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 524288
    },
    "supported_parameters": [
     "reasoning",
@@ -39,11 +80,16 @@
    "reasoning": {
     "mandatory": true,
     "supported_efforts": [
-     "max"
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "minimal"
     ],
     "default_effort": "max"
    },
-   "ha_versione_gratuita": false
+   "ha_versione_gratuita": true
   },
   {
    "id": "qwen/qwen4-35b-a3b",
@@ -845,9 +891,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000002475",
-    "completion": "0.000000099",
-    "input_cache_read": "0.00000001176"
+    "prompt": "0.00000006",
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000012"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -2700,9 +2746,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -4708,9 +4754,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000003",
+    "prompt": "0.0000001259",
     "completion": "0.0000044",
-    "input_cache_read": "0.0000003"
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -5173,7 +5219,7 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000000503",
+    "prompt": "0.00000005",
     "completion": "0.00000048",
     "input_cache_read": "0.000000018"
    },
@@ -5685,6 +5731,7 @@
    "context_length": 1048576,
    "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
    "hugging_face_id": "tencent/Hy4-preview",
+   "expiration_date": "2026-12-09",
    "architecture": {
     "input_modalities": [
      "text"
@@ -5780,9 +5827,10 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.00000047",
-    "input_cache_read": "0.000000016"
+    "prompt": "0.000000113",
+    "completion": "0.000000382",
+    "input_cache_read": "0.000000014",
+    "input_cache_write": "0.000000177"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -5835,9 +5883,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000399",
-    "completion": "0.0000000784",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.000000105",
+    "completion": "0.00000034",
+    "input_cache_read": "0.00000002"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -6364,9 +6412,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000003",
+    "prompt": "0.0000001259",
     "completion": "0.0000044",
-    "input_cache_read": "0.0000003"
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -6831,12 +6879,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000018",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.0000000458",
+    "completion": "0.00000027",
+    "input_cache_read": "0.000000035"
    },
    "top_provider": {
-    "max_completion_tokens": 384000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -7855,9 +7903,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000132",
-    "completion": "0.000000528",
-    "input_cache_read": "0.000000033"
+    "prompt": "0.0000000825",
+    "completion": "0.00000033",
+    "input_cache_read": "0.000000020625"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -8439,10 +8487,10 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000032",
-    "completion": "0.00000128",
-    "input_cache_read": "0.000000064",
-    "input_cache_write": "0.0000004"
+    "prompt": "0.0000002208",
+    "completion": "0.0000008808",
+    "input_cache_read": "0.0000000448",
+    "input_cache_write": "0.0000002752"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -9333,9 +9381,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9387,9 +9435,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000025",
+    "prompt": "0.000000249",
     "completion": "0.00000243",
-    "input_cache_read": "0.000000025"
+    "input_cache_read": "0.0000000249"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9527,9 +9575,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000089",
-    "completion": "0.0000015069",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000064234",
+    "completion": "0.0000015722",
+    "input_cache_read": "0.00000021"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9833,9 +9881,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000014",
-    "completion": "0.0000044",
-    "input_cache_read": "0.00000026"
+    "prompt": "0.0000007644",
+    "completion": "0.0000024024",
+    "input_cache_read": "0.00000014196"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -9887,9 +9935,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000004455",
-    "completion": "0.00000016335",
-    "input_cache_read": "0.0000000125"
+    "prompt": "0.0000000765",
+    "completion": "0.0000002295",
+    "input_cache_read": "0.00000003825"
    },
    "top_provider": {
     "max_completion_tokens": 235929

@@ -1,15 +1,6 @@
 {
- "aggiornato": "2026-12-08T05:30:48+00:00",
+ "aggiornato": "2026-12-08T22:10:49+00:00",
  "notizie": [
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-08",
-   "titolo": "Tinsel Alpha viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-08. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-stealth-tinsel-alpha"
-  },
   {
    "tag": "crit",
    "tagT": "Chiusura",
@@ -18,6 +9,15 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-15. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-inclusionai-ling-3-0-flash-vl"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-08",
+   "titolo": "Hy4 preview viene spento fra 1 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-09. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-tencent-hy4-preview"
   },
   {
    "tag": "crit",
@@ -130,6 +130,15 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
+   "data": "2026-12-08",
+   "titolo": "Tinsel Alpha viene spento fra 0 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-08. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-stealth-tinsel-alpha"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
    "data": "2026-12-07",
    "titolo": "Mistral Medium 3.5 viene spento fra 55 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-31. Dopo, le richieste smettono di funzionare.",
@@ -207,15 +216,6 @@
    "testo": "Da $0,259 a $0,28 per milione di token in entrata.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo sale: vale la pena rifare due conti.",
    "id": "prezzo-deepseek-deepseek-v3-2prompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-06",
-   "titolo": "DeepSeek V4 Flash 0731: il prezzo in uscita scende del 33%",
-   "testo": "Da $0,27 a $0,18 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-deepseek-deepseek-v4-flash-0731completion"
   }
  ]
 }
