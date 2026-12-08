@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-07T16:35:05+00:00",
+ "aggiornato": "2026-12-08T05:30:48+00:00",
  "paper": [
   {
-   "titolo": "CENT$: Cost-Efficient Token Serving at Scale",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07902v1",
-   "id": "2612.07902v1",
-   "sommario": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but i"
+   "titolo": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
+   "data": "2026-12-07",
+   "url": "http://arxiv.org/abs/2612.10366v1",
+   "id": "2612.10366v1",
+   "sommario": "Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch. Meanwhile, converting an offline model to a few-step streaming generator under lightweight fine-tuning easily degrades model perform"
   },
   {
-   "titolo": "Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07812v1",
-   "id": "2612.07812v1",
-   "sommario": "Visual Geometry Grounded Transformer (VGGT) delivers strong Performance across multi-view 3D geometric perception tasks, yet its quadratic global attention overhead hinders efficient inference especially for long sequences. Most of existing training-free methods mitigate this con"
+   "titolo": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+   "data": "2026-12-07",
+   "url": "http://arxiv.org/abs/2612.10360v1",
+   "id": "2612.10360v1",
+   "sommario": "In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evi"
   },
   {
-   "titolo": "What a KV-Cache Trace Must Preserve for Replay",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07778v1",
-   "id": "2612.07778v1",
-   "sommario": "One parent reference and one fresh-block count per request reconstruct which complete prompt prefixes share KV-cache identity. Given a fixed touch sequence, corresponding initial state and policy inputs, this relation preserves serial replay under label-equivariant transitions. A"
+   "titolo": "Source Motion Forcing for Trajectory-Consistent Causal Video Generation",
+   "data": "2026-12-07",
+   "url": "http://arxiv.org/abs/2612.10325v1",
+   "id": "2612.10325v1",
+   "sommario": "Block-causal autoregressive (AR) video diffusion is widely adopted for streaming generation and world modeling because it pairs parallel teacher-forcing flow matching (FM) during training with key-value (KV) caching at inference. However, FM supervises denoising only at noisy fut"
   },
   {
-   "titolo": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07748v1",
-   "id": "2612.07748v1",
-   "sommario": "On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of reinforcement learning, waits for every rol"
+   "titolo": "GALA: Global Amortized Latent Attention for KV Cache Compression",
+   "data": "2026-12-06",
+   "url": "http://arxiv.org/abs/2612.10105v1",
+   "id": "2612.10105v1",
+   "sommario": "Key-value (KV) cache memory dominates long-context LLM inference, and looped models amplify this cost by caching separate states across recurrent passes. Independent per-layer compression ignores cross-visit redundancy and degrades sharply under tight budgets. We propose Global A"
   },
   {
-   "titolo": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07680v1",
-   "id": "2612.07680v1",
-   "sommario": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reuse directly. Local corrections thus requ"
+   "titolo": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+   "data": "2026-12-06",
+   "url": "http://arxiv.org/abs/2612.10052v1",
+   "id": "2612.10052v1",
+   "sommario": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either re-assess the whole memory at"
   },
   {
-   "titolo": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07603v1",
-   "id": "2612.07603v1",
-   "sommario": "Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state is the scarce resource: prefix caching needs copies of it, and engines either reserve several full-precision state slot"
+   "titolo": "Making Self-Play Generalize for LLM Recursive Self-Improvement",
+   "data": "2026-12-06",
+   "url": "http://arxiv.org/abs/2612.09570v1",
+   "id": "2612.09570v1",
+   "sommario": "Autonomous self-play offers a scalable path beyond human-curated data for LLM recursive self-improvement (RSI), yet existing methods reward proposers solely for matching an intermediate solver pass rate (~50%). We show that this difficulty-only objective suffers from directional "
   },
   {
-   "titolo": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07418v1",
-   "id": "2612.07418v1",
-   "sommario": "Graphical user interface (GUI) agents powered by vision-language models use high-resolution screenshots to operate mobile, desktop, and web interfaces. The resulting long multimodal interaction histories increase key-value (KV) cache storage requirements and decoding costs, raisi"
+   "titolo": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
+   "data": "2026-12-06",
+   "url": "http://arxiv.org/abs/2612.09494v1",
+   "id": "2612.09494v1",
+   "sommario": "Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear-projection weights to {-1, 0, +1}, which makes them attractive for inference on the user's own machine at batch size one. Unfortunately, decoding a ternary LLM is limited by data movement: each token"
   },
   {
-   "titolo": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07395v1",
-   "id": "2612.07395v1",
-   "sommario": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput"
+   "titolo": "Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation",
+   "data": "2026-12-05",
+   "url": "http://arxiv.org/abs/2612.09212v1",
+   "id": "2612.09212v1",
+   "sommario": "Transformer-based monocular depth estimators are accurate but costly, spending the same amount of computation on every scene regardless of its geometric complexity. While token reduction offers a possible remedy, existing token reduction methods ignore scene geometry. In this wor"
   },
   {
-   "titolo": "RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07388v1",
-   "id": "2612.07388v1",
-   "sommario": "Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of capacity for more requests (the capacity wall), and"
+   "titolo": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+   "data": "2026-12-05",
+   "url": "http://arxiv.org/abs/2612.08874v1",
+   "id": "2612.08874v1",
+   "sommario": "Looped Transformers reduce the memory required for model weights by repeatedly applying the same Transformer blocks, at the cost of increased decoding latency on mobile devices. Existing methods reduce this latency by drafting tokens for parallel verification, but sequential depe"
   },
   {
-   "titolo": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07278v1",
-   "id": "2612.07278v1",
-   "sommario": "High-fidelity driving scene reconstruction relies on photorealistic novel-view supervision, yet existing diffusion-based methods incur substantial computational costs due to uniform denoising across spatial regions, ignoring the heterogeneous convergence behavior of visual tokens"
+   "titolo": "QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction",
+   "data": "2026-12-05",
+   "url": "http://arxiv.org/abs/2612.08713v1",
+   "id": "2612.08713v1",
+   "sommario": "Key--Value (KV) cache eviction is a powerful technique for long-context inference in large language models, bounding the memory and latency of decoding by keeping only a fixed budget of cached pairs. Existing training-free methods keep the pairs that are atypical in a single chan"
   },
   {
-   "titolo": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.07005v1",
-   "id": "2612.07005v1",
-   "sommario": "Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture halves prefill computation by splitting the model into an encoder and a decoder"
+   "titolo": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms",
+   "data": "2026-12-05",
+   "url": "http://arxiv.org/abs/2612.08683v1",
+   "id": "2612.08683v1",
+   "sommario": "In multi-agent LLM systems, workers usually communicate with the coordinator in English, which then needs to be decoded token by token. Direct internal state transfer avoids the decoding process but it is unclear how much information can be transferred between models of different"
   },
   {
-   "titolo": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
-   "data": "2026-12-04",
-   "url": "http://arxiv.org/abs/2612.06975v1",
-   "id": "2612.06975v1",
-   "sommario": "Compressing the visual key-value (KV) cache of vision-and-language navigation (VLN) agents involves two decisions: which entries to retain and at what precision to store them. Hybrid methods typically derive both decisions from a single attention-based importance ranking, which a"
+   "titolo": "EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices",
+   "data": "2026-12-05",
+   "url": "http://arxiv.org/abs/2612.08632v1",
+   "id": "2612.08632v1",
+   "sommario": "Deploying Large Language Models (LLMs) in edge-native environments is fundamentally bottlenecked by dual Zero-Prior dynamics: transient hardware capabilities and stochastic wireless connectivity. Consequently, existing distributed inference systems are trapped in an Optimization "
   }
  ]
 }
