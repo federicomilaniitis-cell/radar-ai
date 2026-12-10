@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-09T07:25:14+00:00",
- "aggiornato_it": "9 dicembre 2026",
+ "aggiornato": "2026-12-10T01:14:08+00:00",
+ "aggiornato_it": "10 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 364,
+ "totale": 363,
  "modelli": [
   {
    "id": "google/gemini-nano-banana-3",
@@ -110,9 +110,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000036",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000024",
+    "completion": "0.000000144",
+    "input_cache_read": "0.0000000012"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -791,6 +791,23 @@
     ],
     "default_effort": "medium"
    },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 24,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 39,
+     "strategy_and_ops_index": 44,
+     "legal_index": 33,
+     "healthcare_and_medical_index": 35,
+     "engineering_index": 32,
+     "economics_index": 34,
+     "cyber_index": null,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
    "ha_versione_gratuita": false
   },
   {
@@ -1405,7 +1422,7 @@
    "id": "inclusionai/ling-3.2-flash",
    "name": "inclusionAI: Ling 3.2 Flash",
    "created": 1794591958,
-   "context_length": 262144,
+   "context_length": 1048576,
    "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
    "hugging_face_id": "inclusionAI/Ling-3.2-flash",
    "architecture": {
@@ -1447,7 +1464,7 @@
      "engineering_index": 37,
      "economics_index": 41,
      "cyber_index": null,
-     "openness_index": null,
+     "openness_index": 39,
      "multilingual_index": null,
      "decision_index": null
     }
@@ -2806,12 +2823,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.0000002",
-    "input_cache_read": "0.000000001"
+    "prompt": "0.000000045",
+    "completion": "0.00000025",
+    "input_cache_read": "0.0000000025"
    },
    "top_provider": {
-    "max_completion_tokens": 384000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -4754,9 +4771,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002927",
+    "prompt": "0.0000001294",
     "completion": "0.0000044",
-    "input_cache_read": "0.00000029"
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -5725,48 +5742,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "tencent/hy4-preview",
-   "name": "Tencent: Hy4 preview",
-   "created": 1787897375,
-   "context_length": 1048576,
-   "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
-   "hugging_face_id": "tencent/Hy4-preview",
-   "expiration_date": "2026-12-09",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.000000834",
-    "completion": "0.000002501",
-    "input_cache_read": "0.000000042"
-   },
-   "top_provider": {
-    "max_completion_tokens": 262144
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true,
-    "supported_efforts": [
-     "high",
-     "low",
-     "none"
-    ],
-    "default_effort": "high"
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "~z-ai/glm-flash-latest",
    "name": "Z.ai: GLM Flash Latest",
    "created": 1787817633,
@@ -5784,7 +5759,7 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000399",
+    "prompt": "0.0000000356",
     "completion": "0.0000000784",
     "input_cache_read": "0.00000003"
    },
@@ -5883,12 +5858,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000042",
-    "completion": "0.000000184",
-    "input_cache_read": "0.000000041"
+    "prompt": "0.000000105",
+    "completion": "0.00000034",
+    "input_cache_read": "0.00000002"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 131072
    },
    "supported_parameters": [
     "reasoning",
@@ -6089,7 +6064,7 @@
     "input_cache_read": "0.00000022"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -6412,9 +6387,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002927",
+    "prompt": "0.0000001294",
     "completion": "0.0000044",
-    "input_cache_read": "0.00000029"
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -6531,12 +6506,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000016",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.000000025",
+    "completion": "0.0000001",
+    "input_cache_read": "0.000000005"
    },
    "top_provider": {
-    "max_completion_tokens": 32768
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "reasoning",
@@ -6879,12 +6854,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000000458",
-    "completion": "0.00000027",
-    "input_cache_read": "0.000000035"
+    "prompt": "0.00000006",
+    "completion": "0.00000018",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 384000
    },
    "supported_parameters": [
     "reasoning",
@@ -7270,9 +7245,9 @@
     "modality": "text+image+audio->text"
    },
    "pricing": {
-    "prompt": "0.000001",
-    "completion": "0.00000405",
-    "input_cache_read": "0.00000017"
+    "prompt": "0.00000125",
+    "completion": "0.0000050625",
+    "input_cache_read": "0.0000002125"
    },
    "top_provider": {
     "max_completion_tokens": 471859
@@ -8371,9 +8346,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.0000024",
-    "input_cache_read": "0.00000012"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000006"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -9381,12 +9356,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000001",
+    "prompt": "0.00000012",
     "completion": "0.0000009",
-    "input_cache_read": "0.00000005"
+    "input_cache_read": "0.000000108"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -9575,9 +9550,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000089",
-    "completion": "0.0000015069",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000058488",
+    "completion": "0.0000015286",
+    "input_cache_read": "0.00000022"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9881,9 +9856,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000014",
-    "completion": "0.0000044",
-    "input_cache_read": "0.00000026"
+    "prompt": "0.0000009394",
+    "completion": "0.0000029524",
+    "input_cache_read": "0.00000017446"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -9935,9 +9910,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000027",
-    "input_cache_read": "0.000000045"
+    "prompt": "0.00000004455",
+    "completion": "0.00000016335",
+    "input_cache_read": "0.0000000125"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10041,11 +10016,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.0000004"
+    "prompt": "0.0000001",
+    "completion": "0.00000034",
+    "input_cache_read": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 65024
    },
    "supported_parameters": [
     "reasoning",

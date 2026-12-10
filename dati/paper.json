@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T07:25:14+00:00",
+ "aggiornato": "2026-12-10T01:14:08+00:00",
  "paper": [
   {
    "titolo": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
