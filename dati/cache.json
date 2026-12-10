@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-10T01:14:08+00:00",
+ "aggiornato": "2026-12-10T20:30:09+00:00",
  "aggiornato_it": "10 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 363,
+ "totale": 362,
  "modelli": [
   {
    "id": "google/gemini-nano-banana-3",
@@ -31,7 +31,6 @@
    },
    "supported_parameters": [
     "reasoning",
-    "structured_outputs",
     "tools"
    ],
    "reasoning": {
@@ -354,7 +353,8 @@
    "pricing": {
     "prompt": "0.000001",
     "completion": "0.000003",
-    "input_cache_read": "0.00000003"
+    "input_cache_read": "0.00000003",
+    "web_search": "0.012"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -2527,51 +2527,7 @@
     ],
     "default_effort": "high"
    },
-   "ha_versione_gratuita": true
-  },
-  {
-   "id": "particle-ai/particle-1:free",
-   "name": "Particle AI: Particle-1 (free)",
-   "created": 1793207893,
-   "context_length": 1048576,
-   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image->text"
-   },
-   "pricing": {
-    "prompt": "0",
-    "completion": "0"
-   },
-   "top_provider": {
-    "max_completion_tokens": 943718
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true,
-    "supported_efforts": [
-     "max",
-     "xhigh",
-     "high",
-     "medium",
-     "low",
-     "minimal",
-     "none"
-    ],
-    "default_effort": "high"
-   },
-   "ha_versione_gratuita": true
+   "ha_versione_gratuita": false
   },
   {
    "id": "openai/gpt-6.1-terra-pro",
@@ -2763,9 +2719,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -4771,9 +4727,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000001294",
-    "completion": "0.0000044",
-    "input_cache_read": "0.00000013"
+    "prompt": "0.0000001386",
+    "completion": "0.0000004158",
+    "input_cache_read": "0.00000000441"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -6387,9 +6343,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000001294",
-    "completion": "0.0000044",
-    "input_cache_read": "0.00000013"
+    "prompt": "0.00000055",
+    "completion": "0.000002",
+    "input_cache_read": "0.0000003"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -7878,9 +7834,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000132",
-    "completion": "0.000000528",
-    "input_cache_read": "0.000000033"
+    "prompt": "0.0000000825",
+    "completion": "0.00000033",
+    "input_cache_read": "0.000000020625"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -9149,9 +9105,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000001453",
-    "completion": "0.0000122894",
-    "input_cache_read": "0.00000014"
+    "prompt": "0.000000192",
+    "completion": "0.0000159",
+    "input_cache_read": "0.000000182"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -9550,9 +9506,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000058488",
-    "completion": "0.0000015286",
-    "input_cache_read": "0.00000022"
+    "prompt": "0.00000068459",
+    "completion": "0.0000015581",
+    "input_cache_read": "0.00000021"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9910,9 +9866,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000004455",
-    "completion": "0.00000016335",
-    "input_cache_read": "0.0000000125"
+    "prompt": "0.0000000765",
+    "completion": "0.0000002295",
+    "input_cache_read": "0.00000003825"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10016,12 +9972,11 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.00000034",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.0000002",
+    "completion": "0.0000004"
    },
    "top_provider": {
-    "max_completion_tokens": 65024
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "reasoning",
@@ -11502,12 +11457,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000005",
-    "completion": "0.0000036",
-    "input_cache_read": "0.0000003"
+    "prompt": "0.00000045",
+    "completion": "0.000003",
+    "input_cache_read": "0.00000022"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 81920
    },
    "supported_parameters": [
     "reasoning",
