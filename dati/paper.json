@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-10T20:30:09+00:00",
+ "aggiornato": "2026-12-11T11:53:20+00:00",
  "paper": [
   {
-   "titolo": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15307v1",
-   "id": "2612.15307v1",
-   "sommario": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded "
+   "titolo": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.17084v1",
+   "id": "2612.17084v1",
+   "sommario": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an un"
   },
   {
-   "titolo": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15197v1",
-   "id": "2612.15197v1",
-   "sommario": "Conventional prefill-decode disaggregation separates phase computation but confines all key-value (KV) caches to decode-side high-bandwidth memory (HBM). Native sparse attention makes this capacity limit the main bottleneck: although it reduces per-step KV reads, the complete KV "
+   "titolo": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.17080v1",
+   "id": "2612.17080v1",
+   "sommario": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies e"
   },
   {
-   "titolo": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15178v1",
-   "id": "2612.15178v1",
-   "sommario": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one mem"
+   "titolo": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16402v1",
+   "id": "2612.16402v1",
+   "sommario": "Key-value (KV) cache sharing enables on-device large language models (LLMs) to improve inference accuracy by reusing latent representations from a more capable LLM at a base station. However, serving diverse request from multiple clients incurs heterogeneous communication and com"
   },
   {
-   "titolo": "RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15158v1",
-   "id": "2612.15158v1",
-   "sommario": "Autoregressive video diffusion enables continuous generation with a fixed-size key-value (KV) cache, yet long rollouts still suffer from identity drift and quality degradation. Recent sink-based approaches retain opening frames as persistent anchors and remap their temporal posit"
+   "titolo": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16393v1",
+   "id": "2612.16393v1",
+   "sommario": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchronous RL, new policy versions arrive while long-tailed trajectories from older versions are still decodi"
   },
   {
-   "titolo": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15049v1",
-   "id": "2612.15049v1",
-   "sommario": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same flash banks, one KV write can stall an entire weight scan fo"
+   "titolo": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16389v1",
+   "id": "2612.16389v1",
+   "sommario": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and low"
   },
   {
-   "titolo": "Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.14893v1",
-   "id": "2612.14893v1",
-   "sommario": "Distributed large language model (LLM) serving increasingly adopts prefill--decode (PD) disaggregation, where prefill and decode phases are provisioned on separate instances. However, efficient routing remains challenging: prefill routing must balance KV-cache reuse and load dist"
+   "titolo": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16326v1",
+   "id": "2612.16326v1",
+   "sommario": "Vision-language model (VLM) inference can be accelerated through visual-token reduction, structured pruning, quantization, and runtime optimization. However, optimizations effective in isolation may violate quality constraints or fail to deliver end-to-end (E2E) speedups when com"
   },
   {
-   "titolo": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.14712v1",
-   "id": "2612.14712v1",
-   "sommario": "Looped language models offer a natural way to allocate computation across tokens: one token can exit after a few recurrent steps while another continues looping. A learned exit head implicitly defines a distribution over depths, and each depth provides its own next-token distribu"
+   "titolo": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16323v1",
+   "id": "2612.16323v1",
+   "sommario": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by "
   },
   {
-   "titolo": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.14543v1",
-   "id": "2612.14543v1",
-   "sommario": "Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM. Sparse attention reduces decode-time KV-read bandwidth demand by accessing only a small subset of historical KV entries at each step, making SSD offloading"
+   "titolo": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16243v1",
+   "id": "2612.16243v1",
+   "sommario": "KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains and latency reductions in their research prototypes, yet they rarely make their way into production serving engines (e.g., vLLM, SGLang). The re"
   },
   {
-   "titolo": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.14495v1",
-   "id": "2612.14495v1",
-   "sommario": "Vision-Language-Action (VLA) models have emerged as a powerful paradigm for closed-loop robot control, yet their limited memory remains a critical bottleneck for long-horizon embodied manipulation. Existing memory-augmented VLAs typically rely on short temporal windows, recurrent"
+   "titolo": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+   "data": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16206v1",
+   "id": "2612.16206v1",
+   "sommario": "Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel insta"
   },
   {
-   "titolo": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models",
+   "titolo": "StruC: Structured SVG Generation via Contour Latent Flow",
    "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.14464v1",
-   "id": "2612.14464v1",
-   "sommario": "High-resolution vision-language models process numerous visual tokens, making inference computationally expensive. Visual token pruning reduces this cost, but many methods focus on single-turn inference. In multi-turn interactions, users may ask different questions about the same"
+   "url": "http://arxiv.org/abs/2612.15910v1",
+   "id": "2612.15910v1",
+   "sommario": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spa"
   },
   {
-   "titolo": "Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration",
+   "titolo": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
    "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.14422v1",
-   "id": "2612.14422v1",
-   "sommario": "LLM decoding at million-token scale faces complementary hardware limitations: GPUs provide sufficient compute but lack KV cache capacity, while computational storage devices (CSDs) can hold much larger KV caches but suffer from limited compute for attention. We observe that long-"
+   "url": "http://arxiv.org/abs/2612.15818v1",
+   "id": "2612.15818v1",
+   "sommario": "Key-value (KV) caching allows an autoregressive language model to generate tokens without recomputing its context, but the cache grows linearly with sequence length, so that GPU memory becomes the bottleneck. Existing compression methods rely on token eviction, quantization, syst"
   },
   {
-   "titolo": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+   "titolo": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
    "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.14415v1",
-   "id": "2612.14415v1",
-   "sommario": "KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every link of an evidence chain. On MuSiQue, SnapKV keeps 90.5% of gold-evidence tokens a"
+   "url": "http://arxiv.org/abs/2612.15798v1",
+   "id": "2612.15798v1",
+   "sommario": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, examine how these accelerators perform in large, interconnec"
   }
  ]
 }

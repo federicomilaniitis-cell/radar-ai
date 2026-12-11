@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-10T20:30:09+00:00",
- "aggiornato_it": "10 dicembre 2026",
+ "aggiornato": "2026-12-11T11:53:20+00:00",
+ "aggiornato_it": "11 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 362,
+ "totale": 361,
  "modelli": [
   {
    "id": "google/gemini-nano-banana-3",
@@ -624,7 +624,7 @@
     "input_cache_read": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 64000
    },
    "supported_parameters": [
     "reasoning",
@@ -2214,12 +2214,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000834",
-    "completion": "0.000002501",
-    "input_cache_read": "0.000000042"
+    "prompt": "0.000000417",
+    "completion": "0.0000012505",
+    "input_cache_read": "0.000000021"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -2719,9 +2719,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -4727,9 +4727,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000001386",
-    "completion": "0.0000004158",
-    "input_cache_read": "0.00000000441"
+    "prompt": "0.00000054912",
+    "completion": "0.00000164736",
+    "input_cache_read": "0.000000017472"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -4768,9 +4768,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.0000002",
-    "input_cache_read": "0.000000001"
+    "prompt": "0.000000026",
+    "completion": "0.00000026",
+    "input_cache_read": "0.0000000013"
    },
    "top_provider": {
     "max_completion_tokens": 384000
@@ -7818,64 +7818,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "tencent/hy3",
-   "name": "Tencent: Hy3",
-   "created": 1783344048,
-   "context_length": 262144,
-   "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-   "hugging_face_id": "tencent/Hy3",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.0000000825",
-    "completion": "0.00000033",
-    "input_cache_read": "0.000000020625"
-   },
-   "top_provider": {
-    "max_completion_tokens": 128000
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true,
-    "supported_efforts": [
-     "high",
-     "low",
-     "none"
-    ],
-    "default_effort": "high"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 44,
-     "multilingual_index": null,
-     "decision_index": null
-    }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "anthropic/claude-sonnet-5",
    "name": "Anthropic: Claude Sonnet 5",
    "created": 1782843083,
@@ -9506,9 +9448,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000068459",
+    "prompt": "0.00000079613",
     "completion": "0.0000015581",
-    "input_cache_read": "0.00000021"
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9866,9 +9808,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000765",
-    "completion": "0.0000002295",
-    "input_cache_read": "0.00000003825"
+    "prompt": "0.00000009",
+    "completion": "0.00000027",
+    "input_cache_read": "0.000000045"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10686,9 +10628,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000083",
+    "completion": "0.000000122",
+    "input_cache_read": "0.000000075"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -13642,12 +13584,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000011",
-    "input_cache_read": "0.00000007"
+    "prompt": "0.00000009",
+    "completion": "0.0000011"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs",
