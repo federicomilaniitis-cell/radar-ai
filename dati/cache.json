@@ -1,9 +1,73 @@
 {
- "aggiornato": "2026-12-11T11:53:20+00:00",
- "aggiornato_it": "11 dicembre 2026",
+ "aggiornato": "2026-12-12T08:32:36+00:00",
+ "aggiornato_it": "12 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 361,
+ "totale": 358,
  "modelli": [
+  {
+   "id": "openai/gpt-6.3-astra",
+   "name": "OpenAI: GPT-6.3 Astra",
+   "created": 1796996550,
+   "context_length": 1050000,
+   "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+   "architecture": {
+    "input_modalities": [
+     "file",
+     "image",
+     "text",
+     "audio"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file+audio->text"
+   },
+   "pricing": {
+    "prompt": "0.000008",
+    "completion": "0.00004",
+    "input_cache_read": "0.0000004",
+    "input_cache_write": "0.00001",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "medium"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 64,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 61,
+     "strategy_and_ops_index": 63,
+     "legal_index": 59,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 68,
+     "economics_index": 62,
+     "cyber_index": null,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "google/gemini-nano-banana-3",
    "name": "Google: Nano Banana 3",
@@ -668,6 +732,7 @@
    "context_length": 131072,
    "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
    "hugging_face_id": "inclusionAI/LingSante-3.1-air-VL",
+   "expiration_date": "2027-01-10",
    "architecture": {
     "input_modalities": [
      "text",
@@ -1422,7 +1487,7 @@
    "id": "inclusionai/ling-3.2-flash",
    "name": "inclusionAI: Ling 3.2 Flash",
    "created": 1794591958,
-   "context_length": 1048576,
+   "context_length": 262144,
    "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
    "hugging_face_id": "inclusionAI/Ling-3.2-flash",
    "architecture": {
@@ -1718,8 +1783,8 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000005",
+    "prompt": "0.0000003",
+    "completion": "0.000001",
     "input_cache_read": "0.00000003"
    },
    "top_provider": {
@@ -2779,12 +2844,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000045",
-    "completion": "0.00000025",
-    "input_cache_read": "0.0000000025"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    },
    "supported_parameters": [
     "reasoning",
@@ -4861,18 +4926,20 @@
     "input_modalities": [
      "file",
      "image",
-     "text"
+     "text",
+     "audio"
     ],
     "output_modalities": [
      "text"
     ],
-    "modality": "text+image+file->text"
+    "modality": "text+image+file+audio->text"
    },
    "pricing": {
     "prompt": "0.000008",
     "completion": "0.00004",
     "input_cache_read": "0.0000004",
-    "input_cache_write": "0.00001"
+    "input_cache_write": "0.00001",
+    "web_search": "0.01"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -5192,12 +5259,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
+    "prompt": "0.00000005",
     "completion": "0.00000048",
-    "input_cache_read": "0.0000000024"
+    "input_cache_read": "0.000000018"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -5363,7 +5430,8 @@
    "pricing": {
     "prompt": "0.000002",
     "completion": "0.000006",
-    "input_cache_read": "0.00000025"
+    "input_cache_read": "0.00000025",
+    "input_cache_write": "0.0000025"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -5758,10 +5826,10 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000113",
-    "completion": "0.000000382",
-    "input_cache_read": "0.000000014",
-    "input_cache_write": "0.000000177"
+    "prompt": "0.00000015",
+    "completion": "0.00000047",
+    "input_cache_read": "0.000000016",
+    "input_cache_write": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -5814,8 +5882,8 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000105",
-    "completion": "0.00000034",
+    "prompt": "0.000000074",
+    "completion": "0.00000024",
     "input_cache_read": "0.00000002"
    },
    "top_provider": {
@@ -6144,12 +6212,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000196",
-    "input_cache_read": "0.000000059"
+    "prompt": "0.00000004",
+    "completion": "0.00000135",
+    "input_cache_read": "0.000000018"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -6462,12 +6530,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000025",
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000005"
+    "prompt": "0.00000005",
+    "completion": "0.00000016",
+    "input_cache_read": "0.00000001"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -7201,12 +7269,12 @@
     "modality": "text+image+audio->text"
    },
    "pricing": {
-    "prompt": "0.00000125",
-    "completion": "0.0000050625",
-    "input_cache_read": "0.0000002125"
+    "prompt": "0.0000012",
+    "completion": "0.000005",
+    "input_cache_read": "0.00000027"
    },
    "top_provider": {
-    "max_completion_tokens": 471859
+    "max_completion_tokens": 262144
    },
    "supported_parameters": [
     "reasoning",
@@ -9254,9 +9322,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000116",
+    "completion": "0.000000869",
+    "input_cache_read": "0.000000104"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9448,8 +9516,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000079613",
-    "completion": "0.0000015581",
+    "prompt": "0.00000089",
+    "completion": "0.0000015069",
     "input_cache_read": "0.0000002"
    },
    "top_provider": {
@@ -9655,9 +9723,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000095",
-    "completion": "0.000004",
-    "input_cache_read": "0.00000016"
+    "prompt": "0.00000065",
+    "completion": "0.00000341",
+    "input_cache_read": "0.00000015"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -9808,9 +9876,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000027",
-    "input_cache_read": "0.000000045"
+    "prompt": "0.0000000675",
+    "completion": "0.0000002025",
+    "input_cache_read": "0.00000003375"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10628,9 +10696,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000083",
-    "completion": "0.000000122",
-    "input_cache_read": "0.000000075"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -13068,44 +13136,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "openai/gpt-5-image",
-   "name": "OpenAI: GPT-5 Image",
-   "created": 1760447986,
-   "context_length": 400000,
-   "description": "[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI's GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while incorporating GPT Image 1's superior instruction following,...",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-11",
-   "architecture": {
-    "input_modalities": [
-     "image",
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "image",
-     "text"
-    ],
-    "modality": "text+image+file->text+image"
-   },
-   "pricing": {
-    "prompt": "0.00001",
-    "completion": "0.00001",
-    "input_cache_read": "0.00000125",
-    "web_search": "0.01"
-   },
-   "top_provider": {
-    "max_completion_tokens": 128000
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs"
-   ],
-   "reasoning": {
-    "mandatory": true
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "google/gemini-2.5-flash-image",
    "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
    "created": 1759870431,
@@ -13184,47 +13214,6 @@
      "multilingual_index": null,
      "decision_index": null
     }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "openai/gpt-5-pro",
-   "name": "OpenAI: GPT-5 Pro",
-   "created": 1759776663,
-   "context_length": 400000,
-   "description": "GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-11",
-   "architecture": {
-    "input_modalities": [
-     "image",
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file->text"
-   },
-   "pricing": {
-    "prompt": "0.000015",
-    "completion": "0.00012",
-    "web_search": "0.01"
-   },
-   "top_provider": {
-    "max_completion_tokens": 128000
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true,
-    "supported_efforts": [
-     "high"
-    ],
-    "default_effort": "high"
    },
    "ha_versione_gratuita": false
   },
@@ -13756,7 +13745,6 @@
    "context_length": 400000,
    "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy...",
    "hugging_face_id": "",
-   "expiration_date": "2026-12-11",
    "architecture": {
     "input_modalities": [
      "text",
@@ -13771,8 +13759,7 @@
    "pricing": {
     "prompt": "0.00000125",
     "completion": "0.00001",
-    "input_cache_read": "0.000000125",
-    "web_search": "0.01"
+    "input_cache_read": "0.000000125"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -13818,7 +13805,6 @@
    "context_length": 400000,
    "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost....",
    "hugging_face_id": "",
-   "expiration_date": "2026-12-11",
    "architecture": {
     "input_modalities": [
      "text",
@@ -13833,11 +13819,10 @@
    "pricing": {
     "prompt": "0.00000025",
     "completion": "0.000002",
-    "input_cache_read": "0.000000025",
-    "web_search": "0.01"
+    "input_cache_read": "0.00000003"
    },
    "top_provider": {
-    "max_completion_tokens": 128000
+    "max_completion_tokens": 360000
    },
    "supported_parameters": [
     "reasoning",
@@ -13880,7 +13865,6 @@
    "context_length": 400000,
    "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
    "hugging_face_id": "",
-   "expiration_date": "2026-12-11",
    "architecture": {
     "input_modalities": [
      "text",
@@ -13895,11 +13879,10 @@
    "pricing": {
     "prompt": "0.00000005",
     "completion": "0.0000004",
-    "input_cache_read": "0.000000005",
-    "web_search": "0.01"
+    "input_cache_read": "0.00000001"
    },
    "top_provider": {
-    "max_completion_tokens": 128000
+    "max_completion_tokens": 360000
    },
    "supported_parameters": [
     "reasoning",
@@ -14655,43 +14638,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "openai/o3-pro",
-   "name": "OpenAI: o3 Pro",
-   "created": 1749598352,
-   "context_length": 200000,
-   "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-11",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "file",
-     "image"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file->text"
-   },
-   "pricing": {
-    "prompt": "0.00002",
-    "completion": "0.00008",
-    "web_search": "0.01"
-   },
-   "top_provider": {
-    "max_completion_tokens": 100000
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "google/gemini-2.5-pro-preview",
    "name": "Google: Gemini 2.5 Pro Preview 06-05",
    "created": 1749137257,
@@ -14907,61 +14853,6 @@
    ],
    "reasoning": {
     "mandatory": false
-   },
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "openai/o3",
-   "name": "OpenAI: o3",
-   "created": 1744823457,
-   "context_length": 200000,
-   "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-11",
-   "architecture": {
-    "input_modalities": [
-     "image",
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file->text"
-   },
-   "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.000008",
-    "input_cache_read": "0.0000005",
-    "web_search": "0.01"
-   },
-   "top_provider": {
-    "max_completion_tokens": 100000
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 6,
-     "multilingual_index": null,
-     "decision_index": null
-    }
    },
    "ha_versione_gratuita": false
   },
