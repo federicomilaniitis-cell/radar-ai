@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-13T19:40:19+00:00",
+ "aggiornato": "2026-12-14T10:23:51+00:00",
  "paper": [
   {
-   "titolo": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+   "titolo": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18988v1",
+   "id": "2612.18988v1",
+   "sommario": "Vision-language models (VLMs) keep attending to image tokens while they generate, and many methods prune, amplify, or otherwise manipulate that generation-time attention. We ask what it adds once the prompt has been read. In option-based visual question answering, little. Cutting"
+  },
+  {
+   "titolo": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18943v1",
+   "id": "2612.18943v1",
+   "sommario": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. Th"
+  },
+  {
+   "titolo": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18616v1",
+   "id": "2612.18616v1",
+   "sommario": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity o"
+  },
+  {
+   "titolo": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18394v1",
+   "id": "2612.18394v1",
+   "sommario": "Vision-language models encode a document page into thousands of visual tokens, whose keys and values are stored in the KV cache and attended to at every generation step. When several questions are asked about the same page, this cache has to be compressed once, before any questio"
+  },
+  {
+   "titolo": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18227v1",
+   "id": "2612.18227v1",
+   "sommario": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and p"
+  },
+  {
+   "titolo": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18111v1",
+   "id": "2612.18111v1",
+   "sommario": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained tr"
+  },
+  {
+   "titolo": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18073v1",
+   "id": "2612.18073v1",
+   "sommario": "Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate proxy identifies a promising path, yet pruning"
+  },
+  {
+   "titolo": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18060v1",
+   "id": "2612.18060v1",
+   "sommario": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. T"
+  },
+  {
+   "titolo": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18018v1",
+   "id": "2612.18018v1",
+   "sommario": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient i"
+  },
+  {
+   "titolo": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.17946v1",
+   "id": "2612.17946v1",
+   "sommario": "During long-horizon LLM text generation with growing key-value (KV) contexts, decoding dynamics often degrade into repetition. Inspired by Lenia, Semantic Lenia steers logits via closed-loop unimodal feedback combining target attraction with an upper repulsive ceiling. We study i"
+  },
+  {
+   "titolo": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+   "data": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.17856v1",
+   "id": "2612.17856v1",
+   "sommario": "Qwen4-35B-A3B combines Gated DeltaNet linear attention, sparse attention, a 256-expert mixture of experts, a 20.5 GB n-gram embedding table and a built-in multi-token-prediction (MTP) head. We measure what this design means for serving the model on one NVIDIA H100 NVL. We compare"
+  },
+  {
+   "titolo": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
    "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.17084v1",
-   "id": "2612.17084v1",
-   "sommario": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an un"
-  },
-  {
-   "titolo": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.17080v1",
-   "id": "2612.17080v1",
-   "sommario": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies e"
-  },
-  {
-   "titolo": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.16402v1",
-   "id": "2612.16402v1",
-   "sommario": "Key-value (KV) cache sharing enables on-device large language models (LLMs) to improve inference accuracy by reusing latent representations from a more capable LLM at a base station. However, serving diverse request from multiple clients incurs heterogeneous communication and com"
-  },
-  {
-   "titolo": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.16393v1",
-   "id": "2612.16393v1",
-   "sommario": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchronous RL, new policy versions arrive while long-tailed trajectories from older versions are still decodi"
-  },
-  {
-   "titolo": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.16389v1",
-   "id": "2612.16389v1",
-   "sommario": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and low"
-  },
-  {
-   "titolo": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.16326v1",
-   "id": "2612.16326v1",
-   "sommario": "Vision-language model (VLM) inference can be accelerated through visual-token reduction, structured pruning, quantization, and runtime optimization. However, optimizations effective in isolation may violate quality constraints or fail to deliver end-to-end (E2E) speedups when com"
-  },
-  {
-   "titolo": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.16323v1",
-   "id": "2612.16323v1",
-   "sommario": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by "
-  },
-  {
-   "titolo": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.16243v1",
-   "id": "2612.16243v1",
-   "sommario": "KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains and latency reductions in their research prototypes, yet they rarely make their way into production serving engines (e.g., vLLM, SGLang). The re"
-  },
-  {
-   "titolo": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
-   "data": "2026-12-10",
-   "url": "http://arxiv.org/abs/2612.16206v1",
-   "id": "2612.16206v1",
-   "sommario": "Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel insta"
-  },
-  {
-   "titolo": "StruC: Structured SVG Generation via Contour Latent Flow",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15910v1",
-   "id": "2612.15910v1",
-   "sommario": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spa"
-  },
-  {
-   "titolo": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15818v1",
-   "id": "2612.15818v1",
-   "sommario": "Key-value (KV) caching allows an autoregressive language model to generate tokens without recomputing its context, but the cache grows linearly with sequence length, so that GPU memory becomes the bottleneck. Existing compression methods rely on token eviction, quantization, syst"
-  },
-  {
-   "titolo": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
-   "data": "2026-12-09",
-   "url": "http://arxiv.org/abs/2612.15798v1",
-   "id": "2612.15798v1",
-   "sommario": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, examine how these accelerators perform in large, interconnec"
+   "url": "http://arxiv.org/abs/2612.17776v1",
+   "id": "2612.17776v1",
+   "sommario": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value ("
   }
  ]
 }
