@@ -1,9 +1,52 @@
 {
- "aggiornato": "2026-12-14T10:23:51+00:00",
- "aggiornato_it": "14 dicembre 2026",
+ "aggiornato": "2026-12-15T08:11:15+00:00",
+ "aggiornato_it": "15 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 360,
+ "totale": 361,
  "modelli": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "created": 1797250980,
+   "context_length": 1048576,
+   "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+   "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image->text"
+   },
+   "pricing": {
+    "prompt": "0.000000018",
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000003"
+   },
+   "top_provider": {
+    "max_completion_tokens": 943718
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "high",
+     "low",
+     "none"
+    ],
+    "default_effort": "high"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "openai/gpt-6.3-astra",
    "name": "OpenAI: GPT-6.3 Astra",
@@ -57,7 +100,7 @@
      "finance_and_accounting_index": 61,
      "strategy_and_ops_index": 63,
      "legal_index": 59,
-     "healthcare_and_medical_index": null,
+     "healthcare_and_medical_index": 58,
      "engineering_index": 68,
      "economics_index": 62,
      "cyber_index": null,
@@ -602,7 +645,7 @@
     "web_search": "0.014"
    },
    "top_provider": {
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -948,6 +991,7 @@
    },
    "supported_parameters": [
     "reasoning",
+    "structured_outputs",
     "tools"
    ],
    "reasoning": {
@@ -2844,12 +2888,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000036",
+    "completion": "0.0000005",
+    "input_cache_read": "0.00000001"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -2938,12 +2982,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000025",
+    "prompt": "0.0000003",
     "completion": "0.000001",
-    "input_cache_read": "0.00000005"
+    "input_cache_read": "0.00000004"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -3604,9 +3648,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000009",
-    "input_cache_read": "0.00000006"
+    "prompt": "0.000000075",
+    "completion": "0.000000225",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 262144
@@ -4833,12 +4877,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000026",
-    "completion": "0.00000026",
-    "input_cache_read": "0.0000000013"
+    "prompt": "0.000000018",
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
-    "max_completion_tokens": 384000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -4984,7 +5028,8 @@
     "prompt": "0.000002",
     "completion": "0.00001",
     "input_cache_read": "0.0000001",
-    "input_cache_write": "0.0000025"
+    "input_cache_write": "0.0000025",
+    "web_search": "0.01"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -5029,7 +5074,8 @@
     "prompt": "0.000001",
     "completion": "0.000005",
     "input_cache_read": "0.00000005",
-    "input_cache_write": "0.00000125"
+    "input_cache_write": "0.00000125",
+    "web_search": "0.01"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -5075,7 +5121,8 @@
     "prompt": "0.0000001",
     "completion": "0.0000005",
     "input_cache_read": "0.00000001",
-    "input_cache_write": "0.000000125"
+    "input_cache_write": "0.000000125",
+    "web_search": "0.01"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -5783,12 +5830,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000356",
-    "completion": "0.0000000815",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.000000042",
+    "completion": "0.000000184",
+    "input_cache_read": "0.000000041"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -5882,12 +5929,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000074",
-    "completion": "0.00000024",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.000000042",
+    "completion": "0.000000184",
+    "input_cache_read": "0.000000041"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -6083,9 +6130,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000012",
-    "completion": "0.000004",
-    "input_cache_read": "0.00000022"
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000026"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -6308,12 +6355,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000045",
-    "completion": "0.000003",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.000000035",
+    "completion": "0.0000015",
+    "input_cache_read": "0.0000000175"
    },
    "top_provider": {
-    "max_completion_tokens": 900000
+    "max_completion_tokens": 131072
    },
    "supported_parameters": [
     "reasoning",
@@ -6356,6 +6403,7 @@
    "created": 1786640581,
    "context_length": 1048576,
    "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
+   "expiration_date": "2027-01-28",
    "architecture": {
     "input_modalities": [
      "text",
@@ -6626,9 +6674,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000009",
-    "input_cache_read": "0.000000005"
+    "prompt": "0.00000003",
+    "completion": "0.00000015",
+    "input_cache_read": "0.000000006"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -6932,12 +6980,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000000458",
-    "completion": "0.00000027",
-    "input_cache_read": "0.000000035"
+    "prompt": "0.00000006",
+    "completion": "0.00000018",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 384000
    },
    "supported_parameters": [
     "reasoning",
@@ -7237,6 +7285,7 @@
    "created": 1784646733,
    "context_length": 1048576,
    "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
+   "expiration_date": "2027-01-28",
    "architecture": {
     "input_modalities": [
      "text",
@@ -7427,9 +7476,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000015",
-    "completion": "0.0000075",
-    "input_cache_read": "0.00000015"
+    "prompt": "0.000000192",
+    "completion": "0.0000159",
+    "input_cache_read": "0.000000182"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -7801,10 +7850,10 @@
     "modality": "text+image+file->text"
    },
    "pricing": {
-    "prompt": "0.0000055",
-    "completion": "0.000033",
-    "input_cache_read": "0.00000055",
-    "input_cache_write": "0.000006875",
+    "prompt": "0.000005",
+    "completion": "0.00003",
+    "input_cache_read": "0.0000005",
+    "input_cache_write": "0.00000625",
     "web_search": "0.01"
    },
    "top_provider": {
@@ -7894,7 +7943,7 @@
     "prompt": "0.000002",
     "completion": "0.000006",
     "input_cache_read": "0.0000005",
-    "input_cache_write": "0"
+    "web_search": "0.005"
    },
    "top_provider": {
     "max_completion_tokens": 450000
@@ -9122,7 +9171,8 @@
    "pricing": {
     "prompt": "0.00000075",
     "completion": "0.0000045",
-    "input_cache_read": "0.000000075"
+    "input_cache_read": "0.000000075",
+    "web_search": "0.01"
    },
    "top_provider": {
     "max_completion_tokens": 128000
@@ -9611,8 +9661,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000084514",
-    "completion": "0.0000015381",
+    "prompt": "0.000000888188",
+    "completion": "0.0000015075",
     "input_cache_read": "0.0000002"
    },
    "top_provider": {
@@ -10353,7 +10403,8 @@
    },
    "pricing": {
     "prompt": "0",
-    "completion": "0"
+    "completion": "0",
+    "request": "0.08"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -10380,7 +10431,8 @@
    },
    "pricing": {
     "prompt": "0",
-    "completion": "0"
+    "completion": "0",
+    "request": "0.04"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -10791,9 +10843,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000081",
-    "completion": "0.000000119",
-    "input_cache_read": "0.000000073"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -10920,6 +10972,7 @@
    "context_length": 1048576,
    "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
    "hugging_face_id": "",
+   "expiration_date": "2026-12-28",
    "architecture": {
     "input_modalities": [
      "text",
@@ -11031,6 +11084,7 @@
    "context_length": 65536,
    "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines...",
    "hugging_face_id": "",
+   "expiration_date": "2026-12-28",
    "architecture": {
     "input_modalities": [
      "image",
@@ -11898,6 +11952,7 @@
    "context_length": 128000,
    "description": "The gpt-audio model is OpenAI's first generally available audio model. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice consistency. Audio is priced...",
    "hugging_face_id": "",
+   "expiration_date": "2027-01-20",
    "architecture": {
     "input_modalities": [
      "text",
@@ -11930,6 +11985,7 @@
    "context_length": 128000,
    "description": "A cost-efficient version of GPT Audio. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice consistency. Input is priced at $0.60 per million...",
    "hugging_face_id": "",
+   "expiration_date": "2027-01-20",
    "architecture": {
     "input_modalities": [
      "text",
@@ -12818,6 +12874,7 @@
    "context_length": 65536,
    "description": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",
    "hugging_face_id": "",
+   "expiration_date": "2026-12-28",
    "architecture": {
     "input_modalities": [
      "image",
@@ -13239,6 +13296,7 @@
    "context_length": 32768,
    "description": "Gemini 2.5 Flash Image, a.k.a. \"Nano Banana,\" is now generally available. It is a state of the art image generation model with contextual understanding. It is capable of image generation,...",
    "hugging_face_id": "",
+   "expiration_date": "2027-03-15",
    "architecture": {
     "input_modalities": [
      "image",
@@ -13842,6 +13900,7 @@
    "context_length": 400000,
    "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy...",
    "hugging_face_id": "",
+   "expiration_date": "2027-02-09",
    "architecture": {
     "input_modalities": [
      "text",
@@ -13962,6 +14021,7 @@
    "context_length": 400000,
    "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
    "hugging_face_id": "",
+   "expiration_date": "2027-02-09",
    "architecture": {
     "input_modalities": [
      "text",
@@ -14135,6 +14195,7 @@
    "context_length": 200000,
    "description": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains...",
    "hugging_face_id": "",
+   "expiration_date": "2027-01-08",
    "architecture": {
     "input_modalities": [
      "image",
@@ -14624,7 +14685,8 @@
     "max_completion_tokens": 32768
    },
    "supported_parameters": [
-    "reasoning"
+    "reasoning",
+    "structured_outputs"
    ],
    "reasoning": {
     "mandatory": true
@@ -14741,6 +14803,7 @@
    "context_length": 1048576,
    "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
    "hugging_face_id": "",
+   "expiration_date": "2026-12-28",
    "architecture": {
     "input_modalities": [
      "file",
@@ -14993,6 +15056,7 @@
    "context_length": 1047576,
    "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard...",
    "hugging_face_id": "",
+   "expiration_date": "2027-01-14",
    "architecture": {
     "input_modalities": [
      "image",

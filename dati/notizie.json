@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-14T10:23:51+00:00",
+ "aggiornato": "2026-12-15T08:11:15+00:00",
  "notizie": [
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-14",
-   "titolo": "LingSante 3.1 Air VL viene spento fra 27 giorni",
+   "data": "2026-12-15",
+   "titolo": "LingSante 3.1 Air VL viene spento fra 26 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-10. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-inclusionai-lingsante-3-1-air-vl"
@@ -13,8 +13,8 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-14",
-   "titolo": "Ling 3.0 Flash VL viene spento fra 1 giorni",
+   "data": "2026-12-15",
+   "titolo": "Ling 3.0 Flash VL viene spento fra 0 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-15. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-inclusionai-ling-3-0-flash-vl"
@@ -22,8 +22,62 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-14",
-   "titolo": "GLM 4.7 viene spento fra 17 giorni",
+   "data": "2026-12-15",
+   "titolo": "Gemini 3.7 Flash viene spento fra 44 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-7-flash"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "Gemini 3.6 Flash viene spento fra 44 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-6-flash"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "Gemini 3.1 Flash Lite Preview viene spento fra 13 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-1-flash-lite-preview"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "Nano Banana 2 (Gemini 3.1 Flash Image Preview) viene spento fra 13 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-1-flash-image-preview"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "GPT Audio viene spento fra 36 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-20. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-openai-gpt-audio"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "GPT Audio Mini viene spento fra 36 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-20. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-openai-gpt-audio-mini"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "GLM 4.7 viene spento fra 16 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-4-7"
@@ -31,11 +85,47 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
-   "data": "2026-12-14",
-   "titolo": "GLM 4.5V viene spento fra 17 giorni",
+   "data": "2026-12-15",
+   "titolo": "Nano Banana Pro (Gemini 3 Pro Image Preview) viene spento fra 13 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-pro-image-preview"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "GLM 4.5V viene spento fra 16 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-4-5v"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "GPT-5 viene spento fra 56 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-02-09. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-openai-gpt-5"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "GPT-5 Nano viene spento fra 56 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-02-09. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-openai-gpt-5-nano"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-15",
+   "titolo": "Claude Opus 4.1 viene spento fra 24 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-08. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-anthropic-claude-opus-4-1"
   },
   {
    "tag": "crit",
@@ -126,96 +216,6 @@
    "testo": "Da $0,16 a $0,09 per milione di token in uscita.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
    "id": "prezzo-nvidia-nemotron-3-5-lightningcompletion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "MiniMax M3.1 Flash: il prezzo in entrata scende del 50%",
-   "testo": "Da $0,15 a $0,075 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-minimax-minimax-m3-1-flashprompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "MiniMax M3.1 Flash: il prezzo in uscita scende del 50%",
-   "testo": "Da $0,6 a $0,3 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-minimax-minimax-m3-1-flashcompletion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "DeepSeek V4.1 Flash: il prezzo in uscita scende del 12%",
-   "testo": "Da $0,48 a $0,42 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-deepseek-deepseek-v4-1-flashcompletion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "Qwen3.8 27B: il prezzo in entrata scende del 33%",
-   "testo": "Da $0,06 a $0,04 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-qwen-qwen3-8-27bprompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "Qwen3.8 27B: il prezzo in uscita scende del 31%",
-   "testo": "Da $1,96 a $1,35 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-qwen-qwen3-8-27bcompletion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "Kimi K2.7 Code: il prezzo in entrata scende del 29%",
-   "testo": "Da $0,889 a $0,63 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-moonshotai-kimi-k2-7-codeprompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "Kimi K3: il prezzo in uscita scende del 53%",
-   "testo": "Da $15,9 a $7,5 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-moonshotai-kimi-k3completion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "GLM 5.2: il prezzo in uscita scende del 58%",
-   "testo": "Da $5,8 a $2,42 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-z-ai-glm-5-2completion"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-13",
-   "titolo": "Qwen3 VL 235B A22B Instruct: il prezzo in uscita scende del 54%",
-   "testo": "Da $1,9 a $0,88 per milione di token in uscita.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-qwen-qwen3-vl-235b-a22b-instructcompletion"
-  },
-  {
-   "tag": "warn",
-   "tagT": "Prezzo su'",
-   "data": "2026-12-13",
-   "titolo": "Kimi K3: il prezzo in entrata sale del 681%",
-   "testo": "Da $0,192 a $1,5 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo sale: vale la pena rifare due conti.",
-   "id": "prezzo-moonshotai-kimi-k3prompt"
   }
  ]
 }
