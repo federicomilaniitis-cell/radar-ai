@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-15T08:11:15+00:00",
+ "aggiornato": "2026-12-16T04:54:53+00:00",
  "paper": [
+  {
+   "titolo": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24831v1",
+   "id": "2612.24831v1",
+   "sommario": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when information is recoverable. SpillKV bounds GPU m"
+  },
+  {
+   "titolo": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24497v1",
+   "id": "2612.24497v1",
+   "sommario": "Looped Transformers scale effective depth by repeatedly applying a weight-shared stack. Even with Attention Residuals, uniform looping suffers diminishing returns after a few passes, with abrupt readout shifts at shared exits while completed blocks remain static once written. Ins"
+  },
+  {
+   "titolo": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24477v1",
+   "id": "2612.24477v1",
+   "sommario": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence. Intel Optane has already demonstrated the unique value of persistent memory (PMem) as storage-class memory between DRAM and SSD. Meanwhile, compute express l"
+  },
+  {
+   "titolo": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24377v1",
+   "id": "2612.24377v1",
+   "sommario": "Video assistants often answer multiple questions about the same video, making it useful to retain the video's key-value (KV) cache. However, a long video's cache can be nearly as large as the model itself, e.g., 14.8 GB for 1024 frames at 448x448 resolution on Qwen3-VL-8B, whose "
+  },
+  {
+   "titolo": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24258v1",
+   "id": "2612.24258v1",
+   "sommario": "We propose a highly efficient method for sequence labelling with decoder LLMs. Inspired by System-1 decision models, it uses independent probes to decide a label for each token in parallel, directly on the KV cache. It labels text up to $63\\times$ faster and trains up to $2.8\\tim"
+  },
+  {
+   "titolo": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24195v1",
+   "id": "2612.24195v1",
+   "sommario": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architectur"
+  },
+  {
+   "titolo": "UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24193v1",
+   "id": "2612.24193v1",
+   "sommario": "Streaming video interaction requires a model to keep perceiving an evolving video while deciding when to respond and generating complete answers. Existing single-model approaches place perception and generation inside one sequence, forcing a trade-off between blocking new frames "
+  },
+  {
+   "titolo": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24005v1",
+   "id": "2612.24005v1",
+   "sommario": "On-device models still lag behind frontier large language models, particularly on smartphones constrained by DRAM capacity, bandwidth, computation, and power. Coarse-grained subnetwork selection and dynamic expert loading enable larger models under tight memory budgets, but fixed"
+  },
+  {
+   "titolo": "Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.23920v1",
+   "id": "2612.23920v1",
+   "sommario": "Hybrid language models interleave recurrent and attention layers, writing a fixed-size recurrent state and a key-value (KV) cache in sequence. On exact retrieval across four hybrid models, swapping the final state flips none of the answers. However, replacing recurrent-block cont"
+  },
+  {
+   "titolo": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+   "data": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.23894v1",
+   "id": "2612.23894v1",
+   "sommario": "Vision-language-action (VLA) models incur substantial inference cost from repeatedly processing dense visual-token sequences during closed-loop control. Visual-token pruning reduces this burden by removing redundant tokens before subsequent processing, yet many task-aware methods"
+  },
+  {
+   "titolo": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
+   "data": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.23239v1",
+   "id": "2612.23239v1",
+   "sommario": "We show that a frozen autoregressive (AR) model can serve as its own speculative drafter. SoloSpec trains only a LoRA on the attention layers: with it on, the model drafts a block bidirectionally in one forward pass; with it off, the same weights verify the block causally, preser"
+  },
   {
    "titolo": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
    "data": "2026-12-14",
    "url": "http://arxiv.org/abs/2612.22802v1",
    "id": "2612.22802v1",
    "sommario": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce"
-  },
-  {
-   "titolo": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22714v1",
-   "id": "2612.22714v1",
-   "sommario": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors aff"
-  },
-  {
-   "titolo": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22688v1",
-   "id": "2612.22688v1",
-   "sommario": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overco"
-  },
-  {
-   "titolo": "BCA: Bidirectional Causal Attention",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22625v1",
-   "id": "2612.22625v1",
-   "sommario": "Causal attention makes generation efficient by computing each key once, from its left context, and reusing it from a frozen KV cache. But causality constrains only the query at each step, not the cache it reads: an earlier key may absorb its right context, the tokens observed aft"
-  },
-  {
-   "titolo": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22447v1",
-   "id": "2612.22447v1",
-   "sommario": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers to continue decoding. Confidential comput"
-  },
-  {
-   "titolo": "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22363v1",
-   "id": "2612.22363v1",
-   "sommario": "Robotic manipulation with vision-language-action (VLA) models requires efficient inference over multimodal inputs, yet processing dense visual tokens increases computational cost. Existing training-free pruning methods often rely on model-internal computations, such as attention "
-  },
-  {
-   "titolo": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22271v1",
-   "id": "2612.22271v1",
-   "sommario": "Large language model (LLM) serving deployments jointly involve scheduling, parallelism, KV cache management, and speculation, with optimal settings sensitive to workload, hardware, and HBM KV spilling. Empirical tuning demands long-term dedicated cluster reservations, while exist"
-  },
-  {
-   "titolo": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22039v1",
-   "id": "2612.22039v1",
-   "sommario": "Agentic reinforcement learning (RL) requires efficient rollout generation across multi-turn model and tool interactions. Synchronous rollouts advance a fixed batch of trajectories whose mean context length generally grows as execution progresses. Early in a rollout, admitting mor"
-  },
-  {
-   "titolo": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.21689v1",
-   "id": "2612.21689v1",
-   "sommario": "OS agents, also known as computer-use agents, drive desktop applications through a sequential loop that waits for desktop execution at each step. Existing optimizations accelerate model inference or interleave concurrent tasks, improving throughput without reducing desktop execut"
-  },
-  {
-   "titolo": "Hot-Swapping On-Screen Content in Streaming Video Generation",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.21682v1",
-   "id": "2612.21682v1",
-   "sommario": "Streaming video generation promises interactive applications such as swapping a game character or changing the scene, which require abrupt prompt switches that replace on-screen content while the ongoing motion continues. Existing prompt-switching methods mainly target gradual tr"
-  },
-  {
-   "titolo": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.21580v1",
-   "id": "2612.21580v1",
-   "sommario": "Agent memory is a key component of modern agentic systems. Existing agent memory typically involves three parts: memory construction, retrieval, and answer generation. Among them, memory construction often relies on multiple LLM calls to organize memory histories, introducing sub"
-  },
-  {
-   "titolo": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.21497v1",
-   "id": "2612.21497v1",
-   "sommario": "Large language model (LLM) inference places high demands on memory capacity and bandwidth through model weights and the key-value (KV) cache. We present Page Parcels, a memory-system organization that stores these data in a compact, bit-exact form and reconstructs native FP8 or B"
   }
  ]
 }
