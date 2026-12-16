@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T15:44:36+00:00",
+ "aggiornato": "2026-12-16T23:18:35+00:00",
  "aggiornato_it": "16 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 364,
@@ -49,8 +49,8 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000004",
-    "completion": "0.000022"
+    "prompt": "0.0000032",
+    "completion": "0.0000176"
    },
    "top_provider": {
     "max_completion_tokens": 28800
@@ -178,7 +178,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -243,7 +244,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -391,7 +393,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -451,7 +454,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -574,7 +578,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -627,7 +632,8 @@
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -901,7 +907,8 @@
      "cyber_index": 55,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -990,7 +997,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1051,7 +1059,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1194,7 +1203,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1328,7 +1338,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1437,7 +1448,8 @@
      "cyber_index": 41,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1546,7 +1558,8 @@
      "cyber_index": 38,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1599,7 +1612,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1660,7 +1674,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1713,7 +1728,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1778,7 +1794,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1837,7 +1854,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -1942,7 +1960,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2003,7 +2022,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2065,7 +2085,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2128,7 +2149,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2224,7 +2246,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -2274,7 +2297,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -2363,7 +2387,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2495,7 +2520,8 @@
      "cyber_index": 58,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2546,7 +2572,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2879,7 +2906,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -2940,7 +2968,8 @@
      "cyber_index": 64,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3001,7 +3030,8 @@
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3024,9 +3054,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000045",
-    "completion": "0.00000025",
-    "input_cache_read": "0.0000000025"
+    "prompt": "0.0000001",
+    "completion": "0.0000004",
+    "input_cache_read": "0.000000002"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -3061,7 +3091,8 @@
      "cyber_index": 57,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3118,7 +3149,7 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000003",
+    "prompt": "0.00000026",
     "completion": "0.000001",
     "input_cache_read": "0.00000004"
    },
@@ -3155,7 +3186,8 @@
      "cyber_index": 34,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3253,7 +3285,8 @@
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3306,7 +3339,8 @@
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -3358,7 +3392,8 @@
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -3482,7 +3517,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3599,7 +3635,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3662,7 +3699,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": 76
+     "decision_index": 76,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3762,7 +3800,8 @@
      "cyber_index": 51,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3814,7 +3853,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3923,7 +3963,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -3985,7 +4026,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -4314,7 +4356,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -4425,7 +4468,8 @@
      "cyber_index": 53,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": 76
+     "decision_index": 76,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -4536,7 +4580,8 @@
      "cyber_index": 37,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -4598,7 +4643,8 @@
      "cyber_index": 29,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -4713,7 +4759,8 @@
      "cyber_index": null,
      "openness_index": 53,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -4767,7 +4814,8 @@
      "cyber_index": 56,
      "openness_index": 53,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -4828,7 +4876,8 @@
      "cyber_index": 56,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5425,7 +5474,8 @@
      "cyber_index": 41,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5488,7 +5538,8 @@
      "cyber_index": 33,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5596,7 +5647,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5704,7 +5756,8 @@
      "cyber_index": 44,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5769,7 +5822,8 @@
      "cyber_index": 25,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5831,7 +5885,8 @@
      "cyber_index": 25,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5889,7 +5944,8 @@
      "cyber_index": null,
      "openness_index": 72,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -5986,7 +6042,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -6046,7 +6103,8 @@
      "cyber_index": 50,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -6355,7 +6413,8 @@
      "cyber_index": 36,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -6412,7 +6471,8 @@
      "cyber_index": 36,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -6473,7 +6533,8 @@
      "cyber_index": 39,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -6614,7 +6675,8 @@
      "cyber_index": 13,
      "openness_index": 28,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -6672,7 +6734,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -6733,7 +6796,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -6784,7 +6848,8 @@
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -6833,7 +6898,8 @@
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -6936,7 +7002,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -6995,7 +7062,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7140,7 +7208,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7202,7 +7271,8 @@
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7303,7 +7373,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7355,7 +7426,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7471,7 +7543,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7533,7 +7606,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7594,7 +7668,8 @@
      "cyber_index": 41,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7750,7 +7825,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -7861,7 +7937,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -8373,7 +8450,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -8426,7 +8504,8 @@
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -8575,7 +8654,8 @@
      "cyber_index": 13,
      "openness_index": 83,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -8632,7 +8712,8 @@
      "cyber_index": 13,
      "openness_index": 83,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -8721,7 +8802,8 @@
      "cyber_index": 22,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -8780,7 +8862,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -9127,7 +9210,8 @@
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -9181,7 +9265,8 @@
      "cyber_index": null,
      "openness_index": 56,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -9549,9 +9634,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9579,7 +9664,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -9632,7 +9718,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -9742,9 +9829,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000085697",
-    "completion": "0.0000015228",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000066262",
+    "completion": "0.0000015592",
+    "input_cache_read": "0.00000021"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9777,7 +9864,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -9834,7 +9922,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -9979,7 +10068,8 @@
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -10048,9 +10138,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000014",
-    "completion": "0.0000044",
-    "input_cache_read": "0.00000026"
+    "prompt": "0.0000009394",
+    "completion": "0.0000029524",
+    "input_cache_read": "0.00000017446"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -10078,7 +10168,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -10102,9 +10193,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000027",
-    "input_cache_read": "0.000000045"
+    "prompt": "0.0000000765",
+    "completion": "0.0000002295",
+    "input_cache_read": "0.00000003825"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10132,7 +10223,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -10184,7 +10276,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -10237,7 +10330,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -10289,7 +10383,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": true
@@ -10460,7 +10555,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 89,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -10599,7 +10695,8 @@
      "cyber_index": null,
      "openness_index": 22,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -10708,7 +10805,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 89,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -10766,7 +10864,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -10858,7 +10957,8 @@
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -10924,9 +11024,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000067",
-    "completion": "0.000000099",
-    "input_cache_read": "0.00000006"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -10953,7 +11053,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11110,7 +11211,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11249,7 +11351,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 86,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11301,7 +11404,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 87,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11353,7 +11457,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 89,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11576,7 +11681,8 @@
      "cyber_index": null,
      "openness_index": 6,
      "multilingual_index": 93,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11639,7 +11745,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 90,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11727,7 +11834,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 90,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11778,7 +11886,8 @@
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": 84,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11830,7 +11939,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": 82,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11895,7 +12005,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 92,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11942,7 +12053,8 @@
      "cyber_index": null,
      "openness_index": 42,
      "multilingual_index": 79,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -11995,7 +12107,8 @@
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": 84,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12138,7 +12251,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12232,7 +12346,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": 80,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12299,7 +12414,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 91,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12350,7 +12466,8 @@
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": 61,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12486,7 +12603,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 90,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12565,7 +12683,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 81,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12690,7 +12809,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 68,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12738,7 +12858,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 66,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12786,7 +12907,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 57,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12835,7 +12957,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 80,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12887,7 +13010,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 87,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -12942,7 +13066,8 @@
      "cyber_index": null,
      "openness_index": 11,
      "multilingual_index": 91,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13044,7 +13169,8 @@
      "cyber_index": null,
      "openness_index": 6,
      "multilingual_index": 91,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13102,7 +13228,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 90,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13160,7 +13287,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 85,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13316,7 +13444,8 @@
      "cyber_index": null,
      "openness_index": 11,
      "multilingual_index": 83,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13364,7 +13493,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13447,7 +13577,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13498,7 +13629,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": 86,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13553,7 +13685,8 @@
      "cyber_index": null,
      "openness_index": 11,
      "multilingual_index": 89,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13603,7 +13736,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": 87,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13681,12 +13815,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.00000088",
-    "input_cache_read": "0.00000011"
+    "prompt": "0.00000021",
+    "completion": "0.0000019",
+    "input_cache_read": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 32768
    },
    "supported_parameters": [
     "structured_outputs",
@@ -13706,7 +13840,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13756,7 +13891,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 83,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13808,11 +13944,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.0000011"
+    "prompt": "0.0000001",
+    "completion": "0.0000011",
+    "input_cache_read": "0.00000007"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "structured_outputs",
@@ -13832,7 +13969,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13882,7 +14020,8 @@
      "cyber_index": null,
      "openness_index": 47,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -13968,7 +14107,8 @@
      "cyber_index": null,
      "openness_index": 53,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14029,7 +14169,8 @@
      "cyber_index": null,
      "openness_index": 6,
      "multilingual_index": 91,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14089,7 +14230,8 @@
      "cyber_index": null,
      "openness_index": 6,
      "multilingual_index": 87,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14150,7 +14292,8 @@
      "cyber_index": null,
      "openness_index": 6,
      "multilingual_index": 81,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14206,7 +14349,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 83,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14263,7 +14407,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 75,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14379,7 +14524,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14426,7 +14572,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": 72,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14477,7 +14624,8 @@
      "cyber_index": null,
      "openness_index": 56,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14527,7 +14675,8 @@
      "cyber_index": null,
      "openness_index": 56,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14574,7 +14723,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14663,7 +14813,8 @@
      "cyber_index": null,
      "openness_index": 6,
      "multilingual_index": 84,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14709,7 +14860,8 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14871,7 +15023,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 72,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -14964,7 +15117,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": 86,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15238,7 +15392,8 @@
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": 82,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15285,7 +15440,8 @@
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": 74,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15390,7 +15546,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": 54,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15437,7 +15594,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": 71,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15483,7 +15641,8 @@
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15532,7 +15691,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15579,7 +15739,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": 76,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15890,7 +16051,8 @@
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -15995,7 +16157,8 @@
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 76,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -16041,7 +16204,8 @@
      "cyber_index": null,
      "openness_index": 11,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -16086,7 +16250,8 @@
      "cyber_index": null,
      "openness_index": 11,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -16132,7 +16297,8 @@
      "cyber_index": null,
      "openness_index": 11,
      "multilingual_index": null,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
@@ -16467,7 +16633,8 @@
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": 35,
-     "decision_index": null
+     "decision_index": null,
+     "coding_agent_index": null
     }
    },
    "ha_versione_gratuita": false
