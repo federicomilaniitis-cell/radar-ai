@@ -1,15 +1,6 @@
 {
- "aggiornato": "2026-12-16T04:54:53+00:00",
+ "aggiornato": "2026-12-16T15:44:36+00:00",
  "notizie": [
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-16",
-   "titolo": "Muse Ember 1.1 (free) viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-16. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-meta-muse-ember-1-1-free"
-  },
   {
    "tag": "crit",
    "tagT": "Chiusura",
@@ -130,6 +121,24 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
+   "data": "2026-12-16",
+   "titolo": "GLM 4.5 viene spento fra 15 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-z-ai-glm-4-5"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-16",
+   "titolo": "Muse Ember 1.1 (free) viene spento fra 0 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-16. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-meta-muse-ember-1-1-free"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
    "data": "2026-12-15",
    "titolo": "Ling 3.0 Flash VL viene spento fra 0 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-15. Dopo, le richieste smettono di funzionare.",
@@ -144,15 +153,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-4-7"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-14",
-   "titolo": "GLM 4.5 viene spento fra 17 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-z-ai-glm-4-5"
   },
   {
    "tag": "crit",

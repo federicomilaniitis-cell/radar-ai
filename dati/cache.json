@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T04:54:53+00:00",
+ "aggiornato": "2026-12-16T15:44:36+00:00",
  "aggiornato_it": "16 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 364,
@@ -290,12 +290,11 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "meta/muse-ember-1.1:free",
-   "name": "Meta: Muse Ember 1.1 (free)",
+   "id": "meta/muse-ember-1.1",
+   "name": "Meta: Muse Ember 1.1",
    "created": 1796741635,
    "context_length": 1048576,
    "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
-   "expiration_date": "2026-12-16",
    "architecture": {
     "input_modalities": [
      "text",
@@ -310,11 +309,12 @@
     "modality": "text+image+file+audio+video->text"
    },
    "pricing": {
-    "prompt": "0",
-    "completion": "0"
+    "prompt": "0.00000007",
+    "completion": "0.00000035",
+    "input_cache_read": "0.000000002"
    },
    "top_provider": {
-    "max_completion_tokens": 524288
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -333,7 +333,7 @@
     ],
     "default_effort": "max"
    },
-   "ha_versione_gratuita": true
+   "ha_versione_gratuita": false
   },
   {
    "id": "qwen/qwen4-35b-a3b",
@@ -2964,9 +2964,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -9549,9 +9549,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000117",
+    "completion": "0.000000878",
+    "input_cache_read": "0.000000105"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9742,9 +9742,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000050038",
-    "completion": "0.0000015804",
-    "input_cache_read": "0.00000023"
+    "prompt": "0.00000085697",
+    "completion": "0.0000015228",
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -10048,9 +10048,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000009394",
-    "completion": "0.0000029524",
-    "input_cache_read": "0.00000017446"
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000026"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -10102,9 +10102,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000765",
-    "completion": "0.0000002295",
-    "input_cache_read": "0.00000003825"
+    "prompt": "0.00000009",
+    "completion": "0.00000027",
+    "input_cache_read": "0.000000045"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10924,9 +10924,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000067",
+    "completion": "0.000000099",
+    "input_cache_read": "0.00000006"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -11220,12 +11220,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.000001",
-    "input_cache_read": "0.00000005"
+    "prompt": "0.000000065",
+    "completion": "0.00000075",
+    "input_cache_read": "0.0000000325"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 131072
    },
    "supported_parameters": [
     "reasoning",
