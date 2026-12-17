@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-16T23:18:35+00:00",
- "aggiornato_it": "16 dicembre 2026",
+ "aggiornato": "2026-12-17T11:24:34+00:00",
+ "aggiornato_it": "17 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 364,
+ "totale": 363,
  "modelli": [
   {
    "id": "google/lyria-4",
@@ -59,44 +59,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen: Qwen3.8 Flash Next",
-   "created": 1797366751,
-   "context_length": 262144,
-   "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-   "hugging_face_id": "Qwen/Qwen3.8-Flash-Next",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image",
-     "video"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+video->text"
-   },
-   "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000005",
-    "input_cache_read": "0.00000003"
-   },
-   "top_provider": {
-    "max_completion_tokens": 32768
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true,
-    "supports_max_tokens": true
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "scaledown/toolcall-fast:free",
    "name": "ScaleDown: Toolcall Fast (free)",
    "created": 1797356898,
@@ -141,9 +103,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000034",
+    "completion": "0.00000046",
+    "input_cache_read": "0.000000009"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -172,14 +134,14 @@
      "finance_and_accounting_index": 45,
      "strategy_and_ops_index": 53,
      "legal_index": 40,
-     "healthcare_and_medical_index": null,
+     "healthcare_and_medical_index": 44,
      "engineering_index": 45,
      "economics_index": 43,
      "cyber_index": null,
-     "openness_index": null,
+     "openness_index": 44,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 49
     }
    },
    "ha_versione_gratuita": false
@@ -245,7 +207,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 55
     }
    },
    "ha_versione_gratuita": false
@@ -335,6 +297,24 @@
     ],
     "default_effort": "max"
    },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 41,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 47,
+     "strategy_and_ops_index": 52,
+     "legal_index": 40,
+     "healthcare_and_medical_index": 43,
+     "engineering_index": 46,
+     "economics_index": 44,
+     "cyber_index": null,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null,
+     "coding_agent_index": 46
+    }
+   },
    "ha_versione_gratuita": false
   },
   {
@@ -356,9 +336,8 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000024",
-    "completion": "0.000000144",
-    "input_cache_read": "0.0000000012"
+    "prompt": "0.00000002",
+    "completion": "0.00000015"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -826,9 +805,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000021",
+    "prompt": "0.000000207",
     "completion": "0.0000081",
-    "input_cache_read": "0.00000018"
+    "input_cache_read": "0.000000178"
    },
    "top_provider": {
     "max_completion_tokens": 693000
@@ -1339,7 +1318,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 59
     }
    },
    "ha_versione_gratuita": false
@@ -1449,7 +1428,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 53
     }
    },
    "ha_versione_gratuita": false
@@ -1559,7 +1538,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 50
     }
    },
    "ha_versione_gratuita": false
@@ -1795,7 +1774,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 52
     }
    },
    "ha_versione_gratuita": false
@@ -1855,7 +1834,7 @@
      "openness_index": 50,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 34
     }
    },
    "ha_versione_gratuita": false
@@ -1961,7 +1940,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 55
     }
    },
    "ha_versione_gratuita": false
@@ -2086,7 +2065,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 58
     }
    },
    "ha_versione_gratuita": false
@@ -2150,7 +2129,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 40
     }
    },
    "ha_versione_gratuita": false
@@ -2907,7 +2886,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 49
     }
    },
    "ha_versione_gratuita": false
@@ -2931,9 +2910,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000021",
+    "prompt": "0.000000207",
     "completion": "0.0000081",
-    "input_cache_read": "0.00000018"
+    "input_cache_read": "0.000000178"
    },
    "top_provider": {
     "max_completion_tokens": 693000
@@ -2969,7 +2948,7 @@
      "openness_index": 33,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 49
     }
    },
    "ha_versione_gratuita": false
@@ -2993,9 +2972,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -3054,9 +3033,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000004",
-    "input_cache_read": "0.000000002"
+    "prompt": "0.000000045",
+    "completion": "0.00000025",
+    "input_cache_read": "0.0000000025"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -3092,7 +3071,7 @@
      "openness_index": 44,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 37
     }
    },
    "ha_versione_gratuita": false
@@ -3149,12 +3128,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000026",
-    "completion": "0.000001",
-    "input_cache_read": "0.00000004"
+    "prompt": "0.000000125",
+    "completion": "0.0000004",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 131072
    },
    "supported_parameters": [
     "reasoning",
@@ -3187,7 +3166,7 @@
      "openness_index": 39,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 15
     }
    },
    "ha_versione_gratuita": false
@@ -3518,7 +3497,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 45
     }
    },
    "ha_versione_gratuita": false
@@ -3636,7 +3615,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 44
     }
    },
    "ha_versione_gratuita": false
@@ -3700,7 +3679,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": 76,
-     "coding_agent_index": null
+     "coding_agent_index": 30
     }
    },
    "ha_versione_gratuita": false
@@ -3801,7 +3780,7 @@
      "openness_index": 39,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 41
     }
    },
    "ha_versione_gratuita": false
@@ -3964,7 +3943,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 52
     }
    },
    "ha_versione_gratuita": false
@@ -4027,7 +4006,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 56
     }
    },
    "ha_versione_gratuita": false
@@ -4469,7 +4448,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": 76,
-     "coding_agent_index": null
+     "coding_agent_index": 26
     }
    },
    "ha_versione_gratuita": false
@@ -4644,7 +4623,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 58
     }
    },
    "ha_versione_gratuita": false
@@ -4877,7 +4856,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 42
     }
    },
    "ha_versione_gratuita": false
@@ -5062,9 +5041,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000034",
+    "completion": "0.00000046",
+    "input_cache_read": "0.000000009"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -5539,7 +5518,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 53
     }
    },
    "ha_versione_gratuita": false
@@ -5720,7 +5699,8 @@
    "pricing": {
     "prompt": "0.00000125",
     "completion": "0.00000425",
-    "input_cache_read": "0.00000015"
+    "input_cache_read": "0.00000015",
+    "web_search": "0.0025"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -5757,7 +5737,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 37
     }
    },
    "ha_versione_gratuita": false
@@ -5886,7 +5866,7 @@
      "openness_index": null,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 52
     }
    },
    "ha_versione_gratuita": false
@@ -6104,7 +6084,7 @@
      "openness_index": 44,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 37
     }
    },
    "ha_versione_gratuita": false
@@ -6414,7 +6394,7 @@
      "openness_index": 33,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 40
     }
    },
    "ha_versione_gratuita": true
@@ -6472,7 +6452,7 @@
      "openness_index": 33,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": null
+     "coding_agent_index": 40
     }
    },
    "ha_versione_gratuita": true
@@ -8617,12 +8597,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000005",
-    "completion": "0.0000022",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000006"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "reasoning",
@@ -9634,9 +9614,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000117",
+    "completion": "0.000000878",
+    "input_cache_read": "0.000000105"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9829,9 +9809,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000066262",
-    "completion": "0.0000015592",
-    "input_cache_read": "0.00000021"
+    "prompt": "0.000000888188",
+    "completion": "0.0000015082",
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -10138,9 +10118,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000009394",
-    "completion": "0.0000029524",
-    "input_cache_read": "0.00000017446"
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000026"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -10193,9 +10173,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000765",
-    "completion": "0.0000002295",
-    "input_cache_read": "0.00000003825"
+    "prompt": "0.00000009",
+    "completion": "0.00000027",
+    "input_cache_read": "0.000000045"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -11024,9 +11004,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000074",
+    "completion": "0.000000108",
+    "input_cache_read": "0.000000066"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -11805,12 +11785,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.0000036",
-    "input_cache_read": "0.00000012"
+    "prompt": "0.00000045",
+    "completion": "0.000003",
+    "input_cache_read": "0.00000022"
    },
    "top_provider": {
-    "max_completion_tokens": 64000
+    "max_completion_tokens": 81920
    },
    "supported_parameters": [
     "reasoning",
@@ -12980,12 +12960,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000028",
-    "completion": "0.00000042",
-    "input_cache_read": "0.000000028"
+    "prompt": "0.00000026",
+    "completion": "0.00000038",
+    "input_cache_read": "0.00000013"
    },
    "top_provider": {
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 147456
    },
    "supported_parameters": [
     "reasoning",

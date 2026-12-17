@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-16T23:18:35+00:00",
+ "aggiornato": "2026-12-17T11:24:34+00:00",
  "paper": [
   {
-   "titolo": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24831v1",
-   "id": "2612.24831v1",
-   "sommario": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when information is recoverable. SpillKV bounds GPU m"
+   "titolo": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.27215v1",
+   "id": "2612.27215v1",
+   "sommario": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time "
   },
   {
-   "titolo": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24497v1",
-   "id": "2612.24497v1",
-   "sommario": "Looped Transformers scale effective depth by repeatedly applying a weight-shared stack. Even with Attention Residuals, uniform looping suffers diminishing returns after a few passes, with abrupt readout shifts at shared exits while completed blocks remain static once written. Ins"
+   "titolo": "Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26729v1",
+   "id": "2612.26729v1",
+   "sommario": "Joint-Embedding Predictive Architectures (JEPAs) learn representations by predicting one view from another in representation space, without reconstructing the input. Although their predictive objectives encourage representations to preserve information shared across views, they f"
   },
   {
-   "titolo": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24477v1",
-   "id": "2612.24477v1",
-   "sommario": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence. Intel Optane has already demonstrated the unique value of persistent memory (PMem) as storage-class memory between DRAM and SSD. Meanwhile, compute express l"
+   "titolo": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26616v1",
+   "id": "2612.26616v1",
+   "sommario": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Hos"
   },
   {
-   "titolo": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24377v1",
-   "id": "2612.24377v1",
-   "sommario": "Video assistants often answer multiple questions about the same video, making it useful to retain the video's key-value (KV) cache. However, a long video's cache can be nearly as large as the model itself, e.g., 14.8 GB for 1024 frames at 448x448 resolution on Qwen3-VL-8B, whose "
+   "titolo": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26615v1",
+   "id": "2612.26615v1",
+   "sommario": "Speculative decoding reduces large language model (LLM) inference latency by verifying multiple draft tokens in a single target-model pass. History-based variants adapt online by incorporating token sequences from live requests into a corpus and retrieving matching continuations "
   },
   {
-   "titolo": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24258v1",
-   "id": "2612.24258v1",
-   "sommario": "We propose a highly efficient method for sequence labelling with decoder LLMs. Inspired by System-1 decision models, it uses independent probes to decide a label for each token in parallel, directly on the KV cache. It labels text up to $63\\times$ faster and trains up to $2.8\\tim"
+   "titolo": "PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26609v1",
+   "id": "2612.26609v1",
+   "sommario": "Under long-context multi-turn agentic workloads, static Mixture-of-Experts (MoE) weights compete with persistent Key-Value (KV) caches for high-bandwidth memory (HBM), making effective KV capacity, rather than FLOPs, the primary throughput bottleneck. Prefill-Decode (P/D) disaggr"
   },
   {
-   "titolo": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24195v1",
-   "id": "2612.24195v1",
-   "sommario": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architectur"
+   "titolo": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26528v1",
+   "id": "2612.26528v1",
+   "sommario": "Recurrent-depth (looped) language models reuse one block for $R$ loops, so every prefix token stores $R$ copies of its key-value (KV) cache and pays $R$ times the prefill compute, a cost that dominates long-context serving. A natural remedy is to prefill the context with only a s"
   },
   {
-   "titolo": "UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24193v1",
-   "id": "2612.24193v1",
-   "sommario": "Streaming video interaction requires a model to keep perceiving an evolving video while deciding when to respond and generating complete answers. Existing single-model approaches place perception and generation inside one sequence, forcing a trade-off between blocking new frames "
+   "titolo": "Online Context Distillation: Learning from a Single Forward Pass",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26372v1",
+   "id": "2612.26372v1",
+   "sommario": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as ser"
   },
   {
-   "titolo": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.24005v1",
-   "id": "2612.24005v1",
-   "sommario": "On-device models still lag behind frontier large language models, particularly on smartphones constrained by DRAM capacity, bandwidth, computation, and power. Coarse-grained subnetwork selection and dynamic expert loading enable larger models under tight memory budgets, but fixed"
+   "titolo": "Beyond Token Counts: Efficient Video Encoding Across Tasks",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26345v1",
+   "id": "2612.26345v1",
+   "sommario": "Video encoders devote substantial computation to temporally redundant observations, but processing fewer tokens changes the features available to downstream tasks. We study token selection, feature construction, and readout training using Selective Deep Processing (SDP), a simple"
   },
   {
-   "titolo": "Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.23920v1",
-   "id": "2612.23920v1",
-   "sommario": "Hybrid language models interleave recurrent and attention layers, writing a fixed-size recurrent state and a key-value (KV) cache in sequence. On exact retrieval across four hybrid models, swapping the final state flips none of the answers. However, replacing recurrent-block cont"
+   "titolo": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26137v1",
+   "id": "2612.26137v1",
+   "sommario": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While stan"
   },
   {
-   "titolo": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
-   "data": "2026-12-15",
-   "url": "http://arxiv.org/abs/2612.23894v1",
-   "id": "2612.23894v1",
-   "sommario": "Vision-language-action (VLA) models incur substantial inference cost from repeatedly processing dense visual-token sequences during closed-loop control. Visual-token pruning reduces this burden by removing redundant tokens before subsequent processing, yet many task-aware methods"
+   "titolo": "EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26085v1",
+   "id": "2612.26085v1",
+   "sommario": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allo"
   },
   {
-   "titolo": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.23239v1",
-   "id": "2612.23239v1",
-   "sommario": "We show that a frozen autoregressive (AR) model can serve as its own speculative drafter. SoloSpec trains only a LoRA on the attention layers: with it on, the model drafts a block bidirectionally in one forward pass; with it off, the same weights verify the block causally, preser"
+   "titolo": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.26032v1",
+   "id": "2612.26032v1",
+   "sommario": "On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we "
   },
   {
-   "titolo": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
-   "data": "2026-12-14",
-   "url": "http://arxiv.org/abs/2612.22802v1",
-   "id": "2612.22802v1",
-   "sommario": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce"
+   "titolo": "LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection",
+   "data": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.25968v1",
+   "id": "2612.25968v1",
+   "sommario": "Unsupervised anomaly detection is critical in real-world applications where labels are scarce, and dimensionality reduction has been widely employed. However, compressing data into a latent space may discard diverse aspects of normality, and existing ensemble methods do not expli"
   }
  ]
 }
