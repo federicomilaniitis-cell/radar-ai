@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T11:24:34+00:00",
+ "aggiornato": "2026-12-17T20:53:18+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -18,6 +18,15 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-28. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-google-gemini-3-7-flash"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-17",
+   "titolo": "Inkling Small viene spento fra 7 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-24. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-thinkingmachines-inkling-small"
   },
   {
    "tag": "crit",
@@ -207,15 +216,6 @@
    "testo": "Da $0,14 a $0,05 per milione di token in entrata.",
    "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
    "id": "prezzo-deepseek-deepseek-v4-1-flashprompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-14",
-   "titolo": "Nemotron 3.5 Lightning: il prezzo in entrata scende del 60%",
-   "testo": "Da $0,05 a $0,02 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-nvidia-nemotron-3-5-lightningprompt"
   }
  ]
 }

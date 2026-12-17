@@ -1,9 +1,91 @@
 {
- "aggiornato": "2026-12-17T11:24:34+00:00",
+ "aggiornato": "2026-12-17T20:53:18+00:00",
  "aggiornato_it": "17 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 363,
+ "totale": 365,
  "modelli": [
+  {
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "created": 1797522689,
+   "context_length": 1048576,
+   "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image->text"
+   },
+   "pricing": {
+    "prompt": "0.000000105",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000125"
+   },
+   "top_provider": {
+    "max_completion_tokens": 262144
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "high",
+     "low"
+    ],
+    "default_effort": "high"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "created": 1797522689,
+   "context_length": 1048576,
+   "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image->text"
+   },
+   "pricing": {
+    "prompt": "0.0000000525",
+    "completion": "0.00000015",
+    "input_cache_read": "0.00000000625"
+   },
+   "top_provider": {
+    "max_completion_tokens": 262144
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "high",
+     "low"
+    ],
+    "default_effort": "high"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "google/lyria-4",
    "name": "Google: Lyria 4",
@@ -382,7 +464,7 @@
    "id": "minimax/minimax-m4",
    "name": "MiniMax: MiniMax M4",
    "created": 1796311489,
-   "context_length": 1000000,
+   "context_length": 1048576,
    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
    "hugging_face_id": "",
    "architecture": {
@@ -406,6 +488,7 @@
    },
    "supported_parameters": [
     "reasoning",
+    "structured_outputs",
     "tools"
    ],
    "reasoning": {
@@ -807,7 +890,7 @@
    "pricing": {
     "prompt": "0.000000207",
     "completion": "0.0000081",
-    "input_cache_read": "0.000000178"
+    "input_cache_read": "0.000000155"
    },
    "top_provider": {
     "max_completion_tokens": 693000
@@ -1206,9 +1289,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.000001875",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.0000002",
+    "completion": "0.0000025",
+    "input_cache_read": "0.00000005"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -2912,7 +2995,7 @@
    "pricing": {
     "prompt": "0.000000207",
     "completion": "0.0000081",
-    "input_cache_read": "0.000000178"
+    "input_cache_read": "0.000000155"
    },
    "top_provider": {
     "max_completion_tokens": 693000
@@ -2972,9 +3055,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -3033,9 +3116,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000045",
-    "completion": "0.00000025",
-    "input_cache_read": "0.0000000025"
+    "prompt": "0.0000001",
+    "completion": "0.0000004",
+    "input_cache_read": "0.000000002"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -6476,12 +6559,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000035",
-    "completion": "0.0000015",
-    "input_cache_read": "0.0000000175"
+    "prompt": "0.00000004",
+    "completion": "0.00000135",
+    "input_cache_read": "0.000000018"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -7201,6 +7284,7 @@
    "context_length": 524288,
    "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
    "hugging_face_id": "thinkingmachines/Inkling-Small",
+   "expiration_date": "2026-12-24",
    "architecture": {
     "input_modalities": [
      "text",
@@ -9614,9 +9698,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9809,8 +9893,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000888188",
-    "completion": "0.0000015082",
+    "prompt": "0.00000084347",
+    "completion": "0.0000015381",
     "input_cache_read": "0.0000002"
    },
    "top_provider": {
@@ -10173,9 +10257,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000027",
-    "input_cache_read": "0.000000045"
+    "prompt": "0.0000000765",
+    "completion": "0.0000002295",
+    "input_cache_read": "0.00000003825"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -11004,9 +11088,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000074",
-    "completion": "0.000000108",
-    "input_cache_read": "0.000000066"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 40960
