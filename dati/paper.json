@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-18T01:53:52+00:00",
+ "aggiornato": "2026-12-18T10:54:32+00:00",
  "paper": [
   {
-   "titolo": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.27215v1",
-   "id": "2612.27215v1",
-   "sommario": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time "
+   "titolo": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.29397v1",
+   "id": "2612.29397v1",
+   "sommario": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple traj"
   },
   {
-   "titolo": "Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26729v1",
-   "id": "2612.26729v1",
-   "sommario": "Joint-Embedding Predictive Architectures (JEPAs) learn representations by predicting one view from another in representation space, without reconstructing the input. Although their predictive objectives encourage representations to preserve information shared across views, they f"
+   "titolo": "Benchmarking Embodied Fluid Intelligence",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.29393v1",
+   "id": "2612.29393v1",
+   "sommario": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in imm"
   },
   {
-   "titolo": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26616v1",
-   "id": "2612.26616v1",
-   "sommario": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Hos"
+   "titolo": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.29390v1",
+   "id": "2612.29390v1",
+   "sommario": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this ra"
   },
   {
-   "titolo": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26615v1",
-   "id": "2612.26615v1",
-   "sommario": "Speculative decoding reduces large language model (LLM) inference latency by verifying multiple draft tokens in a single target-model pass. History-based variants adapt online by incorporating token sequences from live requests into a corpus and retrieving matching continuations "
+   "titolo": "Building Agentic Inference Platforms: The Case for Storage",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.29155v1",
+   "id": "2612.29155v1",
+   "sommario": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and tha"
   },
   {
-   "titolo": "PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26609v1",
-   "id": "2612.26609v1",
-   "sommario": "Under long-context multi-turn agentic workloads, static Mixture-of-Experts (MoE) weights compete with persistent Key-Value (KV) caches for high-bandwidth memory (HBM), making effective KV capacity, rather than FLOPs, the primary throughput bottleneck. Prefill-Decode (P/D) disaggr"
+   "titolo": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28907v1",
+   "id": "2612.28907v1",
+   "sommario": "Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a budget"
   },
   {
-   "titolo": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26528v1",
-   "id": "2612.26528v1",
-   "sommario": "Recurrent-depth (looped) language models reuse one block for $R$ loops, so every prefix token stores $R$ copies of its key-value (KV) cache and pays $R$ times the prefill compute, a cost that dominates long-context serving. A natural remedy is to prefill the context with only a s"
+   "titolo": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28884v1",
+   "id": "2612.28884v1",
+   "sommario": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale throu"
   },
   {
-   "titolo": "Online Context Distillation: Learning from a Single Forward Pass",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26372v1",
-   "id": "2612.26372v1",
-   "sommario": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as ser"
+   "titolo": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28848v1",
+   "id": "2612.28848v1",
+   "sommario": "Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations "
   },
   {
-   "titolo": "Beyond Token Counts: Efficient Video Encoding Across Tasks",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26345v1",
-   "id": "2612.26345v1",
-   "sommario": "Video encoders devote substantial computation to temporally redundant observations, but processing fewer tokens changes the features available to downstream tasks. We study token selection, feature construction, and readout training using Selective Deep Processing (SDP), a simple"
+   "titolo": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28833v1",
+   "id": "2612.28833v1",
+   "sommario": "Self-evolving agents accumulate lessons and exceptions in reusable skills. SkillZip compresses repeated instructions within a skill, and SkillZip Pro extends this approach to progressively loaded file bundles while preserving loading paths and public entries. However, fewer token"
   },
   {
-   "titolo": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26137v1",
-   "id": "2612.26137v1",
-   "sommario": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While stan"
+   "titolo": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28783v1",
+   "id": "2612.28783v1",
+   "sommario": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agent"
   },
   {
-   "titolo": "EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26085v1",
-   "id": "2612.26085v1",
-   "sommario": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allo"
+   "titolo": "A Compiler for Position-independent KV Cache Reuse",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28635v1",
+   "id": "2612.28635v1",
+   "sommario": "We provide a programming languages foundation for writing and mechanically optimizing programs that call Language Models (LMs) capable of position-independent caching. The conventional mechanism to improve efficiency in programs that call LMs is the prefix KV cache. This was part"
   },
   {
-   "titolo": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.26032v1",
-   "id": "2612.26032v1",
-   "sommario": "On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we "
+   "titolo": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28608v1",
+   "id": "2612.28608v1",
+   "sommario": "Hybrid language models pair a few softmax-attention layers (reading a full KV cache) with many linear-attention layers that keep a fixed-size recurrent state and, in several architectures, a short causal convolution buffer (the conv window). Prior cache-level interventions sugges"
   },
   {
-   "titolo": "LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection",
-   "data": "2026-12-16",
-   "url": "http://arxiv.org/abs/2612.25968v1",
-   "id": "2612.25968v1",
-   "sommario": "Unsupervised anomaly detection is critical in real-world applications where labels are scarce, and dimensionality reduction has been widely employed. However, compressing data into a latent space may discard diverse aspects of normality, and existing ensemble methods do not expli"
+   "titolo": "Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC",
+   "data": "2026-12-17",
+   "url": "http://arxiv.org/abs/2612.28417v1",
+   "id": "2612.28417v1",
+   "sommario": "Conversational search must recover the context of follow-up questions while keeping query processing efficient. We present Retrieval-Oriented Context Compression (ROCC), a query-conditioned selector based on MiniLM, trained on GPT-5.4 span annotations. Its compact, readable histo"
   }
  ]
 }
