@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-17T20:53:18+00:00",
- "aggiornato_it": "17 dicembre 2026",
+ "aggiornato": "2026-12-18T01:53:52+00:00",
+ "aggiornato_it": "18 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 365,
+ "totale": 363,
  "modelli": [
   {
    "id": "mistralai/mistral-5-flash",
@@ -42,6 +42,24 @@
      "low"
     ],
     "default_effort": "high"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 40,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 48,
+     "strategy_and_ops_index": 55,
+     "legal_index": 44,
+     "healthcare_and_medical_index": 46,
+     "engineering_index": 45,
+     "economics_index": 45,
+     "cyber_index": 65,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null,
+     "coding_agent_index": 43
+    }
    },
    "ha_versione_gratuita": false
   },
@@ -83,6 +101,24 @@
      "low"
     ],
     "default_effort": "high"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 36,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 46,
+     "strategy_and_ops_index": 51,
+     "legal_index": 39,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 41,
+     "economics_index": 43,
+     "cyber_index": 64,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null,
+     "coding_agent_index": 31
+    }
    },
    "ha_versione_gratuita": false
   },
@@ -1226,12 +1262,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.00000006",
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000012"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -3055,9 +3091,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -5083,9 +5119,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022"
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -5716,52 +5752,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "meta/muse-spark-1.3-contributor",
-   "name": "Meta: Muse Spark 1.3 Contributor",
-   "created": 1788381519,
-   "context_length": 1048576,
-   "description": "Muse Spark 1.3 Contributor is the cost-efficient contributor tier of Meta’s multimodal reasoning model for experimentation, learning, and early-stage agentic, multi-agent, and coding workflows. It is designed to track information...",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image",
-     "video",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file+video->text"
-   },
-   "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000002",
-    "input_cache_read": "0.000000002",
-    "web_search": "0.0025"
-   },
-   "top_provider": {
-    "max_completion_tokens": 943718
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true,
-    "supported_efforts": [
-     "max",
-     "xhigh",
-     "high",
-     "medium",
-     "low",
-     "minimal"
-    ],
-    "default_effort": "medium"
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "meta/muse-spark-1.3",
    "name": "Meta: Muse Spark 1.3",
    "created": 1788378359,
@@ -6173,51 +6163,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "meta/muse-spark-1.2-contributor",
-   "name": "Meta: Muse Spark 1.2 Contributor",
-   "created": 1787336476,
-   "context_length": 1048576,
-   "description": "Muse Spark 1.2 contributor tier is a reasoning model from Meta designed for developers who want to start building at an even lower cost. It’s meaningfully cheaper than Muse Spark...",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image",
-     "video",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file+video->text"
-   },
-   "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000002",
-    "input_cache_read": "0.000000002",
-    "web_search": "0.0025"
-   },
-   "top_provider": {
-    "max_completion_tokens": 943718
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true,
-    "supported_efforts": [
-     "xhigh",
-     "high",
-     "medium",
-     "low",
-     "minimal"
-    ],
-    "default_effort": "medium"
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "deepseek/deepseek-v4-flash-vision-exp",
    "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
    "created": 1787311563,
@@ -6559,12 +6504,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.00000135",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.00000045",
+    "completion": "0.000003",
+    "input_cache_read": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 900000
    },
    "supported_parameters": [
     "reasoning",
@@ -6761,9 +6706,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022"
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9698,9 +9643,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000117",
+    "completion": "0.000000878",
+    "input_cache_read": "0.000000105"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9893,8 +9838,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000084347",
-    "completion": "0.0000015381",
+    "prompt": "0.000000888188",
+    "completion": "0.0000015082",
     "input_cache_read": "0.0000002"
    },
    "top_provider": {
@@ -11088,9 +11033,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000076",
+    "completion": "0.000000112",
+    "input_cache_read": "0.000000068"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -12370,6 +12315,7 @@
    "context_length": 202752,
    "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
    "hugging_face_id": "zai-org/GLM-4.7",
+   "expiration_date": "2026-12-31",
    "architecture": {
     "input_modalities": [
      "text"
@@ -12380,9 +12326,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000004",
-    "completion": "0.00000175",
-    "input_cache_read": "0.00000008"
+    "prompt": "0.0000006",
+    "completion": "0.0000022",
+    "input_cache_read": "0.00000011"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -16138,11 +16084,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002574",
-    "completion": "0.0000010287"
+    "prompt": "0.00000032",
+    "completion": "0.00000089"
    },
    "top_provider": {
-    "max_completion_tokens": 16000
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs",
