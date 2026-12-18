@@ -1,9 +1,105 @@
 {
- "aggiornato": "2026-12-18T16:35:02+00:00",
+ "aggiornato": "2026-12-18T20:54:44+00:00",
  "aggiornato_it": "18 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 363,
+ "totale": 365,
  "modelli": [
+  {
+   "id": "~google/gemini-helium-latest",
+   "name": "Google: Gemini Helium Latest",
+   "created": 1797612338,
+   "context_length": 1048576,
+   "description": "This model always redirects to the latest model in the Gemini Helium family.",
+   "architecture": {
+    "input_modalities": [
+     "audio",
+     "file",
+     "image",
+     "text",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file+audio+video->text"
+   },
+   "pricing": {
+    "prompt": "0.0000015",
+    "completion": "0.0000075",
+    "input_cache_read": "0.000000075",
+    "image": "0.0000015",
+    "audio": "0.0000015",
+    "web_search": "0.014"
+   },
+   "top_provider": {
+    "max_completion_tokens": 65536
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "minimal"
+    ],
+    "default_effort": "medium"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "google/gemini-helium",
+   "name": "Google: Gemini Helium",
+   "created": 1797612338,
+   "context_length": 1048576,
+   "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+   "architecture": {
+    "input_modalities": [
+     "audio",
+     "file",
+     "image",
+     "text",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file+audio+video->text"
+   },
+   "pricing": {
+    "prompt": "0.0000015",
+    "completion": "0.0000075",
+    "input_cache_read": "0.000000075",
+    "image": "0.0000015",
+    "audio": "0.0000015",
+    "web_search": "0.014"
+   },
+   "top_provider": {
+    "max_completion_tokens": 65536
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "minimal"
+    ],
+    "default_effort": "medium"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "mistralai/mistral-5-flash",
    "name": "Mistral: Mistral 5 Flash",
@@ -125,6 +221,41 @@
    "ha_versione_gratuita": false
   },
   {
+   "id": "nex-agi/nex-ic",
+   "name": "Nex AGI: Nex-IC",
+   "created": 1797504610,
+   "context_length": 262144,
+   "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+   "hugging_face_id": "nex-agi/Nex-IC",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image->text"
+   },
+   "pricing": {
+    "prompt": "0.0000006",
+    "completion": "0.0000024",
+    "input_cache_read": "0.000000012"
+   },
+   "top_provider": {
+    "max_completion_tokens": 235929
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": false
+   },
+   "ha_versione_gratuita": false
+  },
+  {
    "id": "google/lyria-4",
    "name": "Google: Lyria 4",
    "created": 1797376078,
@@ -223,12 +354,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
+    "prompt": "0.000000034",
     "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "input_cache_read": "0.0000000165"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -764,53 +895,6 @@
     "tools"
    ],
    "ha_versione_gratuita": true
-  },
-  {
-   "id": "~google/gemini-hydrogen-latest",
-   "name": "Google: Gemini Hydrogen Latest",
-   "created": 1796076157,
-   "context_length": 1048576,
-   "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-   "architecture": {
-    "input_modalities": [
-     "audio",
-     "file",
-     "image",
-     "text",
-     "video"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+file+audio+video->text"
-   },
-   "pricing": {
-    "prompt": "0.0000015",
-    "completion": "0.0000075",
-    "input_cache_read": "0.000000075",
-    "image": "0.0000015",
-    "audio": "0.0000015",
-    "web_search": "0.014"
-   },
-   "top_provider": {
-    "max_completion_tokens": 943718
-   },
-   "supported_parameters": [
-    "reasoning",
-    "structured_outputs",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true,
-    "supported_efforts": [
-     "xhigh",
-     "high",
-     "medium",
-     "low"
-    ],
-    "default_effort": "medium"
-   },
-   "ha_versione_gratuita": false
   },
   {
    "id": "~google/gemini-carbon-latest",
@@ -5155,12 +5239,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
+    "prompt": "0.000000034",
     "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "input_cache_read": "0.0000000165"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -6808,7 +6892,7 @@
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "created": 1786452751,
-   "context_length": 1048576,
+   "context_length": 262144,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
    "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
    "architecture": {
@@ -6821,12 +6905,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000003",
-    "completion": "0.00000015",
-    "input_cache_read": "0.000000006"
+    "prompt": "0.00000002",
+    "completion": "0.000000096",
+    "input_cache_read": "0.00000001"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -7028,12 +7112,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000013",
-    "completion": "0.0000009",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000004"
    },
    "top_provider": {
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "reasoning",
@@ -9482,7 +9566,7 @@
     "web_search": "0.014"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -9495,7 +9579,8 @@
      "xhigh",
      "high",
      "medium",
-     "low"
+     "low",
+     "minimal"
     ],
     "default_effort": "medium"
    },
@@ -9635,9 +9720,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -11026,9 +11111,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000071",
-    "completion": "0.000000104",
-    "input_cache_read": "0.000000064"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 40960
