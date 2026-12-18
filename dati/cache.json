@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:54:32+00:00",
+ "aggiornato": "2026-12-18T16:35:02+00:00",
  "aggiornato_it": "18 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 363,
@@ -10,6 +10,7 @@
    "created": 1797522689,
    "context_length": 1048576,
    "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+   "hugging_face_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "architecture": {
     "input_modalities": [
      "text",
@@ -69,6 +70,7 @@
    "created": 1797522689,
    "context_length": 1048576,
    "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+   "hugging_face_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "architecture": {
     "input_modalities": [
      "text",
@@ -221,9 +223,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000034",
-    "completion": "0.00000046",
-    "input_cache_read": "0.000000009"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -786,7 +788,6 @@
     "prompt": "0.0000015",
     "completion": "0.0000075",
     "input_cache_read": "0.000000075",
-    "input_cache_write": "0.0000000833333333333333",
     "image": "0.0000015",
     "audio": "0.0000015",
     "web_search": "0.014"
@@ -834,7 +835,6 @@
     "prompt": "0.000004",
     "completion": "0.00002",
     "input_cache_read": "0.0000002",
-    "input_cache_write": "0.000000375",
     "image": "0.000004",
     "audio": "0.000004",
     "web_search": "0.014"
@@ -881,7 +881,6 @@
     "prompt": "0.000003",
     "completion": "0.000015",
     "input_cache_read": "0.00000015",
-    "input_cache_write": "0.0000000833333333333333",
     "image": "0.000003",
     "audio": "0.000003",
     "web_search": "0.014"
@@ -1399,7 +1398,6 @@
     "prompt": "0.000003",
     "completion": "0.000015",
     "input_cache_read": "0.00000015",
-    "input_cache_write": "0.0000000833333333333333",
     "image": "0.000003",
     "audio": "0.000003",
     "web_search": "0.014"
@@ -1855,7 +1853,6 @@
     "prompt": "0.0000015",
     "completion": "0.0000075",
     "input_cache_read": "0.000000075",
-    "input_cache_write": "0.0000000833333333333333",
     "image": "0.0000015",
     "audio": "0.0000015",
     "web_search": "0.014"
@@ -2022,7 +2019,6 @@
     "prompt": "0.000004",
     "completion": "0.00002",
     "input_cache_read": "0.0000002",
-    "input_cache_write": "0.000000375",
     "image": "0.000004",
     "audio": "0.000004",
     "web_search": "0.014"
@@ -3091,9 +3087,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -3579,7 +3575,6 @@
     "prompt": "0.000004",
     "completion": "0.00002",
     "input_cache_read": "0.0000002",
-    "input_cache_write": "0.000000375",
     "image": "0.000004",
     "audio": "0.000004",
     "web_search": "0.014"
@@ -5160,9 +5155,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000034",
-    "completion": "0.00000046",
-    "input_cache_read": "0.000000009"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -9393,7 +9388,6 @@
     "prompt": "0.000004",
     "completion": "0.00002",
     "input_cache_read": "0.0000002",
-    "input_cache_write": "0.000000375",
     "image": "0.000004",
     "audio": "0.000004",
     "web_search": "0.014"
@@ -9483,7 +9477,6 @@
     "prompt": "0.0000015",
     "completion": "0.0000075",
     "input_cache_read": "0.000000075",
-    "input_cache_write": "0.0000000833333333333333",
     "image": "0.0000015",
     "audio": "0.0000015",
     "web_search": "0.014"
@@ -9838,7 +9831,7 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000888188",
+    "prompt": "0.000000881228",
     "completion": "0.0000015082",
     "input_cache_read": "0.0000002"
    },
@@ -11033,9 +11026,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000071",
+    "completion": "0.000000104",
+    "input_cache_read": "0.000000064"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -16084,11 +16077,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000032",
-    "completion": "0.00000089"
+    "prompt": "0.0000002574",
+    "completion": "0.0000010287"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 16000
    },
    "supported_parameters": [
     "structured_outputs",
