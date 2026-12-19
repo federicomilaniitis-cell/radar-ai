@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-18T20:54:44+00:00",
- "aggiornato_it": "18 dicembre 2026",
+ "aggiornato": "2026-12-19T01:50:00+00:00",
+ "aggiornato_it": "19 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 365,
+ "totale": 362,
  "modelli": [
   {
    "id": "~google/gemini-helium-latest",
@@ -98,6 +98,24 @@
     ],
     "default_effort": "medium"
    },
+   "benchmarks": {
+    "artificial_analysis": {
+     "intelligence_index": 55,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 64,
+     "strategy_and_ops_index": 66,
+     "legal_index": 63,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 59,
+     "economics_index": 62,
+     "cyber_index": null,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null,
+     "coding_agent_index": 50
+    }
+   },
    "ha_versione_gratuita": false
   },
   {
@@ -142,17 +160,17 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 40,
+     "intelligence_index": 37,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 48,
-     "strategy_and_ops_index": 55,
-     "legal_index": 44,
-     "healthcare_and_medical_index": 46,
-     "engineering_index": 45,
-     "economics_index": 45,
+     "finance_and_accounting_index": 50,
+     "strategy_and_ops_index": 57,
+     "legal_index": 46,
+     "healthcare_and_medical_index": 45,
+     "engineering_index": 40,
+     "economics_index": 49,
      "cyber_index": 65,
-     "openness_index": null,
+     "openness_index": 44,
      "multilingual_index": null,
      "decision_index": null,
      "coding_agent_index": 43
@@ -202,17 +220,17 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 36,
+     "intelligence_index": 33,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 46,
-     "strategy_and_ops_index": 51,
-     "legal_index": 39,
+     "finance_and_accounting_index": 49,
+     "strategy_and_ops_index": 53,
+     "legal_index": 41,
      "healthcare_and_medical_index": null,
-     "engineering_index": 41,
-     "economics_index": 43,
+     "engineering_index": 38,
+     "economics_index": 46,
      "cyber_index": 64,
-     "openness_index": null,
+     "openness_index": 44,
      "multilingual_index": null,
      "decision_index": null,
      "coding_agent_index": 31
@@ -354,12 +372,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000034",
+    "prompt": "0.00000015",
     "completion": "0.0000006",
-    "input_cache_read": "0.0000000165"
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    },
    "supported_parameters": [
     "reasoning",
@@ -379,15 +397,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 41,
+     "intelligence_index": 38,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 45,
-     "strategy_and_ops_index": 53,
-     "legal_index": 40,
-     "healthcare_and_medical_index": 44,
-     "engineering_index": 45,
-     "economics_index": 43,
+     "finance_and_accounting_index": 47,
+     "strategy_and_ops_index": 55,
+     "legal_index": 41,
+     "healthcare_and_medical_index": 43,
+     "engineering_index": 41,
+     "economics_index": 45,
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
@@ -445,15 +463,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 64,
+     "intelligence_index": 61,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 61,
-     "strategy_and_ops_index": 63,
-     "legal_index": 59,
+     "finance_and_accounting_index": 63,
+     "strategy_and_ops_index": 66,
+     "legal_index": 61,
      "healthcare_and_medical_index": 58,
-     "engineering_index": 68,
-     "economics_index": 62,
+     "engineering_index": 65,
+     "economics_index": 65,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -550,15 +568,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 41,
+     "intelligence_index": 37,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 47,
-     "strategy_and_ops_index": 52,
+     "strategy_and_ops_index": 49,
      "legal_index": 40,
-     "healthcare_and_medical_index": 43,
-     "engineering_index": 46,
-     "economics_index": 44,
+     "healthcare_and_medical_index": 41,
+     "engineering_index": 42,
+     "economics_index": 46,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -587,9 +605,8 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000036",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.00000002",
+    "completion": "0.00000015"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -612,15 +629,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 25,
+     "intelligence_index": 24,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 40,
-     "strategy_and_ops_index": 44,
-     "legal_index": 35,
-     "healthcare_and_medical_index": 34,
-     "engineering_index": 32,
-     "economics_index": 35,
+     "strategy_and_ops_index": 41,
+     "legal_index": 36,
+     "healthcare_and_medical_index": 32,
+     "engineering_index": 31,
+     "economics_index": 38,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -674,15 +691,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 47,
+     "intelligence_index": 43,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 53,
-     "strategy_and_ops_index": 55,
+     "strategy_and_ops_index": 56,
      "legal_index": 46,
-     "healthcare_and_medical_index": 47,
-     "engineering_index": 51,
-     "economics_index": 50,
+     "healthcare_and_medical_index": 46,
+     "engineering_index": 46,
+     "economics_index": 51,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -798,15 +815,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 42,
+     "intelligence_index": 37,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 51,
-     "strategy_and_ops_index": 52,
-     "legal_index": 43,
-     "healthcare_and_medical_index": 44,
-     "engineering_index": 48,
-     "economics_index": 47,
+     "finance_and_accounting_index": 50,
+     "strategy_and_ops_index": 50,
+     "legal_index": 45,
+     "healthcare_and_medical_index": 42,
+     "engineering_index": 43,
+     "economics_index": 50,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -851,15 +868,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 38,
+     "intelligence_index": 35,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 48,
-     "strategy_and_ops_index": 52,
+     "finance_and_accounting_index": 47,
+     "strategy_and_ops_index": 54,
      "legal_index": 42,
-     "healthcare_and_medical_index": 46,
-     "engineering_index": 43,
-     "economics_index": 41,
+     "healthcare_and_medical_index": 43,
+     "engineering_index": 39,
+     "economics_index": 43,
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
@@ -1007,12 +1024,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000207",
-    "completion": "0.0000081",
-    "input_cache_read": "0.000000155"
+    "prompt": "0.00000135",
+    "completion": "0.00000675",
+    "input_cache_read": "0.000000135"
    },
    "top_provider": {
-    "max_completion_tokens": 693000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -1076,15 +1093,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 40,
+     "intelligence_index": 36,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 52,
      "strategy_and_ops_index": 53,
-     "legal_index": 47,
-     "healthcare_and_medical_index": 47,
-     "engineering_index": 48,
-     "economics_index": 48,
+     "legal_index": 48,
+     "healthcare_and_medical_index": 45,
+     "engineering_index": 43,
+     "economics_index": 50,
      "cyber_index": 55,
      "openness_index": null,
      "multilingual_index": null,
@@ -1166,15 +1183,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 23,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 37,
-     "strategy_and_ops_index": 42,
-     "legal_index": 29,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 29,
-     "economics_index": 32,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -1228,15 +1245,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 24,
+     "intelligence_index": 23,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 39,
-     "strategy_and_ops_index": 44,
-     "legal_index": 33,
+     "finance_and_accounting_index": 41,
+     "strategy_and_ops_index": 45,
+     "legal_index": 34,
      "healthcare_and_medical_index": 35,
-     "engineering_index": 32,
-     "economics_index": 34,
+     "engineering_index": 29,
+     "economics_index": 36,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -1372,15 +1389,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 20,
+     "intelligence_index": 19,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 35,
      "strategy_and_ops_index": 35,
-     "legal_index": 31,
+     "legal_index": 32,
      "healthcare_and_medical_index": null,
-     "engineering_index": 28,
-     "economics_index": 33,
+     "engineering_index": 26,
+     "economics_index": 35,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -1506,15 +1523,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 62,
+     "intelligence_index": 59,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 65,
-     "strategy_and_ops_index": 64,
-     "legal_index": 64,
-     "healthcare_and_medical_index": 60,
-     "engineering_index": 67,
-     "economics_index": 62,
+     "finance_and_accounting_index": 66,
+     "strategy_and_ops_index": 68,
+     "legal_index": 66,
+     "healthcare_and_medical_index": 62,
+     "engineering_index": 63,
+     "economics_index": 64,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -1616,15 +1633,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 62,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 61,
-     "strategy_and_ops_index": 63,
-     "legal_index": 59,
-     "healthcare_and_medical_index": 57,
-     "engineering_index": 67,
-     "economics_index": 61,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 56,
+     "engineering_index": 62,
+     "economics_index": null,
      "cyber_index": 41,
      "openness_index": null,
      "multilingual_index": null,
@@ -1726,15 +1743,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 57,
+     "intelligence_index": 54,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 57,
+     "finance_and_accounting_index": 58,
      "strategy_and_ops_index": 59,
-     "legal_index": 55,
+     "legal_index": 56,
      "healthcare_and_medical_index": 53,
-     "engineering_index": 61,
-     "economics_index": 57,
+     "engineering_index": 57,
+     "economics_index": 60,
      "cyber_index": 38,
      "openness_index": null,
      "multilingual_index": null,
@@ -1780,15 +1797,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 24,
+     "intelligence_index": 22,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 30,
-     "strategy_and_ops_index": 42,
-     "legal_index": 25,
+     "finance_and_accounting_index": 32,
+     "strategy_and_ops_index": 41,
+     "legal_index": 27,
      "healthcare_and_medical_index": null,
-     "engineering_index": 30,
-     "economics_index": 29,
+     "engineering_index": 27,
+     "economics_index": 32,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -1842,15 +1859,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 43,
+     "intelligence_index": 39,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 54,
-     "strategy_and_ops_index": 57,
+     "finance_and_accounting_index": 55,
+     "strategy_and_ops_index": 58,
      "legal_index": 50,
-     "healthcare_and_medical_index": 48,
-     "engineering_index": 50,
-     "economics_index": 51,
+     "healthcare_and_medical_index": 47,
+     "engineering_index": 46,
+     "economics_index": 53,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -1896,14 +1913,14 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 33,
+     "intelligence_index": 29,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 45,
-     "strategy_and_ops_index": 49,
+     "finance_and_accounting_index": 44,
+     "strategy_and_ops_index": 46,
      "legal_index": 38,
-     "healthcare_and_medical_index": 39,
-     "engineering_index": 37,
+     "healthcare_and_medical_index": 36,
+     "engineering_index": 34,
      "economics_index": 41,
      "cyber_index": null,
      "openness_index": 39,
@@ -1961,15 +1978,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 54,
+     "intelligence_index": 50,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 58,
-     "strategy_and_ops_index": 58,
-     "legal_index": 57,
-     "healthcare_and_medical_index": 53,
-     "engineering_index": 60,
-     "economics_index": 55,
+     "finance_and_accounting_index": 59,
+     "strategy_and_ops_index": 62,
+     "legal_index": 58,
+     "healthcare_and_medical_index": 54,
+     "engineering_index": 55,
+     "economics_index": 57,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -2021,15 +2038,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 31,
+     "intelligence_index": 29,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 43,
      "strategy_and_ops_index": 49,
-     "legal_index": 38,
-     "healthcare_and_medical_index": 39,
-     "engineering_index": 36,
-     "economics_index": 37,
+     "legal_index": 39,
+     "healthcare_and_medical_index": 38,
+     "engineering_index": 33,
+     "economics_index": 40,
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
@@ -2126,15 +2143,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 60,
+     "intelligence_index": 55,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 63,
-     "strategy_and_ops_index": 61,
-     "legal_index": 62,
-     "healthcare_and_medical_index": 57,
-     "engineering_index": 65,
-     "economics_index": 60,
+     "finance_and_accounting_index": 62,
+     "strategy_and_ops_index": 62,
+     "legal_index": 63,
+     "healthcare_and_medical_index": 55,
+     "engineering_index": 60,
+     "economics_index": 62,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -2188,15 +2205,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 31,
+     "intelligence_index": 28,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 44,
-     "strategy_and_ops_index": 43,
+     "finance_and_accounting_index": 45,
+     "strategy_and_ops_index": 42,
      "legal_index": 42,
-     "healthcare_and_medical_index": 41,
-     "engineering_index": 39,
-     "economics_index": 43,
+     "healthcare_and_medical_index": 38,
+     "engineering_index": 36,
+     "economics_index": 45,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -2251,15 +2268,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 65,
+     "intelligence_index": 62,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 65,
-     "strategy_and_ops_index": 67,
-     "legal_index": 63,
-     "healthcare_and_medical_index": 65,
-     "engineering_index": 73,
-     "economics_index": 67,
+     "strategy_and_ops_index": 71,
+     "legal_index": 65,
+     "healthcare_and_medical_index": 66,
+     "engineering_index": 68,
+     "economics_index": 69,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -2315,15 +2332,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 36,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 45,
-     "strategy_and_ops_index": 49,
-     "legal_index": 38,
-     "healthcare_and_medical_index": 41,
-     "engineering_index": 42,
-     "economics_index": 41,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 39,
+     "engineering_index": 38,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -2412,15 +2429,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 6,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 17,
-     "strategy_and_ops_index": 9,
-     "legal_index": 16,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 16,
-     "economics_index": 16,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -2463,15 +2480,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 6,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 17,
-     "strategy_and_ops_index": 9,
-     "legal_index": 16,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 16,
-     "economics_index": 16,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -2550,24 +2567,6 @@
    ],
    "reasoning": {
     "mandatory": false
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 11,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 23,
-     "strategy_and_ops_index": 19,
-     "legal_index": 22,
-     "healthcare_and_medical_index": null,
-     "engineering_index": 21,
-     "economics_index": 22,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
    },
    "ha_versione_gratuita": false
   },
@@ -2686,15 +2685,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 35,
+     "intelligence_index": 32,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 38,
-     "strategy_and_ops_index": 49,
-     "legal_index": 35,
-     "healthcare_and_medical_index": 43,
-     "engineering_index": 41,
-     "economics_index": 38,
+     "finance_and_accounting_index": 40,
+     "strategy_and_ops_index": 50,
+     "legal_index": 37,
+     "healthcare_and_medical_index": 41,
+     "engineering_index": 38,
+     "economics_index": 41,
      "cyber_index": 58,
      "openness_index": 33,
      "multilingual_index": null,
@@ -3072,15 +3071,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 51,
+     "intelligence_index": 47,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 49,
+     "finance_and_accounting_index": 52,
      "strategy_and_ops_index": 50,
-     "legal_index": 46,
+     "legal_index": 48,
      "healthcare_and_medical_index": 45,
-     "engineering_index": 55,
-     "economics_index": 48,
+     "engineering_index": 49,
+     "economics_index": 51,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -3109,12 +3108,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000207",
-    "completion": "0.0000081",
-    "input_cache_read": "0.000000155"
+    "prompt": "0.00000135",
+    "completion": "0.00000675",
+    "input_cache_read": "0.000000135"
    },
    "top_provider": {
-    "max_completion_tokens": 693000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -3134,15 +3133,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 47,
+     "intelligence_index": 43,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 53,
+     "finance_and_accounting_index": 54,
      "strategy_and_ops_index": 58,
-     "legal_index": 49,
-     "healthcare_and_medical_index": 52,
-     "engineering_index": 51,
-     "economics_index": 50,
+     "legal_index": 50,
+     "healthcare_and_medical_index": 49,
+     "engineering_index": 47,
+     "economics_index": 53,
      "cyber_index": 64,
      "openness_index": 33,
      "multilingual_index": null,
@@ -3171,9 +3170,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -3196,15 +3195,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 29,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 39,
-     "strategy_and_ops_index": 51,
-     "legal_index": 33,
-     "healthcare_and_medical_index": 37,
-     "engineering_index": 34,
-     "economics_index": 37,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 34,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": null,
@@ -3257,15 +3256,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 32,
+     "intelligence_index": 31,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 42,
-     "strategy_and_ops_index": 49,
-     "legal_index": 38,
-     "healthcare_and_medical_index": 41,
-     "engineering_index": 37,
-     "economics_index": 38,
+     "finance_and_accounting_index": 44,
+     "strategy_and_ops_index": 52,
+     "legal_index": 39,
+     "healthcare_and_medical_index": 39,
+     "engineering_index": 35,
+     "economics_index": 41,
      "cyber_index": 57,
      "openness_index": 44,
      "multilingual_index": null,
@@ -3352,15 +3351,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 18,
+     "intelligence_index": 15,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 30,
      "strategy_and_ops_index": 34,
-     "legal_index": 28,
-     "healthcare_and_medical_index": 31,
-     "engineering_index": 25,
-     "economics_index": 27,
+     "legal_index": 29,
+     "healthcare_and_medical_index": 29,
+     "engineering_index": 23,
+     "economics_index": 29,
      "cyber_index": 34,
      "openness_index": 39,
      "multilingual_index": null,
@@ -3451,15 +3450,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 25,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 42,
-     "strategy_and_ops_index": 43,
+     "strategy_and_ops_index": 41,
      "legal_index": 40,
-     "healthcare_and_medical_index": 39,
-     "engineering_index": 35,
-     "economics_index": 40,
+     "healthcare_and_medical_index": 36,
+     "engineering_index": null,
+     "economics_index": 41,
      "cyber_index": null,
      "openness_index": 28,
      "multilingual_index": null,
@@ -3505,15 +3504,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 14,
+     "intelligence_index": 13,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 27,
-     "strategy_and_ops_index": 22,
-     "legal_index": 25,
-     "healthcare_and_medical_index": 21,
-     "engineering_index": 23,
-     "economics_index": 26,
+     "strategy_and_ops_index": 21,
+     "legal_index": 26,
+     "healthcare_and_medical_index": 20,
+     "engineering_index": 22,
+     "economics_index": 27,
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
@@ -3558,15 +3557,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 14,
+     "intelligence_index": 13,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 27,
-     "strategy_and_ops_index": 22,
-     "legal_index": 25,
-     "healthcare_and_medical_index": 21,
-     "engineering_index": 23,
-     "economics_index": 26,
+     "strategy_and_ops_index": 21,
+     "legal_index": 26,
+     "healthcare_and_medical_index": 20,
+     "engineering_index": 22,
+     "economics_index": 27,
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
@@ -3682,15 +3681,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 51,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 56,
-     "strategy_and_ops_index": 57,
-     "legal_index": 55,
-     "healthcare_and_medical_index": 51,
-     "engineering_index": 57,
-     "economics_index": 53,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 50,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -3800,15 +3799,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 44,
+     "intelligence_index": 40,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 51,
-     "strategy_and_ops_index": 54,
+     "strategy_and_ops_index": 50,
      "legal_index": 47,
-     "healthcare_and_medical_index": 49,
-     "engineering_index": 50,
-     "economics_index": 50,
+     "healthcare_and_medical_index": 46,
+     "engineering_index": 46,
+     "economics_index": 52,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -3864,15 +3863,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 37,
+     "intelligence_index": 34,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 44,
-     "strategy_and_ops_index": 39,
-     "legal_index": 39,
-     "healthcare_and_medical_index": 37,
-     "engineering_index": 43,
-     "economics_index": 43,
+     "finance_and_accounting_index": 45,
+     "strategy_and_ops_index": 43,
+     "legal_index": 40,
+     "healthcare_and_medical_index": 38,
+     "engineering_index": 39,
+     "economics_index": 45,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -3965,15 +3964,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 26,
+     "intelligence_index": 24,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 39,
-     "strategy_and_ops_index": 43,
-     "legal_index": 35,
-     "healthcare_and_medical_index": 37,
-     "engineering_index": 33,
-     "economics_index": 36,
+     "finance_and_accounting_index": 40,
+     "strategy_and_ops_index": 44,
+     "legal_index": 36,
+     "healthcare_and_medical_index": 36,
+     "engineering_index": 31,
+     "economics_index": 38,
      "cyber_index": 51,
      "openness_index": 39,
      "multilingual_index": null,
@@ -4018,15 +4017,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 30,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 43,
-     "strategy_and_ops_index": 48,
-     "legal_index": 36,
-     "healthcare_and_medical_index": 38,
-     "engineering_index": 36,
-     "economics_index": 36,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 37,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -4128,15 +4127,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 55,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 56,
-     "strategy_and_ops_index": 58,
-     "legal_index": 54,
-     "healthcare_and_medical_index": 52,
-     "engineering_index": 59,
-     "economics_index": 56,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 54,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -4191,15 +4190,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 55,
+     "intelligence_index": 52,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 56,
-     "strategy_and_ops_index": 58,
-     "legal_index": 52,
-     "healthcare_and_medical_index": 54,
-     "engineering_index": 59,
-     "economics_index": 54,
+     "strategy_and_ops_index": 59,
+     "legal_index": 53,
+     "healthcare_and_medical_index": 52,
+     "engineering_index": 55,
+     "economics_index": 57,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -4233,7 +4232,7 @@
     "completion": "-1"
    },
    "top_provider": {
-    "max_completion_tokens": 128000
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -4527,7 +4526,7 @@
      "finance_and_accounting_index": 17,
      "strategy_and_ops_index": 7,
      "legal_index": 16,
-     "healthcare_and_medical_index": 11,
+     "healthcare_and_medical_index": 10,
      "engineering_index": 16,
      "economics_index": 17,
      "cyber_index": null,
@@ -4633,15 +4632,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 28,
+     "intelligence_index": 24,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 34,
-     "strategy_and_ops_index": 43,
-     "legal_index": 32,
-     "healthcare_and_medical_index": 35,
-     "engineering_index": 33,
-     "economics_index": 35,
+     "finance_and_accounting_index": 35,
+     "strategy_and_ops_index": 41,
+     "legal_index": 33,
+     "healthcare_and_medical_index": 32,
+     "engineering_index": 29,
+     "economics_index": 37,
      "cyber_index": 53,
      "openness_index": null,
      "multilingual_index": null,
@@ -4745,15 +4744,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 44,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 47,
-     "strategy_and_ops_index": 52,
-     "legal_index": 46,
-     "healthcare_and_medical_index": 45,
-     "engineering_index": 49,
-     "economics_index": 48,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 37,
      "openness_index": null,
      "multilingual_index": null,
@@ -4808,15 +4807,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 59,
+     "intelligence_index": 55,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 59,
+     "finance_and_accounting_index": 60,
      "strategy_and_ops_index": 61,
-     "legal_index": 58,
-     "healthcare_and_medical_index": 58,
-     "engineering_index": 65,
-     "economics_index": 60,
+     "legal_index": 59,
+     "healthcare_and_medical_index": 56,
+     "engineering_index": 61,
+     "economics_index": 62,
      "cyber_index": 29,
      "openness_index": null,
      "multilingual_index": null,
@@ -4924,15 +4923,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 27,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 37,
-     "strategy_and_ops_index": 46,
-     "legal_index": 34,
-     "healthcare_and_medical_index": 35,
-     "engineering_index": 31,
-     "economics_index": 32,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 32,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 53,
      "multilingual_index": null,
@@ -4979,15 +4978,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 30,
+     "intelligence_index": 27,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 39,
-     "strategy_and_ops_index": 47,
-     "legal_index": 35,
-     "healthcare_and_medical_index": 36,
-     "engineering_index": 34,
-     "economics_index": 36,
+     "finance_and_accounting_index": 40,
+     "strategy_and_ops_index": 46,
+     "legal_index": 36,
+     "healthcare_and_medical_index": 34,
+     "engineering_index": 31,
+     "economics_index": 39,
      "cyber_index": 56,
      "openness_index": 53,
      "multilingual_index": null,
@@ -5041,15 +5040,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 35,
+     "intelligence_index": 34,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 52,
-     "strategy_and_ops_index": 55,
-     "legal_index": 47,
-     "healthcare_and_medical_index": 47,
-     "engineering_index": 42,
-     "economics_index": 46,
+     "finance_and_accounting_index": 53,
+     "strategy_and_ops_index": 58,
+     "legal_index": 50,
+     "healthcare_and_medical_index": 46,
+     "engineering_index": 39,
+     "economics_index": 49,
      "cyber_index": 56,
      "openness_index": null,
      "multilingual_index": null,
@@ -5239,12 +5238,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000034",
+    "prompt": "0.00000015",
     "completion": "0.0000006",
-    "input_cache_read": "0.0000000165"
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    },
    "supported_parameters": [
     "reasoning",
@@ -5703,15 +5702,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 57,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 57,
-     "strategy_and_ops_index": 58,
-     "legal_index": 56,
-     "healthcare_and_medical_index": 54,
-     "engineering_index": 62,
-     "economics_index": 57,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 33,
      "openness_index": null,
      "multilingual_index": null,
@@ -5810,24 +5809,6 @@
     ],
     "default_effort": "xhigh"
    },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 34,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 45,
-     "strategy_and_ops_index": 47,
-     "legal_index": 41,
-     "healthcare_and_medical_index": 41,
-     "engineering_index": 39,
-     "economics_index": 43,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
    "ha_versione_gratuita": false
   },
   {
@@ -5875,15 +5856,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 37,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 49,
-     "strategy_and_ops_index": 50,
-     "legal_index": 45,
-     "healthcare_and_medical_index": 44,
-     "engineering_index": 44,
-     "economics_index": 47,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 44,
      "openness_index": null,
      "multilingual_index": null,
@@ -5941,15 +5922,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 31,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 42,
-     "strategy_and_ops_index": 47,
-     "legal_index": 42,
-     "healthcare_and_medical_index": 38,
-     "engineering_index": 39,
-     "economics_index": 40,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 25,
      "openness_index": null,
      "multilingual_index": null,
@@ -6004,15 +5985,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 50,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 54,
-     "strategy_and_ops_index": 58,
-     "legal_index": 54,
-     "healthcare_and_medical_index": 51,
-     "engineering_index": 57,
-     "economics_index": 57,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 25,
      "openness_index": null,
      "multilingual_index": null,
@@ -6066,12 +6047,12 @@
      "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 15,
-     "strategy_and_ops_index": 7,
-     "legal_index": 15,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
      "engineering_index": null,
-     "economics_index": 15,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 72,
      "multilingual_index": null,
@@ -6161,15 +6142,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 28,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 39,
-     "strategy_and_ops_index": 44,
-     "legal_index": 35,
-     "healthcare_and_medical_index": 36,
-     "engineering_index": 33,
-     "economics_index": 36,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 35,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -6222,15 +6203,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 28,
+     "intelligence_index": 26,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 39,
-     "strategy_and_ops_index": 45,
+     "strategy_and_ops_index": 42,
      "legal_index": 35,
-     "healthcare_and_medical_index": 37,
-     "engineering_index": 34,
-     "economics_index": 35,
+     "healthcare_and_medical_index": 34,
+     "engineering_index": 32,
+     "economics_index": 38,
      "cyber_index": 50,
      "openness_index": 44,
      "multilingual_index": null,
@@ -6487,15 +6468,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 32,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 42,
-     "strategy_and_ops_index": 47,
-     "legal_index": 36,
-     "healthcare_and_medical_index": 39,
-     "engineering_index": 38,
-     "economics_index": 37,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 34,
+     "economics_index": null,
      "cyber_index": 36,
      "openness_index": 33,
      "multilingual_index": null,
@@ -6545,15 +6526,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 32,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 42,
-     "strategy_and_ops_index": 47,
-     "legal_index": 36,
-     "healthcare_and_medical_index": 39,
-     "engineering_index": 38,
-     "economics_index": 37,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 34,
+     "economics_index": null,
      "cyber_index": 36,
      "openness_index": 33,
      "multilingual_index": null,
@@ -6582,12 +6563,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.00000135",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.00000006",
+    "completion": "0.00000196",
+    "input_cache_read": "0.000000059"
    },
    "top_provider": {
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "reasoning",
@@ -6607,15 +6588,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 20,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 36,
-     "strategy_and_ops_index": 39,
-     "legal_index": 33,
-     "healthcare_and_medical_index": 35,
-     "engineering_index": 28,
-     "economics_index": 34,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 39,
      "openness_index": 39,
      "multilingual_index": null,
@@ -6752,12 +6733,12 @@
      "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 41,
-     "strategy_and_ops_index": 44,
-     "legal_index": 37,
-     "healthcare_and_medical_index": 39,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
      "engineering_index": null,
-     "economics_index": 37,
+     "economics_index": null,
      "cyber_index": 13,
      "openness_index": 28,
      "multilingual_index": null,
@@ -6808,15 +6789,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 23,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 30,
-     "strategy_and_ops_index": 41,
-     "legal_index": 28,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 30,
-     "economics_index": 29,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
@@ -6868,24 +6849,6 @@
     ],
     "default_effort": "high"
    },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 31,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 48,
-     "strategy_and_ops_index": 53,
-     "legal_index": 43,
-     "healthcare_and_medical_index": 44,
-     "engineering_index": 37,
-     "economics_index": 42,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
    "ha_versione_gratuita": false
   },
   {
@@ -6922,15 +6885,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 6,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 15,
-     "strategy_and_ops_index": 7,
-     "legal_index": 14,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": 9,
-     "engineering_index": 15,
-     "economics_index": 15,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
@@ -6972,15 +6935,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 6,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 15,
-     "strategy_and_ops_index": 7,
-     "legal_index": 14,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": 9,
-     "engineering_index": 15,
-     "economics_index": 15,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 83,
      "multilingual_index": null,
@@ -7074,24 +7037,6 @@
     ],
     "default_effort": "medium"
    },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 14,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 28,
-     "strategy_and_ops_index": 22,
-     "legal_index": 25,
-     "healthcare_and_medical_index": null,
-     "engineering_index": 24,
-     "economics_index": 27,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
    "ha_versione_gratuita": false
   },
   {
@@ -7144,7 +7089,7 @@
      "legal_index": 13,
      "healthcare_and_medical_index": null,
      "engineering_index": 15,
-     "economics_index": 12,
+     "economics_index": 14,
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
@@ -7346,15 +7291,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 13,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 24,
-     "strategy_and_ops_index": 18,
-     "legal_index": 22,
-     "healthcare_and_medical_index": 19,
-     "engineering_index": 23,
-     "economics_index": 25,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
@@ -7445,24 +7390,6 @@
      "none"
     ],
     "default_effort": "high"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 44,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 50,
-     "strategy_and_ops_index": 54,
-     "legal_index": 51,
-     "healthcare_and_medical_index": 47,
-     "engineering_index": 51,
-     "economics_index": 50,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
    },
    "ha_versione_gratuita": false
   },
@@ -7618,15 +7545,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 12,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 23,
-     "strategy_and_ops_index": 21,
-     "legal_index": 24,
-     "healthcare_and_medical_index": 20,
-     "engineering_index": 21,
-     "economics_index": 22,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 21,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": null,
      "multilingual_index": null,
@@ -7681,15 +7608,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 13,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 23,
-     "strategy_and_ops_index": 19,
-     "legal_index": 23,
-     "healthcare_and_medical_index": 18,
-     "engineering_index": 22,
-     "economics_index": 25,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": 17,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -7743,15 +7670,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 17,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 28,
-     "strategy_and_ops_index": 37,
-     "legal_index": 28,
-     "healthcare_and_medical_index": 29,
-     "engineering_index": 23,
-     "economics_index": 28,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 41,
      "openness_index": 39,
      "multilingual_index": null,
@@ -7898,24 +7825,6 @@
     ],
     "default_effort": "medium"
    },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 24,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 32,
-     "strategy_and_ops_index": 41,
-     "legal_index": 28,
-     "healthcare_and_medical_index": 32,
-     "engineering_index": 29,
-     "economics_index": 33,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
    "ha_versione_gratuita": false
   },
   {
@@ -8009,24 +7918,6 @@
      "none"
     ],
     "default_effort": "medium"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 32,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 35,
-     "strategy_and_ops_index": 45,
-     "legal_index": 32,
-     "healthcare_and_medical_index": 37,
-     "engineering_index": 37,
-     "economics_index": 36,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
    },
    "ha_versione_gratuita": false
   },
@@ -8528,12 +8419,12 @@
      "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 32,
-     "strategy_and_ops_index": 30,
-     "legal_index": 29,
-     "healthcare_and_medical_index": 29,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
      "engineering_index": null,
-     "economics_index": 32,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": null,
@@ -8729,15 +8620,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 12,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 24,
-     "strategy_and_ops_index": 15,
+     "finance_and_accounting_index": 25,
+     "strategy_and_ops_index": 17,
      "legal_index": 23,
      "healthcare_and_medical_index": 18,
-     "engineering_index": 23,
-     "economics_index": 24,
+     "engineering_index": null,
+     "economics_index": 25,
      "cyber_index": 13,
      "openness_index": 83,
      "multilingual_index": null,
@@ -8787,15 +8678,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 12,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 24,
-     "strategy_and_ops_index": 15,
+     "finance_and_accounting_index": 25,
+     "strategy_and_ops_index": 17,
      "legal_index": 23,
      "healthcare_and_medical_index": 18,
-     "engineering_index": 23,
-     "economics_index": 24,
+     "engineering_index": null,
+     "economics_index": 25,
      "cyber_index": 13,
      "openness_index": 83,
      "multilingual_index": null,
@@ -8877,15 +8768,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 19,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 25,
-     "strategy_and_ops_index": 28,
-     "legal_index": 24,
-     "healthcare_and_medical_index": 22,
-     "engineering_index": 26,
-     "economics_index": 27,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": 22,
      "openness_index": 33,
      "multilingual_index": null,
@@ -9285,15 +9176,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 5,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 11,
-     "strategy_and_ops_index": 9,
-     "legal_index": 10,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": 11,
-     "engineering_index": 12,
-     "economics_index": 12,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 33,
      "multilingual_index": null,
@@ -9720,9 +9611,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000111",
+    "completion": "0.000000835",
+    "input_cache_read": "0.0000001"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9939,15 +9830,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 21,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 28,
-     "strategy_and_ops_index": 37,
-     "legal_index": 26,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 29,
-     "economics_index": 28,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 50,
      "multilingual_index": null,
@@ -10225,12 +10116,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000014",
-    "completion": "0.0000044",
-    "input_cache_read": "0.00000026"
+    "prompt": "0.00000094",
+    "completion": "0.00000295",
+    "input_cache_read": "0.00000017014"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 65535
    },
    "supported_parameters": [
     "reasoning",
@@ -10280,9 +10171,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000032878",
-    "completion": "0.000000120553",
-    "input_cache_read": "0.000000009225"
+    "prompt": "0.00000005625",
+    "completion": "0.00000016875",
+    "input_cache_read": "0.000000028125"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10298,15 +10189,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 4,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 7,
-     "strategy_and_ops_index": 5,
-     "legal_index": 7,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 11,
-     "economics_index": 8,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -10351,15 +10242,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 4,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 7,
-     "strategy_and_ops_index": 5,
-     "legal_index": 7,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 11,
-     "economics_index": 8,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -10405,15 +10296,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 4,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 8,
-     "strategy_and_ops_index": 7,
-     "legal_index": 7,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 12,
-     "economics_index": 10,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -10458,15 +10349,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 4,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 8,
-     "strategy_and_ops_index": 7,
-     "legal_index": 7,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": null,
-     "engineering_index": 12,
-     "economics_index": 10,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
@@ -10939,55 +10830,21 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 4,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 12,
-     "strategy_and_ops_index": 7,
-     "legal_index": 12,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": 9,
-     "engineering_index": 13,
-     "economics_index": 12,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": null,
      "decision_index": null,
      "coding_agent_index": null
     }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "z-ai/glm-5-turbo",
-   "name": "Z.ai: GLM 5 Turbo",
-   "created": 1773583573,
-   "context_length": 202752,
-   "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
-   "hugging_face_id": "",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.0000012",
-    "completion": "0.000004",
-    "input_cache_read": "0.00000024"
-   },
-   "top_provider": {
-    "max_completion_tokens": 131072
-   },
-   "supported_parameters": [
-    "reasoning",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true
    },
    "ha_versione_gratuita": false
   },
@@ -11283,24 +11140,6 @@
      "none"
     ],
     "default_effort": "minimal"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": 6,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": 12,
-     "strategy_and_ops_index": 10,
-     "legal_index": 15,
-     "healthcare_and_medical_index": 11,
-     "engineering_index": 15,
-     "economics_index": 14,
-     "cyber_index": null,
-     "openness_index": null,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
    },
    "ha_versione_gratuita": false
   },
@@ -11996,12 +11835,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000001",
-    "completion": "0.0000032",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.0000006",
+    "completion": "0.00000192",
+    "input_cache_read": "0.00000012"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 128000
    },
    "supported_parameters": [
     "reasoning",
@@ -12393,7 +12232,6 @@
    "context_length": 202752,
    "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
    "hugging_face_id": "zai-org/GLM-4.7",
-   "expiration_date": "2026-12-31",
    "architecture": {
     "input_modalities": [
      "text"
@@ -12404,9 +12242,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.0000022",
-    "input_cache_read": "0.00000011"
+    "prompt": "0.0000004",
+    "completion": "0.00000175",
+    "input_cache_read": "0.00000008"
    },
    "top_provider": {
     "max_completion_tokens": 131072
@@ -13520,15 +13358,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 7,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 19,
-     "strategy_and_ops_index": 11,
-     "legal_index": 18,
-     "healthcare_and_medical_index": 12,
-     "engineering_index": 17,
-     "economics_index": 19,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 11,
      "multilingual_index": 83,
@@ -14149,59 +13987,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "z-ai/glm-4.5v",
-   "name": "Z.ai: GLM 4.5V",
-   "created": 1754922288,
-   "context_length": 65536,
-   "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
-   "hugging_face_id": "zai-org/GLM-4.5V",
-   "expiration_date": "2026-12-31",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image->text"
-   },
-   "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.0000018",
-    "input_cache_read": "0.00000011"
-   },
-   "top_provider": {
-    "max_completion_tokens": 16384
-   },
-   "supported_parameters": [
-    "reasoning",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 53,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "openai/gpt-5",
    "name": "OpenAI: GPT-5",
    "created": 1754587413,
@@ -14425,15 +14210,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 4,
+     "intelligence_index": null,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": 8,
-     "strategy_and_ops_index": 6,
-     "legal_index": 8,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
      "healthcare_and_medical_index": 6,
-     "engineering_index": 11,
-     "economics_index": 9,
+     "engineering_index": null,
+     "economics_index": null,
      "cyber_index": null,
      "openness_index": 39,
      "multilingual_index": 83,
@@ -14660,58 +14445,6 @@
      "cyber_index": null,
      "openness_index": 44,
      "multilingual_index": 72,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "z-ai/glm-4.5",
-   "name": "Z.ai: GLM 4.5",
-   "created": 1753471347,
-   "context_length": 131072,
-   "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
-   "hugging_face_id": "zai-org/GLM-4.5",
-   "expiration_date": "2026-12-31",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.0000022",
-    "input_cache_read": "0.00000011"
-   },
-   "top_provider": {
-    "max_completion_tokens": 98304
-   },
-   "supported_parameters": [
-    "reasoning",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 56,
-     "multilingual_index": null,
      "decision_index": null,
      "coding_agent_index": null
     }
@@ -15804,10 +15537,11 @@
    },
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000016"
+    "completion": "0.00000045",
+    "input_cache_read": "0.00000004"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 117964
    },
    "supported_parameters": [
     "structured_outputs",
@@ -16162,11 +15896,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002574",
-    "completion": "0.0000010287"
+    "prompt": "0.00000032",
+    "completion": "0.00000089"
    },
    "top_provider": {
-    "max_completion_tokens": 16000
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs",
