@@ -1,9 +1,130 @@
 {
- "aggiornato": "2026-12-19T01:50:00+00:00",
+ "aggiornato": "2026-12-19T10:25:53+00:00",
  "aggiornato_it": "19 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 362,
+ "totale": 365,
  "modelli": [
+  {
+   "id": "prime-intellect/intellect-4",
+   "name": "Prime Intellect: INTELLECT-4",
+   "created": 1797646072,
+   "context_length": 1048576,
+   "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+   "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0.0000001",
+    "completion": "0.0000004",
+    "input_cache_read": "0.00000001"
+   },
+   "top_provider": {
+    "max_completion_tokens": 131072
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "high",
+     "low"
+    ],
+    "default_effort": "max"
+   },
+   "ha_versione_gratuita": true
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "created": 1797646072,
+   "context_length": 1048576,
+   "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+   "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "max_completion_tokens": 131072
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "high",
+     "low"
+    ],
+    "default_effort": "max"
+   },
+   "ha_versione_gratuita": true
+  },
+  {
+   "id": "meta/muse-glimmer-1.5",
+   "name": "Meta: Muse Glimmer 1.5",
+   "created": 1797630757,
+   "context_length": 1048576,
+   "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+   "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+video->text"
+   },
+   "pricing": {
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000004"
+   },
+   "top_provider": {
+    "max_completion_tokens": 943718
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "medium"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "~google/gemini-helium-latest",
    "name": "Google: Gemini Helium Latest",
@@ -372,12 +493,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000034",
+    "completion": "0.00000075",
+    "input_cache_read": "0.0000000165"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -1024,12 +1145,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000135",
-    "completion": "0.00000675",
-    "input_cache_read": "0.000000135"
+    "prompt": "0.000000207",
+    "completion": "0.0000081",
+    "input_cache_read": "0.000000155"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 693000
    },
    "supported_parameters": [
     "reasoning",
@@ -3108,12 +3229,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000135",
-    "completion": "0.00000675",
-    "input_cache_read": "0.000000135"
+    "prompt": "0.000000207",
+    "completion": "0.0000081",
+    "input_cache_read": "0.000000155"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 693000
    },
    "supported_parameters": [
     "reasoning",
@@ -5238,12 +5359,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000034",
+    "completion": "0.00000075",
+    "input_cache_read": "0.0000000165"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -9611,9 +9732,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000111",
-    "completion": "0.000000835",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -14188,8 +14309,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000036"
+    "prompt": "0.000000037",
+    "completion": "0.00000017",
+    "input_cache_read": "0.0000000185"
    },
    "top_provider": {
     "max_completion_tokens": 117964
@@ -15537,11 +15659,10 @@
    },
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000045",
-    "input_cache_read": "0.00000004"
+    "completion": "0.00000016"
    },
    "top_provider": {
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs",
@@ -15896,11 +16017,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000032",
-    "completion": "0.00000089"
+    "prompt": "0.0000002574",
+    "completion": "0.0000010287"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 16000
    },
    "supported_parameters": [
     "structured_outputs",
