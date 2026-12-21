@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20T20:23:34+00:00",
- "aggiornato_it": "20 dicembre 2026",
+ "aggiornato": "2026-12-21T01:46:24+00:00",
+ "aggiornato_it": "21 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 365,
  "modelli": [
@@ -3293,9 +3293,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -5320,9 +5320,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022"
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -5736,9 +5736,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000048",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.00000013",
+    "completion": "0.00000059",
+    "input_cache_read": "0.000000002"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -6888,9 +6888,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022"
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -6991,12 +6991,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.000000096",
-    "input_cache_read": "0.00000001"
+    "prompt": "0.000000025",
+    "completion": "0.0000001",
+    "input_cache_read": "0.000000005"
    },
    "top_provider": {
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "reasoning",
@@ -8441,7 +8441,7 @@
     "web_search": "0.014"
    },
    "top_provider": {
-    "max_completion_tokens": 32768
+    "max_completion_tokens": 58982
    },
    "supported_parameters": [
     "reasoning",
@@ -9734,9 +9734,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.000000111",
+    "completion": "0.000000835",
+    "input_cache_read": "0.0000001"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -11091,9 +11091,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000007",
-    "completion": "0.000000104",
-    "input_cache_read": "0.000000063"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -12115,6 +12115,7 @@
    "context_length": 262144,
    "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
    "hugging_face_id": "moonshotai/Kimi-K2.5",
+   "expiration_date": "2027-01-26",
    "architecture": {
     "input_modalities": [
      "text",
@@ -12126,9 +12127,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000005",
-    "completion": "0.0000025",
-    "input_cache_read": "0.00000015"
+    "prompt": "0.0000006",
+    "completion": "0.000003",
+    "input_cache_read": "0.0000001"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -14781,11 +14782,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000055"
+    "prompt": "0.00000014",
+    "completion": "0.0000008",
+    "input_cache_read": "0.00000005"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "structured_outputs",
@@ -15468,12 +15470,11 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.00000005",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.00000005",
+    "completion": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs"
@@ -15662,11 +15663,10 @@
    },
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000045",
-    "input_cache_read": "0.00000004"
+    "completion": "0.00000016"
    },
    "top_provider": {
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs",
