@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-21T01:46:24+00:00",
+ "aggiornato": "2026-12-21T12:31:34+00:00",
  "paper": [
   {
-   "titolo": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.29397v1",
-   "id": "2612.29397v1",
-   "sommario": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple traj"
+   "titolo": "SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.31236v1",
+   "id": "2612.31236v1",
+   "sommario": "Edge artificial intelligence systems require both efficient inference and reliable prediction. Existing Bayesian uncertainty methods provide reliable predictions, but they often rely on repeated inference passes or model ensembles, making them inapplicable for real-time safety-cr"
   },
   {
-   "titolo": "Benchmarking Embodied Fluid Intelligence",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.29393v1",
-   "id": "2612.29393v1",
-   "sommario": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in imm"
+   "titolo": "EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.30841v1",
+   "id": "2612.30841v1",
+   "sommario": "A key-value (KV) cache stored remotely must be sent over links whose bandwidth differs between requests. Entropy-coded KV codecs such as CacheGen and KVTC fix their rate at encoding, so serving several rates means storing several copies. EmbedKV is an embedded transform codec tha"
   },
   {
-   "titolo": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.29390v1",
-   "id": "2612.29390v1",
-   "sommario": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this ra"
+   "titolo": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.30824v1",
+   "id": "2612.30824v1",
+   "sommario": "Test-time computation strengthens large language model reasoning only when the additional work changes the answer that the system ultimately returns, so deciding where and how much to recompute is central to compute-efficient inference. Existing methods face two challenges in mak"
   },
   {
-   "titolo": "Building Agentic Inference Platforms: The Case for Storage",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.29155v1",
-   "id": "2612.29155v1",
-   "sommario": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and tha"
+   "titolo": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.30684v1",
+   "id": "2612.30684v1",
+   "sommario": "Unified omni-modal language models store dense audio streams and sparse video frames in a shared key-value (KV) cache. Existing training-free compressors only prune cached tokens and cannot recover missed visual details. Across three model generations, white-box probes and random"
   },
   {
-   "titolo": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28907v1",
-   "id": "2612.28907v1",
-   "sommario": "Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a budget"
+   "titolo": "Spec-MK: Fusing the Draft and Target Models of Speculative Decoding in One Persistent MegaKernel",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.30452v1",
+   "id": "2612.30452v1",
+   "sommario": "Speculative decoding with a separate draft model typically runs drafting and target verification in sequence. We present Spec-MK, which fuses target verification, acceptance decisions, KV-cache correction, and drafting into one persistent MegaKernel launch on a single GPU, allowi"
   },
   {
-   "titolo": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28884v1",
-   "id": "2612.28884v1",
-   "sommario": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale throu"
+   "titolo": "MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.30315v1",
+   "id": "2612.30315v1",
+   "sommario": "Native sparse attention cuts attention cost by grouping tokens into pages, scoring one router key per page and attending only to the top pages. Each router has to scan every key at each decode step; for example, at one million tokens, the routers occupy 32.3% of each Qwen4-35B-A3"
   },
   {
-   "titolo": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28848v1",
-   "id": "2612.28848v1",
-   "sommario": "Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations "
+   "titolo": "LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.30101v1",
+   "id": "2612.30101v1",
+   "sommario": "Long-context LLM inference is increasingly constrained by KV cache movement. GPU-based quantization reduces the data movement cost, but it also introduces substantial processing overhead. In this paper, we present the design and performance evaluation of LLM-Codec, a hardware IP "
   },
   {
-   "titolo": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28833v1",
-   "id": "2612.28833v1",
-   "sommario": "Self-evolving agents accumulate lessons and exceptions in reusable skills. SkillZip compresses repeated instructions within a skill, and SkillZip Pro extends this approach to progressively loaded file bundles while preserving loading paths and public entries. However, fewer token"
+   "titolo": "Reducing KV Cache Restoration Stalls in LLM Serving",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.29939v1",
+   "id": "2612.29939v1",
+   "sommario": "Overlapping KV cache restoration with inference is a common approach to hiding the latency of fetching KV caches from CPU memory in LLM serving. However, we find that existing approaches suffer from substantial inference stalls, with mean time to first token (TTFT) reaching up to"
   },
   {
-   "titolo": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28783v1",
-   "id": "2612.28783v1",
-   "sommario": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agent"
+   "titolo": "SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.29870v1",
+   "id": "2612.29870v1",
+   "sommario": "Reconstructing 3D geometry from streaming video requires accurate predictions and efficient processing over long sequences. Recent advances, such as StreamVGGT, enable high-quality online 3D geometry prediction through causal attention and key-value (KV) caching, but its continuo"
   },
   {
-   "titolo": "A Compiler for Position-independent KV Cache Reuse",
-   "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28635v1",
-   "id": "2612.28635v1",
-   "sommario": "We provide a programming languages foundation for writing and mechanically optimizing programs that call Language Models (LMs) capable of position-independent caching. The conventional mechanism to improve efficiency in programs that call LMs is the prefix KV cache. This was part"
+   "titolo": "iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices",
+   "data": "2026-12-18",
+   "url": "http://arxiv.org/abs/2612.29803v1",
+   "id": "2612.29803v1",
+   "sommario": "An LLM agent turns one user request into a chain of dependent model calls: a ReAct loop, a tree search, a multi-turn conversation. Serving engines still schedule each call as an independent request, and schedulers that look across calls rank an agent only by the service it has al"
   },
   {
-   "titolo": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+   "titolo": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning",
    "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28608v1",
-   "id": "2612.28608v1",
-   "sommario": "Hybrid language models pair a few softmax-attention layers (reading a full KV cache) with many linear-attention layers that keep a fixed-size recurrent state and, in several architectures, a short causal convolution buffer (the conv window). Prior cache-level interventions sugges"
+   "url": "http://arxiv.org/abs/2612.29796v1",
+   "id": "2612.29796v1",
+   "sommario": "Modern vision-language models process hundreds to thousands of visual tokens for every query, making inference expensive in both computation and memory. Token pruning methods aim to reduce this cost, but the proxies they commonly use for token importance are not explicitly design"
   },
   {
-   "titolo": "Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC",
+   "titolo": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
    "data": "2026-12-17",
-   "url": "http://arxiv.org/abs/2612.28417v1",
-   "id": "2612.28417v1",
-   "sommario": "Conversational search must recover the context of follow-up questions while keeping query processing efficient. We present Retrieval-Oriented Context Compression (ROCC), a query-conditioned selector based on MiniLM, trained on GPT-5.4 span annotations. Its compact, readable histo"
+   "url": "http://arxiv.org/abs/2612.29567v1",
+   "id": "2612.29567v1",
+   "sommario": "Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly full fine-tuning. We investigate whether low-ran"
   }
  ]
 }
