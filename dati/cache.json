@@ -1,9 +1,176 @@
 {
- "aggiornato": "2026-12-21T12:31:34+00:00",
+ "aggiornato": "2026-12-21T23:23:16+00:00",
  "aggiornato_it": "21 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 365,
+ "totale": 369,
  "modelli": [
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "name": "OpenAI: GPT-6.2 Cyber",
+   "created": 1797888342,
+   "context_length": 1050000,
+   "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0.00004",
+    "completion": "0.0002",
+    "input_cache_read": "0.000002",
+    "input_cache_write": "0.00005"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs"
+   ],
+   "reasoning": {
+    "mandatory": false
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6",
+   "created": 1797877359,
+   "context_length": 1000000,
+   "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file->text"
+   },
+   "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.000005",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "medium"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "created": 1797877358,
+   "context_length": 1000000,
+   "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file->text"
+   },
+   "pricing": {
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "input_cache_read": "0.0000001",
+    "input_cache_write": "0.0000025",
+    "web_search": "0.01"
+   },
+   "top_provider": {
+    "max_completion_tokens": 128000
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "medium"
+   },
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "created": 1797869677,
+   "context_length": 4194304,
+   "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text+image+file->text"
+   },
+   "pricing": {
+    "prompt": "0.00000005",
+    "completion": "0.00000025",
+    "input_cache_read": "0.000000005"
+   },
+   "top_provider": {
+    "max_completion_tokens": 32768
+   },
+   "supported_parameters": [
+    "reasoning",
+    "structured_outputs",
+    "tools"
+   ],
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "minimal"
+    ],
+    "default_effort": "high"
+   },
+   "ha_versione_gratuita": false
+  },
   {
    "id": "prime-intellect/intellect-4",
    "name": "Prime Intellect: INTELLECT-4",
@@ -793,7 +960,7 @@
     "input_cache_read": "0.00000005"
    },
    "top_provider": {
-    "max_completion_tokens": 524288
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -3293,9 +3460,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -9641,7 +9808,7 @@
      "medium",
      "low"
     ],
-    "default_effort": "high"
+    "default_effort": "medium"
    },
    "ha_versione_gratuita": false
   },
@@ -9734,9 +9901,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000117",
+    "completion": "0.000000878",
+    "input_cache_read": "0.000000105"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -9930,9 +10097,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000888188",
-    "completion": "0.0000015082",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000069473",
+    "completion": "0.000001531",
+    "input_cache_read": "0.00000021"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -10117,7 +10284,7 @@
      "medium",
      "low"
     ],
-    "default_effort": "high"
+    "default_effort": "medium"
    },
    "ha_versione_gratuita": false
   },
@@ -10294,9 +10461,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.00000006375",
+    "completion": "0.00000019125",
+    "input_cache_read": "0.000000031875"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -11091,9 +11258,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.00000011",
-    "input_cache_read": "0.000000067"
+    "prompt": "0.000000083",
+    "completion": "0.000000122",
+    "input_cache_read": "0.000000075"
    },
    "top_provider": {
     "max_completion_tokens": 40960
@@ -14830,8 +14997,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.0000009"
+    "prompt": "0.0000001",
+    "completion": "0.00000045"
    },
    "top_provider": {
     "max_completion_tokens": 8192
