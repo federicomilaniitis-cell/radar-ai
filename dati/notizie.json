@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T12:21:21+00:00",
+ "aggiornato": "2026-12-22T21:47:20+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -9,6 +9,24 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-10. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-inclusionai-lingsante-3-1-air-vl"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-22",
+   "titolo": "GLM Latest (free) viene spento fra 16 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-07. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine--z-ai-glm-latest-free"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-22",
+   "titolo": "GLM 5.3 (free) viene spento fra 16 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-07. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-z-ai-glm-5-3-free"
   },
   {
    "tag": "crit",
@@ -198,24 +216,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-13. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-gpt-4o-2024-05-13"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-14",
-   "titolo": "Kimi Pro Latest: il prezzo in entrata scende del 17%",
-   "testo": "Da $0,253 a $0,21 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo--moonshotai-kimi-pro-latestprompt"
-  },
-  {
-   "tag": "ok",
-   "tagT": "Prezzo giu'",
-   "data": "2026-12-14",
-   "titolo": "Kimi K3.1 Pro: il prezzo in entrata scende del 17%",
-   "testo": "Da $0,253 a $0,21 per milione di token in entrata.",
-   "perche": "Se lo stai usando, la bolletta del mese prossimo cala da sola.",
-   "id": "prezzo-moonshotai-kimi-k3-1-proprompt"
   }
  ]
 }

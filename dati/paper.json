@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T12:21:21+00:00",
+ "aggiornato": "2026-12-22T21:47:20+00:00",
  "paper": [
   {
    "titolo": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
