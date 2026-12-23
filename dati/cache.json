@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-23T11:57:33+00:00",
+ "aggiornato": "2026-12-23T21:47:10+00:00",
  "aggiornato_it": "23 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 366,
+ "totale": 367,
  "modelli": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -679,13 +679,40 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.0000032",
-    "completion": "0.0000176"
+    "prompt": "0.000004",
+    "completion": "0.000022"
    },
    "top_provider": {
     "max_completion_tokens": 28800
    },
    "supported_parameters": [],
+   "ha_versione_gratuita": false
+  },
+  {
+   "id": "scaledown/toolcall-fast",
+   "name": "ScaleDown: Toolcall Fast",
+   "created": 1797356898,
+   "context_length": 100000,
+   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0.00000004",
+    "completion": "0"
+   },
+   "top_provider": {
+    "max_completion_tokens": 90000
+   },
+   "supported_parameters": [
+    "tools"
+   ],
    "ha_versione_gratuita": false
   },
   {
@@ -706,8 +733,8 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000019",
-    "completion": "0.00000013",
+    "prompt": "0.00000001",
+    "completion": "0.00000012",
     "input_cache_read": "0.0000000006"
    },
    "top_provider": {
@@ -3551,9 +3578,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -5620,8 +5647,8 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000019",
-    "completion": "0.00000013",
+    "prompt": "0.00000001",
+    "completion": "0.00000012",
     "input_cache_read": "0.0000000006"
    },
    "top_provider": {
@@ -6748,7 +6775,6 @@
    "created": 1787151053,
    "context_length": 1048576,
    "description": "This model always redirects to the latest GLM model from Z.ai.",
-   "expiration_date": "2027-01-07",
    "architecture": {
     "input_modalities": [
      "text"
@@ -6876,7 +6902,6 @@
    "context_length": 1048576,
    "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
    "hugging_face_id": "zai-org/GLM-5.3",
-   "expiration_date": "2027-01-07",
    "architecture": {
     "input_modalities": [
      "text"
@@ -10139,9 +10164,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000888188",
-    "completion": "0.0000015082",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000069473",
+    "completion": "0.000001551",
+    "input_cache_read": "0.00000021"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -10448,12 +10473,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000966",
-    "completion": "0.000003036",
-    "input_cache_read": "0.0000001794"
+    "prompt": "0.00000125",
+    "completion": "0.000004",
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
-    "max_completion_tokens": 128000
+    "max_completion_tokens": 65535
    },
    "supported_parameters": [
     "reasoning",
@@ -10503,9 +10528,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.00000006375",
+    "completion": "0.00000019125",
+    "input_cache_read": "0.000000031875"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -15574,12 +15599,11 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.00000005",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.00000005",
+    "completion": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs"
