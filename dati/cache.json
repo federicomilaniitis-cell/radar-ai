@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-22T21:47:20+00:00",
- "aggiornato_it": "22 dicembre 2026",
+ "aggiornato": "2026-12-23T03:01:19+00:00",
+ "aggiornato_it": "23 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 367,
+ "totale": 366,
  "modelli": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -689,33 +689,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "scaledown/toolcall-fast",
-   "name": "ScaleDown: Toolcall Fast",
-   "created": 1797356898,
-   "context_length": 100000,
-   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0"
-   },
-   "top_provider": {
-    "max_completion_tokens": 90000
-   },
-   "supported_parameters": [
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
@@ -733,12 +706,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000034",
+    "completion": "0.00000046",
+    "input_cache_read": "0.000000012"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -2670,10 +2643,12 @@
    "pricing": {
     "prompt": "0.0000001",
     "completion": "0.0000005",
-    "input_cache_read": "0.000000004"
+    "input_cache_read": "0.000000004",
+    "input_cache_write": "0.000000125",
+    "web_search": "0.0025"
    },
    "top_provider": {
-    "max_completion_tokens": 524288
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -3576,9 +3551,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -4696,6 +4671,7 @@
    "created": 1790208461,
    "context_length": 1048576,
    "description": "Ember-1 is a specialized reasoning model from Fireworks Research, built on [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3). It is designed to make every token go further: it produces shorter reasoning traces, using roughly 40%...",
+   "expiration_date": "2027-01-19",
    "architecture": {
     "input_modalities": [
      "text",
@@ -5603,9 +5579,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022"
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -5644,12 +5620,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000034",
+    "completion": "0.00000046",
+    "input_cache_read": "0.000000012"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -7104,6 +7080,7 @@
    "context_length": 1000000,
    "description": "Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen and the open-weight variant of [Qwen3.8 Max](/qwen/qwen3.8-max), with 95 billion active parameters out of 2.4 trillion total. It is...",
    "hugging_face_id": "Qwen/Qwen3.8-2.4T-A95B",
+   "expiration_date": "2027-01-19",
    "architecture": {
     "input_modalities": [
      "text"
@@ -7173,9 +7150,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022"
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -8341,10 +8318,10 @@
     "modality": "text+image+file->text"
    },
    "pricing": {
-    "prompt": "0.000005",
-    "completion": "0.00003",
-    "input_cache_read": "0.0000005",
-    "input_cache_write": "0.00000625",
+    "prompt": "0.0000055",
+    "completion": "0.000033",
+    "input_cache_read": "0.00000055",
+    "input_cache_write": "0.000006875",
     "web_search": "0.01"
    },
    "top_provider": {
@@ -10162,9 +10139,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.000000711578",
-    "completion": "0.000001524",
-    "input_cache_read": "0.00000021"
+    "prompt": "0.000000888188",
+    "completion": "0.0000015082",
+    "input_cache_read": "0.0000002"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -10471,12 +10448,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000125",
-    "completion": "0.000004",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.000000966",
+    "completion": "0.000003036",
+    "input_cache_read": "0.0000001794"
    },
    "top_provider": {
-    "max_completion_tokens": 65535
+    "max_completion_tokens": 128000
    },
    "supported_parameters": [
     "reasoning",
@@ -11603,12 +11580,12 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000065",
-    "completion": "0.00000075",
-    "input_cache_read": "0.0000000325"
+    "prompt": "0.00000015",
+    "completion": "0.000001",
+    "input_cache_read": "0.00000005"
    },
    "top_provider": {
-    "max_completion_tokens": 131072
+    "max_completion_tokens": 235929
    },
    "supported_parameters": [
     "reasoning",
@@ -14174,12 +14151,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000011",
-    "input_cache_read": "0.00000007"
+    "prompt": "0.00000009",
+    "completion": "0.0000011"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs",
