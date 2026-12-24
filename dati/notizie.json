@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T12:03:11+00:00",
+ "aggiornato": "2026-12-24T21:46:08+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -36,15 +36,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-19. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-qwen-qwen3-8-2-4t-a95b"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-24",
-   "titolo": "Inkling Small viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-24. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-thinkingmachines-inkling-small"
   },
   {
    "tag": "crit",
@@ -130,6 +121,24 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
+   "data": "2026-12-24",
+   "titolo": "Claude Opus 4.1 viene spento fra 15 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-08. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-anthropic-claude-opus-4-1"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-24",
+   "titolo": "Inkling Small viene spento fra 0 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-24. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-thinkingmachines-inkling-small"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
    "data": "2026-12-23",
    "titolo": "GLM Latest (free) viene spento fra 15 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-07. Dopo, le richieste smettono di funzionare.",
@@ -144,15 +153,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-07. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-5-3-free"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-22",
-   "titolo": "Claude Opus 4.1 viene spento fra 17 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-08. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-anthropic-claude-opus-4-1"
   },
   {
    "tag": "crit",

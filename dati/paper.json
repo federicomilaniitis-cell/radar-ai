@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T12:03:11+00:00",
+ "aggiornato": "2026-12-24T21:46:08+00:00",
  "paper": [
   {
    "titolo": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",

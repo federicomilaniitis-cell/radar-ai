@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-24T12:03:11+00:00",
+ "aggiornato": "2026-12-24T21:46:08+00:00",
  "aggiornato_it": "24 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 368,
+ "totale": 367,
  "modelli": [
   {
    "id": "tencent/hy4.1-flash",
@@ -130,7 +130,7 @@
      "strategy_and_ops_index": 74,
      "legal_index": 69,
      "healthcare_and_medical_index": 70,
-     "engineering_index": 69,
+     "engineering_index": 70,
      "economics_index": 69,
      "cyber_index": null,
      "openness_index": null,
@@ -193,7 +193,7 @@
      "strategy_and_ops_index": 68,
      "legal_index": 64,
      "healthcare_and_medical_index": 63,
-     "engineering_index": 63,
+     "engineering_index": 64,
      "economics_index": 64,
      "cyber_index": null,
      "openness_index": null,
@@ -248,7 +248,7 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 37,
+     "intelligence_index": 38,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 46,
@@ -509,7 +509,7 @@
      "strategy_and_ops_index": 66,
      "legal_index": 63,
      "healthcare_and_medical_index": 59,
-     "engineering_index": 59,
+     "engineering_index": 60,
      "economics_index": 62,
      "cyber_index": null,
      "openness_index": null,
@@ -575,7 +575,7 @@
      "openness_index": 44,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": 43
+     "coding_agent_index": 47
     }
    },
    "ha_versione_gratuita": false
@@ -622,7 +622,7 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 33,
+     "intelligence_index": 34,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 49,
@@ -635,7 +635,7 @@
      "openness_index": 44,
      "multilingual_index": null,
      "decision_index": null,
-     "coding_agent_index": 31
+     "coding_agent_index": 42
     }
    },
    "ha_versione_gratuita": false
@@ -799,14 +799,14 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 38,
+     "intelligence_index": 40,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 47,
      "strategy_and_ops_index": 55,
      "legal_index": 41,
      "healthcare_and_medical_index": 43,
-     "engineering_index": 41,
+     "engineering_index": 42,
      "economics_index": 45,
      "cyber_index": null,
      "openness_index": 44,
@@ -1073,7 +1073,7 @@
     "input_cache_read": "0.00000005"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 524288
    },
    "supported_parameters": [
     "reasoning",
@@ -1100,7 +1100,7 @@
      "strategy_and_ops_index": 56,
      "legal_index": 46,
      "healthcare_and_medical_index": 46,
-     "engineering_index": 46,
+     "engineering_index": 47,
      "economics_index": 51,
      "cyber_index": null,
      "openness_index": null,
@@ -1496,7 +1496,7 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 36,
+     "intelligence_index": 37,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 52,
@@ -1933,7 +1933,7 @@
      "strategy_and_ops_index": 68,
      "legal_index": 66,
      "healthcare_and_medical_index": 62,
-     "engineering_index": 63,
+     "engineering_index": 64,
      "economics_index": 64,
      "cyber_index": null,
      "openness_index": null,
@@ -2316,7 +2316,7 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 29,
+     "intelligence_index": 30,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 44,
@@ -2381,14 +2381,14 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": 50,
+     "intelligence_index": 51,
      "coding_index": null,
      "agentic_index": null,
      "finance_and_accounting_index": 59,
      "strategy_and_ops_index": 62,
      "legal_index": 58,
      "healthcare_and_medical_index": 54,
-     "engineering_index": 55,
+     "engineering_index": 56,
      "economics_index": 57,
      "cyber_index": null,
      "openness_index": null,
@@ -2678,7 +2678,7 @@
      "strategy_and_ops_index": 71,
      "legal_index": 65,
      "healthcare_and_medical_index": 66,
-     "engineering_index": 68,
+     "engineering_index": 69,
      "economics_index": 69,
      "cyber_index": null,
      "openness_index": null,
@@ -3525,7 +3525,7 @@
      "strategy_and_ops_index": 50,
      "legal_index": 48,
      "healthcare_and_medical_index": 45,
-     "engineering_index": 49,
+     "engineering_index": 50,
      "economics_index": 51,
      "cyber_index": null,
      "openness_index": null,
@@ -3617,9 +3617,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -6892,9 +6892,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000000774",
-    "completion": "0.000001554",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.00000045",
+    "completion": "0.000002",
+    "input_cache_read": "0"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -7687,70 +7687,6 @@
      "economics_index": null,
      "cyber_index": null,
      "openness_index": 44,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "thinkingmachines/inkling-small",
-   "name": "Thinking Machines: Inkling Small",
-   "created": 1785443117,
-   "context_length": 524288,
-   "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-   "hugging_face_id": "thinkingmachines/Inkling-Small",
-   "expiration_date": "2026-12-24",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "image",
-     "audio"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+image+audio->text"
-   },
-   "pricing": {
-    "prompt": "0.00000045",
-    "completion": "0.0000012",
-    "input_cache_read": "0.0000001"
-   },
-   "top_provider": {
-    "max_completion_tokens": 262144
-   },
-   "supported_parameters": [
-    "reasoning",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": false,
-    "default_enabled": true,
-    "supported_efforts": [
-     "max",
-     "high",
-     "medium",
-     "low",
-     "minimal",
-     "none"
-    ],
-    "default_effort": "high"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 33,
      "multilingual_index": null,
      "decision_index": null,
      "coding_agent_index": null
@@ -10203,8 +10139,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000089",
-    "completion": "0.0000015016",
+    "prompt": "0.00000087894",
+    "completion": "0.0000015146",
     "input_cache_read": "0.0000002"
    },
    "top_provider": {
@@ -10567,9 +10503,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.00000006375",
+    "completion": "0.00000019125",
+    "input_cache_read": "0.000000031875"
    },
    "top_provider": {
     "max_completion_tokens": 235929
