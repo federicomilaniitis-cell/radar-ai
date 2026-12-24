@@ -1,6 +1,13 @@
 {
- "aggiornato": "2026-12-23T21:47:10+00:00",
+ "aggiornato": "2026-12-24T02:59:11+00:00",
  "paper": [
+  {
+   "titolo": "Edit-Path Cache Repair for Long-Context Editing",
+   "data": "2026-12-23",
+   "url": "http://arxiv.org/abs/2612.38268v1",
+   "id": "2612.38268v1",
+   "sommario": "Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an in-place edit so that generation matches full recomputation. Position repair realigns the reus"
+  },
   {
    "titolo": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
    "data": "2026-12-22",
@@ -51,6 +58,13 @@
    "sommario": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizo"
   },
   {
+   "titolo": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+   "data": "2026-12-22",
+   "url": "http://arxiv.org/abs/2612.37759v1",
+   "id": "2612.37759v1",
+   "sommario": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision. We show that safety and KV compression do no"
+  },
+  {
    "titolo": "Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models",
    "data": "2026-12-22",
    "url": "http://arxiv.org/abs/2612.36341v1",
@@ -70,20 +84,6 @@
    "url": "http://arxiv.org/abs/2612.36229v1",
    "id": "2612.36229v1",
    "sommario": "Photorealistic tone transfer aims to transfer the tonal and color characteristics of a reference image to a content image while preserving its structure and texture. Existing methods struggle to balance semantic-aware color grading, inference efficiency, and content fidelity. We "
-  },
-  {
-   "titolo": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
-   "data": "2026-12-22",
-   "url": "http://arxiv.org/abs/2612.36106v1",
-   "id": "2612.36106v1",
-   "sommario": "Masked diffusion language models (MDLMs) can generate many tokens in parallel yet their decoding throughput is still limited. Vanilla MDLMs denoise the whole sequence at every step precluding the use of exact KV-cache. Block diffusion language models (BDLMs) enable exact caching "
-  },
-  {
-   "titolo": "BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression",
-   "data": "2026-12-22",
-   "url": "http://arxiv.org/abs/2612.36074v1",
-   "id": "2612.36074v1",
-   "sommario": "Query-aware key-value (KV) cache compression evicts prefix tokens using direct attention from a trailing observation window, and often discards downstream bridge evidence that shares weak direct attention with the question in multi-hop reasoning. This paper proposes BridgeChain, "
   }
  ]
 }
