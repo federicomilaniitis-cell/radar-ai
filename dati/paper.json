@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-12-25T02:52:01+00:00",
+ "aggiornato": "2026-12-25T11:53:49+00:00",
  "paper": [
   {
-   "titolo": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms",
+   "titolo": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
    "data": "2026-12-24",
-   "url": "http://arxiv.org/abs/2612.40290v1",
-   "id": "2612.40290v1",
-   "sommario": "Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to ach"
+   "url": "http://arxiv.org/abs/2612.41283v1",
+   "id": "2612.41283v1",
+   "sommario": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers, uniform intra-l"
   },
   {
-   "titolo": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+   "titolo": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
    "data": "2026-12-24",
-   "url": "http://arxiv.org/abs/2612.40254v1",
-   "id": "2612.40254v1",
-   "sommario": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$. Through a layer- and comp"
+   "url": "http://arxiv.org/abs/2612.41054v1",
+   "id": "2612.41054v1",
+   "sommario": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restoration in hybrid recurrent architectures."
   },
   {
-   "titolo": "Everett: Exact and Efficient State Restoration for Autoregressive World Models",
+   "titolo": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
    "data": "2026-12-24",
-   "url": "http://arxiv.org/abs/2612.40198v1",
-   "id": "2612.40198v1",
-   "sommario": "Generative video models are rapidly evolving towards world models that serve as learned simulators for self-driving, robotics, and gameplay. Unlike linear video streaming, these workloads execute non-linearly: they repeatedly roll back to arbitrary past states to evaluate alterna"
+   "url": "http://arxiv.org/abs/2612.40988v1",
+   "id": "2612.40988v1",
+   "sommario": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs excessive online NPU computation, while fu"
   },
   {
-   "titolo": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
+   "titolo": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
    "data": "2026-12-24",
-   "url": "http://arxiv.org/abs/2612.40182v1",
-   "id": "2612.40182v1",
-   "sommario": "A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns its own weigh"
+   "url": "http://arxiv.org/abs/2612.40980v1",
+   "id": "2612.40980v1",
+   "sommario": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be reduced considerably while retaining useful"
   },
   {
-   "titolo": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.40067v1",
-   "id": "2612.40067v1",
-   "sommario": "Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critical path of attention. We pre"
+   "titolo": "MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40738v1",
+   "id": "2612.40738v1",
+   "sommario": "MXFP4 enables efficient inference with 4-bit weights and activations (W4A4), but its E8M0 block scales are restricted to powers of two. Macro Block Scaling (MBS) improves effective quantization resolution by selecting a shared macro factor to minimize weight reconstruction error."
   },
   {
-   "titolo": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.39579v1",
-   "id": "2612.39579v1",
-   "sommario": "Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blocking read can still fetch pages the ser"
+   "titolo": "Compact and Unified Feed-Forward 4D Gaussian Splatting",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40687v1",
+   "id": "2612.40687v1",
+   "sommario": "4D Gaussian Splatting (4DGS) enables high-fidelity reconstruction and real-time rendering of dynamic scenes. Despite advances in feed-forward methods that avoid costly per-scene optimization, producing compact, spatiotemporally consistent representations of long multi-view sequen"
   },
   {
-   "titolo": "Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.39466v1",
-   "id": "2612.39466v1",
-   "sommario": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budgets. Existing methods reduce this pressur"
+   "titolo": "TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40534v1",
+   "id": "2612.40534v1",
+   "sommario": "Vision-language models (VLMs) are increasingly deployed for video understanding, and the rise of video agents has made efficient VLM serving an important systems problem. With many concurrent users and agents, requests frequently re-read the same video frames, which makes reuse o"
   },
   {
-   "titolo": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.39449v1",
-   "id": "2612.39449v1",
-   "sommario": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension: a static binary mask retains every visu"
+   "titolo": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40502v1",
+   "id": "2612.40502v1",
+   "sommario": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values o"
   },
   {
-   "titolo": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.39343v1",
-   "id": "2612.39343v1",
-   "sommario": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD random-read latency fully exposed on the decode critical path. While continued pre-training "
+   "titolo": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40477v1",
+   "id": "2612.40477v1",
+   "sommario": "Cross-layer mixed-precision quantization redistributes a fixed key-value (KV) cache budget across layers to mitigate performance losses from low-bit compression. Most existing methods prioritize layers by local reconstruction error or static estimates of layer sensitivity. In spa"
   },
   {
-   "titolo": "HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.39128v1",
-   "id": "2612.39128v1",
-   "sommario": "As large language models (LLMs) continue to scale, both memory capacity and bandwidth have become critical to efficient LLM serving. High Bandwidth Flash (HBF) bridges this gap by offering bandwidth approaching that of high-bandwidth memory with far higher capacity. However, exis"
+   "titolo": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40458v1",
+   "id": "2612.40458v1",
+   "sommario": "We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a sophisticated data plane with three key capabilities: (1) eliminating RDMA transfer fragmentation caused by PagedAttention, (2) overlapping layer-"
   },
   {
-   "titolo": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.39090v1",
-   "id": "2612.39090v1",
-   "sommario": "Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics, and persistent map consist"
+   "titolo": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40324v1",
+   "id": "2612.40324v1",
+   "sommario": "Sparse attention uses only a small part of the KV cache at each decoding step, while cluster-based indices rank and estimate groups of keys through their centroids. Existing methods cluster keys by angular similarity, even though attention depends on the inner products between ke"
   },
   {
-   "titolo": "Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.38937v1",
-   "id": "2612.38937v1",
-   "sommario": "Large language models accept contexts of hundreds of thousands of tokens, but serving them at that length remains costly: the key-value (KV) cache grows linearly with the input, so memory, not model quality, is often what bounds the context a deployment can afford. KV cache evict"
+   "titolo": "MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40296v1",
+   "id": "2612.40296v1",
+   "sommario": "Medical vision-language models have shown substantial promise across various medical tasks. However, the large number of visual tokens generated from medical images introduces significant computational and inference overhead. Existing approaches either rely on internal attention "
   }
  ]
 }
