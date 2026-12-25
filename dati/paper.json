@@ -1,6 +1,41 @@
 {
- "aggiornato": "2026-12-24T21:46:08+00:00",
+ "aggiornato": "2026-12-25T02:52:01+00:00",
  "paper": [
+  {
+   "titolo": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40290v1",
+   "id": "2612.40290v1",
+   "sommario": "Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to ach"
+  },
+  {
+   "titolo": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40254v1",
+   "id": "2612.40254v1",
+   "sommario": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$. Through a layer- and comp"
+  },
+  {
+   "titolo": "Everett: Exact and Efficient State Restoration for Autoregressive World Models",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40198v1",
+   "id": "2612.40198v1",
+   "sommario": "Generative video models are rapidly evolving towards world models that serve as learned simulators for self-driving, robotics, and gameplay. Unlike linear video streaming, these workloads execute non-linearly: they repeatedly roll back to arbitrary past states to evaluate alterna"
+  },
+  {
+   "titolo": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
+   "data": "2026-12-24",
+   "url": "http://arxiv.org/abs/2612.40182v1",
+   "id": "2612.40182v1",
+   "sommario": "A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns its own weigh"
+  },
+  {
+   "titolo": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+   "data": "2026-12-23",
+   "url": "http://arxiv.org/abs/2612.40067v1",
+   "id": "2612.40067v1",
+   "sommario": "Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critical path of attention. We pre"
+  },
   {
    "titolo": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
    "data": "2026-12-23",
@@ -49,41 +84,6 @@
    "url": "http://arxiv.org/abs/2612.38937v1",
    "id": "2612.38937v1",
    "sommario": "Large language models accept contexts of hundreds of thousands of tokens, but serving them at that length remains costly: the key-value (KV) cache grows linearly with the input, so memory, not model quality, is often what bounds the context a deployment can afford. KV cache evict"
-  },
-  {
-   "titolo": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.38927v1",
-   "id": "2612.38927v1",
-   "sommario": "Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting service-level objectives (SLOs). However, serving performance is highly sensitive to even small fluctuations in request load near the capacity limit. I"
-  },
-  {
-   "titolo": "Locating the Errors That Matter in a Quantized KV Cache",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.38796v1",
-   "id": "2612.38796v1",
-   "sommario": "Two corrections to a quantized key-value (KV) cache match the error norm for a given key yet yield 89% and 5.3% accuracy on 100 math problems. We isolate the difference on Qwen2.5-7B by rounding only first-layer keys and running that layer's attention in FP32. A shared offset can"
-  },
-  {
-   "titolo": "Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.38729v1",
-   "id": "2612.38729v1",
-   "sommario": "Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question answering remains challenging due to the need for accurate retrieval under strict memory and latency constraints. Existing KV-cache-based methods mainly organize "
-  },
-  {
-   "titolo": "Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.38664v1",
-   "id": "2612.38664v1",
-   "sommario": "We introduce an event-conditioned recurrent block that separates transition work from associative storage. FLINT maintains a low-cost diagonal carry at every token while applying expressive Householder transformations only at selected events. When the event gates are known before"
-  },
-  {
-   "titolo": "Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM",
-   "data": "2026-12-23",
-   "url": "http://arxiv.org/abs/2612.38637v1",
-   "id": "2612.38637v1",
-   "sommario": "High-bandwidth flash (HBF) is a promising solution for large language model (LLM) inference serving because of its large capacity. However, its limited bandwidth relative to capacity constrains throughput gains. Sparse attention reduces key-value (KV) cache reads, but how plane-l"
   }
  ]
 }
