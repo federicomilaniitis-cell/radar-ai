@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T11:24:07+00:00",
+ "aggiornato": "2026-12-26T20:36:47+00:00",
  "aggiornato_it": "26 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 368,
@@ -3679,9 +3679,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -14715,9 +14715,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.00000009",
+    "completion": "0.0000003"
    },
    "top_provider": {
     "max_completion_tokens": 235929
