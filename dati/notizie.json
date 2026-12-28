@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T02:36:51+00:00",
+ "aggiornato": "2026-12-28T13:50:54+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -9,6 +9,15 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-10. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-inclusionai-lingsante-3-1-air-vl"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-28",
+   "titolo": "Ling 3.2 Flash viene spento fra 7 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-04. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-inclusionai-ling-3-2-flash"
   },
   {
    "tag": "crit",
@@ -50,24 +59,6 @@
    "tag": "crit",
    "tagT": "Chiusura",
    "data": "2026-12-28",
-   "titolo": "Gemini 3.1 Flash Lite Preview viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-google-gemini-3-1-flash-lite-preview"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-28",
-   "titolo": "Nano Banana 2 (Gemini 3.1 Flash Image Preview) viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-google-gemini-3-1-flash-image-preview"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-28",
    "titolo": "Kimi K2.5 viene spento fra 29 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-26. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
@@ -90,15 +81,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-20. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-openai-gpt-audio-mini"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-28",
-   "titolo": "Nano Banana Pro (Gemini 3 Pro Image Preview) viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-google-gemini-3-pro-image-preview"
   },
   {
    "tag": "crit",
@@ -130,6 +112,51 @@
   {
    "tag": "crit",
    "tagT": "Chiusura",
+   "data": "2026-12-28",
+   "titolo": "Codestral 2508 viene spento fra 3 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-mistralai-codestral-2508"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-28",
+   "titolo": "GPT-4.1 Mini viene spento fra 17 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-14. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-openai-gpt-4-1-mini"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-28",
+   "titolo": "Gemini 3.1 Flash Lite Preview viene spento fra 0 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-1-flash-lite-preview"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-28",
+   "titolo": "Nano Banana 2 (Gemini 3.1 Flash Image Preview) viene spento fra 0 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-1-flash-image-preview"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-28",
+   "titolo": "Nano Banana Pro (Gemini 3 Pro Image Preview) viene spento fra 0 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-28. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-google-gemini-3-pro-image-preview"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
    "data": "2026-12-24",
    "titolo": "Inkling Small viene spento fra 0 giorni",
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-24. Dopo, le richieste smettono di funzionare.",
@@ -153,15 +180,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-07. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-5-3-free"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-22",
-   "titolo": "Codestral 2508 viene spento fra 9 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-mistralai-codestral-2508"
   },
   {
    "tag": "crit",
@@ -198,24 +216,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-4-5"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-16",
-   "titolo": "Muse Ember 1.1 (free) viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-16. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-meta-muse-ember-1-1-free"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-15",
-   "titolo": "Ling 3.0 Flash VL viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-15. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-inclusionai-ling-3-0-flash-vl"
   }
  ]
 }
