@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T00:50:32+00:00",
+ "aggiornato": "2026-12-29T13:15:11+00:00",
  "aggiornato_it": "29 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 364,
@@ -836,12 +836,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.000000015",
+    "completion": "0.00000006",
+    "input_cache_read": "0.0000000003"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    },
    "supported_parameters": [
     "reasoning",
@@ -2645,12 +2645,11 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000005",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.00000019",
+    "completion": "0.0000015"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 40960
    },
    "supported_parameters": [
     "reasoning",
@@ -3680,9 +3679,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -5750,12 +5749,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.000000015",
+    "completion": "0.00000006",
+    "input_cache_read": "0.0000000003"
    },
    "top_provider": {
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    },
    "supported_parameters": [
     "reasoning",
@@ -6150,15 +6149,15 @@
    },
    "benchmarks": {
     "artificial_analysis": {
-     "intelligence_index": null,
+     "intelligence_index": 25,
      "coding_index": null,
      "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
+     "finance_and_accounting_index": 40,
+     "strategy_and_ops_index": 41,
+     "legal_index": 33,
      "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
+     "engineering_index": 28,
+     "economics_index": 35,
      "cyber_index": 41,
      "openness_index": 44,
      "multilingual_index": null,
@@ -10569,9 +10568,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000006375",
-    "completion": "0.00000019125",
-    "input_cache_read": "0.000000031875"
+    "prompt": "0.000000075",
+    "completion": "0.000000225",
+    "input_cache_read": "0.0000000375"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10677,9 +10676,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000008",
-    "completion": "0.000000133",
-    "input_cache_read": "0.00000004"
+    "prompt": "0.000000083",
+    "completion": "0.000000139",
+    "input_cache_read": "0.000000042"
    },
    "top_provider": {
     "max_completion_tokens": 16384
