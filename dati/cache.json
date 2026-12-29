@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-28T13:50:54+00:00",
- "aggiornato_it": "28 dicembre 2026",
+ "aggiornato": "2026-12-29T00:50:32+00:00",
+ "aggiornato_it": "29 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 364,
  "modelli": [
@@ -1538,7 +1538,7 @@
     "input_cache_read": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 64000
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -3680,9 +3680,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -4285,7 +4285,8 @@
    "pricing": {
     "prompt": "0.000004",
     "completion": "0.00002",
-    "input_cache_read": "0.0000002"
+    "input_cache_read": "0.0000002",
+    "web_search": "0.0025"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -10568,9 +10569,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.00000006375",
+    "completion": "0.00000019125",
+    "input_cache_read": "0.000000031875"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10676,9 +10677,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000142",
-    "input_cache_read": "0.000000042"
+    "prompt": "0.00000008",
+    "completion": "0.000000133",
+    "input_cache_read": "0.00000004"
    },
    "top_provider": {
     "max_completion_tokens": 16384
@@ -14533,8 +14534,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006"
+    "prompt": "0.00000007",
+    "completion": "0.00000028"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -14816,12 +14817,11 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000014",
-    "completion": "0.0000008",
-    "input_cache_read": "0.00000005"
+    "prompt": "0.00000009",
+    "completion": "0.00000055"
    },
    "top_provider": {
-    "max_completion_tokens": 235929
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs",
@@ -14864,8 +14864,8 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.0000009"
+    "prompt": "0.0000001",
+    "completion": "0.00000045"
    },
    "top_provider": {
     "max_completion_tokens": 8192
@@ -15740,7 +15740,8 @@
     "max_completion_tokens": 115200
    },
    "supported_parameters": [
-    "reasoning"
+    "reasoning",
+    "structured_outputs"
    ],
    "reasoning": {
     "mandatory": true
@@ -15800,7 +15801,8 @@
     "max_completion_tokens": 115200
    },
    "supported_parameters": [
-    "reasoning"
+    "reasoning",
+    "structured_outputs"
    ],
    "reasoning": {
     "mandatory": true
@@ -15947,7 +15949,9 @@
    "top_provider": {
     "max_completion_tokens": 114364
    },
-   "supported_parameters": [],
+   "supported_parameters": [
+    "structured_outputs"
+   ],
    "ha_versione_gratuita": false
   },
   {
