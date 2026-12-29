@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T13:15:11+00:00",
+ "aggiornato": "2026-12-29T22:33:21+00:00",
  "aggiornato_it": "29 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 364,
@@ -1069,8 +1069,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000015"
+    "prompt": "0.00000006",
+    "completion": "0.00000036",
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
     "max_completion_tokens": 65536
@@ -3679,9 +3680,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -8787,9 +8788,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000062",
-    "completion": "0.00000242",
-    "input_cache_read": "0.00000014"
+    "prompt": "0.000000065",
+    "completion": "0.0000052",
+    "input_cache_read": "0.000000055"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -10204,7 +10205,7 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000089",
+    "prompt": "0.00000087894",
     "completion": "0.0000015069",
     "input_cache_read": "0.0000002"
    },
@@ -10568,9 +10569,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.00000006375",
+    "completion": "0.00000019125",
+    "input_cache_read": "0.000000031875"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10676,9 +10677,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000083",
-    "completion": "0.000000139",
-    "input_cache_read": "0.000000042"
+    "prompt": "0.000000103",
+    "completion": "0.000000173",
+    "input_cache_read": "0.000000052"
    },
    "top_provider": {
     "max_completion_tokens": 16384
