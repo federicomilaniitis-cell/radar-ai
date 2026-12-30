@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29T22:33:21+00:00",
- "aggiornato_it": "29 dicembre 2026",
+ "aggiornato": "2026-12-30T03:12:38+00:00",
+ "aggiornato_it": "30 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 364,
  "modelli": [
@@ -2245,12 +2245,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000035",
-    "completion": "0.0000001405",
-    "input_cache_read": "0.0000000015"
+    "prompt": "0.00000005",
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000003"
    },
    "top_provider": {
-    "max_completion_tokens": 471859
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -3680,9 +3680,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -6956,9 +6956,9 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000045",
-    "completion": "0.000002",
-    "input_cache_read": "0"
+    "prompt": "0.0000000774",
+    "completion": "0.000001554",
+    "input_cache_read": "0.0000000765"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -10205,7 +10205,7 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000087894",
+    "prompt": "0.00000089",
     "completion": "0.0000015069",
     "input_cache_read": "0.0000002"
    },
@@ -10677,9 +10677,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000103",
-    "completion": "0.000000173",
-    "input_cache_read": "0.000000052"
+    "prompt": "0.000000059",
+    "completion": "0.000000098",
+    "input_cache_read": "0.000000029"
    },
    "top_provider": {
     "max_completion_tokens": 16384
@@ -13781,6 +13781,7 @@
    "context_length": 1000000,
    "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with...",
    "hugging_face_id": "",
+   "expiration_date": "2027-03-30",
    "architecture": {
     "input_modalities": [
      "text",

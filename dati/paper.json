@@ -1,12 +1,61 @@
 {
- "aggiornato": "2026-12-29T22:33:21+00:00",
+ "aggiornato": "2026-12-30T03:12:38+00:00",
  "paper": [
+  {
+   "titolo": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.46264v1",
+   "id": "2612.46264v1",
+   "sommario": "Grouped-query attention (GQA) decoding is the core computational stage of large language model (LLM) inference serving. Generating each token requires rescanning the growing key-value (KV) cache, placing high demands on memory bandwidth and matrix computation efficiency. Servers "
+  },
+  {
+   "titolo": "Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.46189v1",
+   "id": "2612.46189v1",
+   "sommario": "Sparse attention can accelerate autoregressive (AR) video diffusion. Existing methods face two challenges in long-form generation. First, identifying important key-value (KV) tiles remains difficult in a long rollout generation process, and selection errors can be accumulated as "
+  },
+  {
+   "titolo": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.45943v1",
+   "id": "2612.45943v1",
+   "sommario": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabl"
+  },
+  {
+   "titolo": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
+   "data": "2026-12-28",
+   "url": "http://arxiv.org/abs/2612.45583v1",
+   "id": "2612.45583v1",
+   "sommario": "Large language models (LLMs) are increasingly used in long-context applications, such as code understanding, document analysis, and agents. In long-context inference, the key-value (KV) cache becomes the bottleneck of both GPU memory and decoding speed. Existing optimizations for"
+  },
+  {
+   "titolo": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+   "data": "2026-12-28",
+   "url": "http://arxiv.org/abs/2612.45573v1",
+   "id": "2612.45573v1",
+   "sommario": "KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task per"
+  },
+  {
+   "titolo": "Where Conversations Wait: Return-Aware KV Cache Placement for LLM Serving in LEO Networks",
+   "data": "2026-12-28",
+   "url": "http://arxiv.org/abs/2612.45497v1",
+   "id": "2612.45497v1",
+   "sommario": "With limited ground gateway connectivity, low Earth orbit satellites could run large language models for users beyond terrestrial coverage. Follow-ups can reuse the key-value (KV) cache from earlier turns. After a satellite handover, a follow-up may reach one satellite while its "
+  },
   {
    "titolo": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
    "data": "2026-12-28",
    "url": "http://arxiv.org/abs/2612.45354v1",
    "id": "2612.45354v1",
    "sommario": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window boun"
+  },
+  {
+   "titolo": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
+   "data": "2026-12-28",
+   "url": "http://arxiv.org/abs/2612.45999v1",
+   "id": "2612.45999v1",
+   "sommario": "Two-bit key-value (KV) cache quantization commonly applies one reconstruction codebook to all models, although the codebook that minimizes language-model loss can differ between keys and values and across model families. This paper studies an offline procedure that assigns each m"
   },
   {
    "titolo": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
@@ -35,55 +84,6 @@
    "url": "http://arxiv.org/abs/2612.45115v1",
    "id": "2612.45115v1",
    "sommario": "We study squared-error quantization of an unsorted vector in $\\mathbb{R}^D$ using a fixed finite codebook of at least two levels scaled by a shared real gain, a basic subproblem in weight and KV-cache quantization, vector search, matrix approximation, and noncoherent detection. A"
-  },
-  {
-   "titolo": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45079v1",
-   "id": "2612.45079v1",
-   "sommario": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the"
-  },
-  {
-   "titolo": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.44916v1",
-   "id": "2612.44916v1",
-   "sommario": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was"
-  },
-  {
-   "titolo": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.44913v1",
-   "id": "2612.44913v1",
-   "sommario": "Most two-bit KV-cache key quantizers either choose rotations under a white-noise assumption, which degrades sharply on hard two-bit retrieval, or rely on vector-quantization codebooks that add decode-time table lookups. We introduce KV-Kashin, a decode-lookup-free two-bit key qua"
-  },
-  {
-   "titolo": "umt: Allocation-Aware RDMA Transport and Zero-Staging Characterization for Unified-Memory Accelerator SoCs",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.44428v1",
-   "id": "2612.44428v1",
-   "sommario": "Unified-memory accelerator systems place compute and I/O behind one physical memory pool, yet network transports for distributed AI still assume discrete-memory servers. Because every network transfer must cross memory registration, the local memory bus, and the network interface"
-  },
-  {
-   "titolo": "PaceKV: Progressive Coding of Shared Activations for Autoregressive Video Diffusion",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.44317v1",
-   "id": "2612.44317v1",
-   "sommario": "In autoregressive video diffusion, a fixed key-value (KV) cache budget leaves less space per block as history grows. Higher precision in early reads can improve the fidelity of later frames even after the extra bits are discarded. On Self Forcing, delaying four-bit quantization a"
-  },
-  {
-   "titolo": "mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.44181v1",
-   "id": "2612.44181v1",
-   "sommario": "Universities and national computing centers increasingly run their own large language model (LLM) inference services so that research data stays on premises and open, locally developed models are available to every researcher. We present mdx-MaaS, a model-as-a-service platform fo"
-  },
-  {
-   "titolo": "Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.44062v1",
-   "id": "2612.44062v1",
-   "sommario": "As embedded systems such as robots and field equipment run language models on heterogeneous on-device platforms, it is difficult to decide which processors execute each request. The optimal execution path changes with request length, energy-delay preference, and operating conditi"
   }
  ]
 }
