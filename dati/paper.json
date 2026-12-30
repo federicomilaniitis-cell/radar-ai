@@ -1,6 +1,41 @@
 {
- "aggiornato": "2026-12-30T03:12:38+00:00",
+ "aggiornato": "2026-12-30T12:29:15+00:00",
  "paper": [
+  {
+   "titolo": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.47152v1",
+   "id": "2612.47152v1",
+   "sommario": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wast"
+  },
+  {
+   "titolo": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.47059v1",
+   "id": "2612.47059v1",
+   "sommario": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard lon"
+  },
+  {
+   "titolo": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.47041v1",
+   "id": "2612.47041v1",
+   "sommario": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the b"
+  },
+  {
+   "titolo": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.46967v1",
+   "id": "2612.46967v1",
+   "sommario": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators. We prove an asymmetric impossibility th"
+  },
+  {
+   "titolo": "Draft Sparse Attention for Parallel Speculative Decoding",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.46644v1",
+   "id": "2612.46644v1",
+   "sommario": "Parallel speculative decoding accelerates autoregressive generation through drafting and verification. However, the drafting latency still increases with context length. Although the common solution, Sliding Window Attention, could address this computational overhead, it may disc"
+  },
   {
    "titolo": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
    "data": "2026-12-29",
@@ -49,41 +84,6 @@
    "url": "http://arxiv.org/abs/2612.45354v1",
    "id": "2612.45354v1",
    "sommario": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window boun"
-  },
-  {
-   "titolo": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45999v1",
-   "id": "2612.45999v1",
-   "sommario": "Two-bit key-value (KV) cache quantization commonly applies one reconstruction codebook to all models, although the codebook that minimizes language-model loss can differ between keys and values and across model families. This paper studies an offline procedure that assigns each m"
-  },
-  {
-   "titolo": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45239v1",
-   "id": "2612.45239v1",
-   "sommario": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every"
-  },
-  {
-   "titolo": "Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45137v1",
-   "id": "2612.45137v1",
-   "sommario": "Within a year, agentic traffic has grown from a minority to most of the tokens served on large language model (LLM) platforms. A client handles each user request by sending several calls to an LLM. Together, these calls form a multi-agent task. A planner call divides the work amo"
-  },
-  {
-   "titolo": "SpliceServe: Making Position-Independent KV Caching Pay Off for Concurrent Reasoning",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45125v1",
-   "id": "2612.45125v1",
-   "sommario": "Retrieved documents recur across reasoning requests in changing combinations and orders, so a prefix cache misses most reuse. Under concurrent long reasoning, batching amortizes decoding but not repeated prefill, which often dominates GPU time. Position-independent caching (PIC) "
-  },
-  {
-   "titolo": "The Complexity of Exact Quantization with Scaled Codebooks",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45115v1",
-   "id": "2612.45115v1",
-   "sommario": "We study squared-error quantization of an unsorted vector in $\\mathbb{R}^D$ using a fixed finite codebook of at least two levels scaled by a shared real gain, a basic subproblem in weight and KV-cache quantization, vector search, matrix approximation, and noncoherent detection. A"
   }
  ]
 }
