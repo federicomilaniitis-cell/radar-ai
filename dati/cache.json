@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-31T12:50:33+00:00",
+ "aggiornato": "2026-12-31T22:26:51+00:00",
  "aggiornato_it": "31 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 364,
+ "totale": 362,
  "modelli": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -3679,9 +3679,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -6124,9 +6124,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000024",
-    "input_cache_read": "0.000000024"
+    "prompt": "0.00000013",
+    "completion": "0.00000059",
+    "input_cache_read": "0.000000002"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -14486,38 +14486,6 @@
    "ha_versione_gratuita": false
   },
   {
-   "id": "mistralai/codestral-2508",
-   "name": "Mistral: Codestral 2508",
-   "created": 1754079630,
-   "context_length": 256000,
-   "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-   "hugging_face_id": "",
-   "expiration_date": "2026-12-31",
-   "architecture": {
-    "input_modalities": [
-     "text",
-     "file"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text+file->text"
-   },
-   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000009",
-    "input_cache_read": "0.00000003"
-   },
-   "top_provider": {
-    "max_completion_tokens": 204800
-   },
-   "supported_parameters": [
-    "structured_outputs",
-    "tools"
-   ],
-   "ha_versione_gratuita": false
-  },
-  {
    "id": "qwen/qwen3-coder-30b-a3b-instruct",
    "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
    "created": 1753972379,
@@ -15463,12 +15431,11 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.00000005",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.00000005",
+    "completion": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    },
    "supported_parameters": [
     "structured_outputs"
@@ -15954,53 +15921,6 @@
    "supported_parameters": [
     "structured_outputs"
    ],
-   "ha_versione_gratuita": false
-  },
-  {
-   "id": "microsoft/phi-4",
-   "name": "Microsoft: Phi 4",
-   "created": 1736489872,
-   "context_length": 16384,
-   "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-   "hugging_face_id": "microsoft/phi-4",
-   "expiration_date": "2026-12-31",
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "output_modalities": [
-     "text"
-    ],
-    "modality": "text->text"
-   },
-   "pricing": {
-    "prompt": "0.00000007",
-    "completion": "0.00000014"
-   },
-   "top_provider": {
-    "max_completion_tokens": 14745
-   },
-   "supported_parameters": [
-    "structured_outputs"
-   ],
-   "benchmarks": {
-    "artificial_analysis": {
-     "intelligence_index": null,
-     "coding_index": null,
-     "agentic_index": null,
-     "finance_and_accounting_index": null,
-     "strategy_and_ops_index": null,
-     "legal_index": null,
-     "healthcare_and_medical_index": null,
-     "engineering_index": null,
-     "economics_index": null,
-     "cyber_index": null,
-     "openness_index": 50,
-     "multilingual_index": null,
-     "decision_index": null,
-     "coding_agent_index": null
-    }
-   },
    "ha_versione_gratuita": false
   },
   {

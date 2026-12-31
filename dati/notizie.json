@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T12:50:33+00:00",
+ "aggiornato": "2026-12-31T22:26:51+00:00",
  "notizie": [
   {
    "tag": "crit",
@@ -113,19 +113,28 @@
    "tag": "crit",
    "tagT": "Chiusura",
    "data": "2026-12-31",
-   "titolo": "Codestral 2508 viene spento fra 0 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
+   "titolo": "GPT-4.1 Mini viene spento fra 14 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-14. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-mistralai-codestral-2508"
+   "id": "fine-openai-gpt-4-1-mini"
   },
   {
    "tag": "crit",
    "tagT": "Chiusura",
    "data": "2026-12-31",
-   "titolo": "GPT-4.1 Mini viene spento fra 14 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-14. Dopo, le richieste smettono di funzionare.",
+   "titolo": "GPT-4o (2024-05-13) viene spento fra 13 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2027-01-13. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-openai-gpt-4-1-mini"
+   "id": "fine-openai-gpt-4o-2024-05-13"
+  },
+  {
+   "tag": "crit",
+   "tagT": "Chiusura",
+   "data": "2026-12-31",
+   "titolo": "Codestral 2508 viene spento fra 0 giorni",
+   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
+   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
+   "id": "fine-mistralai-codestral-2508"
   },
   {
    "tag": "crit",
@@ -207,15 +216,6 @@
    "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
    "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
    "id": "fine-z-ai-glm-4-5v"
-  },
-  {
-   "tag": "crit",
-   "tagT": "Chiusura",
-   "data": "2026-12-17",
-   "titolo": "GLM 4.5 viene spento fra 14 giorni",
-   "testo": "Il fornitore ha fissato la data di dismissione al 2026-12-31. Dopo, le richieste smettono di funzionare.",
-   "perche": "Se qualcosa nel tuo lavoro passa da qui, spostalo prima di quella data.",
-   "id": "fine-z-ai-glm-4-5"
   }
  ]
 }
