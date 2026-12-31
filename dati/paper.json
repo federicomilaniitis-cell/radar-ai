@@ -1,6 +1,69 @@
 {
- "aggiornato": "2026-12-31T03:20:00+00:00",
+ "aggiornato": "2026-12-31T12:50:33+00:00",
  "paper": [
+  {
+   "titolo": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.49141v1",
+   "id": "2612.49141v1",
+   "sommario": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian S"
+  },
+  {
+   "titolo": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.49014v1",
+   "id": "2612.49014v1",
+   "sommario": "The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attention sinks, delimiters and ordinary content"
+  },
+  {
+   "titolo": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48986v1",
+   "id": "2612.48986v1",
+   "sommario": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among"
+  },
+  {
+   "titolo": "ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48955v1",
+   "id": "2612.48955v1",
+   "sommario": "Spacetime autoregressive video models combine multiscale spatial generation within each clip with temporal autoregression across clips, avoiding repeated full-resolution denoising while enabling previously generated visual states to be reused as context. This design, however, int"
+  },
+  {
+   "titolo": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48844v1",
+   "id": "2612.48844v1",
+   "sommario": "Feed-forward Gaussian Splatting enables efficient surface reconstruction from sparse views, yet the geometry of its predicted primitives remains ambiguous under rendering-driven supervision. Specifically, distinct primitive configurations can produce similar renderings, as geomet"
+  },
+  {
+   "titolo": "InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48839v1",
+   "id": "2612.48839v1",
+   "sommario": "Serving engines now offer reproducible inference: a request and seed give the same output at any load. It matters most on long reasoning chains, where load alone moves a 4B model's AIME score in vLLM between 38 and 47 of 60, but it costs speed: there vLLM's and SGLang's reproduci"
+  },
+  {
+   "titolo": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48579v1",
+   "id": "2612.48579v1",
+   "sommario": "Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated rounding. We observe that recurrent state ene"
+  },
+  {
+   "titolo": "Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48564v1",
+   "id": "2612.48564v1",
+   "sommario": "Large language models (LLMs) have been demonstrated to solve many graph problems on small-scale inputs, yet accuracy drops rapidly as graphs grow. Existing LLM-based systems sidestep this barrier with external tools or multi-agent workflows, leaving open where reasoning fails ins"
+  },
+  {
+   "titolo": "PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48432v1",
+   "id": "2612.48432v1",
+   "sommario": "Transformer-based spatiotemporal forecasting models have demonstrated substantial potential for learning complex physical dynamics, yet their deployment remains constrained by the growing memory and computational costs of key-value (KV) caches during long-horizon autoregressive i"
+  },
   {
    "titolo": "Micro-Dynamic Diffusion: Learning 4D Micro-Expression Dynamics via One-Step Conditional Denoising",
    "data": "2026-12-30",
@@ -21,69 +84,6 @@
    "url": "http://arxiv.org/abs/2612.48083v1",
    "id": "2612.48083v1",
    "sommario": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the task sequence grows. Brain-inspired short- and long-term content-addressable mem"
-  },
-  {
-   "titolo": "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48034v1",
-   "id": "2612.48034v1",
-   "sommario": "Quantizing the key-value (KV) cache to 4 bits substantially reduces memory traffic during large language model decoding. However, the resulting speedup depends on how the GPU distributes work across sequences. In large batches with mixed sequence lengths, existing attention kerne"
-  },
-  {
-   "titolo": "Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48021v1",
-   "id": "2612.48021v1",
-   "sommario": "Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays. In prefill-decode (PD) disaggregated clusters with distributed DRAM and SSD key-value (KV) cache pools, routing and retention are coupled: routing determines where KV "
-  },
-  {
-   "titolo": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.47674v1",
-   "id": "2612.47674v1",
-   "sommario": "Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache poo"
-  },
-  {
-   "titolo": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.47240v1",
-   "id": "2612.47240v1",
-   "sommario": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoin"
-  },
-  {
-   "titolo": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.47152v1",
-   "id": "2612.47152v1",
-   "sommario": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wast"
-  },
-  {
-   "titolo": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.47059v2",
-   "id": "2612.47059v2",
-   "sommario": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard lon"
-  },
-  {
-   "titolo": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.47041v1",
-   "id": "2612.47041v1",
-   "sommario": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the b"
-  },
-  {
-   "titolo": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.46967v1",
-   "id": "2612.46967v1",
-   "sommario": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators. We prove an asymmetric impossibility th"
-  },
-  {
-   "titolo": "Draft Sparse Attention for Parallel Speculative Decoding",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.46644v1",
-   "id": "2612.46644v1",
-   "sommario": "Parallel speculative decoding accelerates autoregressive generation through drafting and verification. However, the drafting latency still increases with context length. Although the common solution, Sliding Window Attention, could address this computational overhead, it may disc"
   }
  ]
 }
