@@ -1,6 +1,55 @@
 {
- "aggiornato": "2026-12-30T23:34:54+00:00",
+ "aggiornato": "2026-12-31T03:20:00+00:00",
  "paper": [
+  {
+   "titolo": "Micro-Dynamic Diffusion: Learning 4D Micro-Expression Dynamics via One-Step Conditional Denoising",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48139v1",
+   "id": "2612.48139v1",
+   "sommario": "The core challenge of 4D micro-expression recognition (4DMER) lies in modeling extremely subtle and brief facial dynamics. Conventional discriminative methods often lack explicit modeling of micro-expression (ME) intensity evolution and primarily rely on coarse-grained category s"
+  },
+  {
+   "titolo": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48131v1",
+   "id": "2612.48131v1",
+   "sommario": "Agents engaged in sustained interactions need to accurately recover dispersed and evolving facts from growing dialogue histories. Existing structured memory systems face two challenges: (1) how to construct memory cost-effectively while preserving fine-grained evidence; and (2) h"
+  },
+  {
+   "titolo": "S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48083v1",
+   "id": "2612.48083v1",
+   "sommario": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the task sequence grows. Brain-inspired short- and long-term content-addressable mem"
+  },
+  {
+   "titolo": "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48034v1",
+   "id": "2612.48034v1",
+   "sommario": "Quantizing the key-value (KV) cache to 4 bits substantially reduces memory traffic during large language model decoding. However, the resulting speedup depends on how the GPU distributes work across sequences. In large batches with mixed sequence lengths, existing attention kerne"
+  },
+  {
+   "titolo": "Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.48021v1",
+   "id": "2612.48021v1",
+   "sommario": "Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays. In prefill-decode (PD) disaggregated clusters with distributed DRAM and SSD key-value (KV) cache pools, routing and retention are coupled: routing determines where KV "
+  },
+  {
+   "titolo": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+   "data": "2026-12-30",
+   "url": "http://arxiv.org/abs/2612.47674v1",
+   "id": "2612.47674v1",
+   "sommario": "Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache poo"
+  },
+  {
+   "titolo": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+   "data": "2026-12-29",
+   "url": "http://arxiv.org/abs/2612.47240v1",
+   "id": "2612.47240v1",
+   "sommario": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoin"
+  },
   {
    "titolo": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
    "data": "2026-12-29",
@@ -11,8 +60,8 @@
   {
    "titolo": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
    "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.47059v1",
-   "id": "2612.47059v1",
+   "url": "http://arxiv.org/abs/2612.47059v2",
+   "id": "2612.47059v2",
    "sommario": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard lon"
   },
   {
@@ -35,55 +84,6 @@
    "url": "http://arxiv.org/abs/2612.46644v1",
    "id": "2612.46644v1",
    "sommario": "Parallel speculative decoding accelerates autoregressive generation through drafting and verification. However, the drafting latency still increases with context length. Although the common solution, Sliding Window Attention, could address this computational overhead, it may disc"
-  },
-  {
-   "titolo": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.46264v1",
-   "id": "2612.46264v1",
-   "sommario": "Grouped-query attention (GQA) decoding is the core computational stage of large language model (LLM) inference serving. Generating each token requires rescanning the growing key-value (KV) cache, placing high demands on memory bandwidth and matrix computation efficiency. Servers "
-  },
-  {
-   "titolo": "Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.46189v1",
-   "id": "2612.46189v1",
-   "sommario": "Sparse attention can accelerate autoregressive (AR) video diffusion. Existing methods face two challenges in long-form generation. First, identifying important key-value (KV) tiles remains difficult in a long rollout generation process, and selection errors can be accumulated as "
-  },
-  {
-   "titolo": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-   "data": "2026-12-29",
-   "url": "http://arxiv.org/abs/2612.45943v1",
-   "id": "2612.45943v1",
-   "sommario": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabl"
-  },
-  {
-   "titolo": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45583v1",
-   "id": "2612.45583v1",
-   "sommario": "Large language models (LLMs) are increasingly used in long-context applications, such as code understanding, document analysis, and agents. In long-context inference, the key-value (KV) cache becomes the bottleneck of both GPU memory and decoding speed. Existing optimizations for"
-  },
-  {
-   "titolo": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45573v1",
-   "id": "2612.45573v1",
-   "sommario": "KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task per"
-  },
-  {
-   "titolo": "Where Conversations Wait: Return-Aware KV Cache Placement for LLM Serving in LEO Networks",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45497v1",
-   "id": "2612.45497v1",
-   "sommario": "With limited ground gateway connectivity, low Earth orbit satellites could run large language models for users beyond terrestrial coverage. Follow-ups can reuse the key-value (KV) cache from earlier turns. After a satellite handover, a follow-up may reach one satellite while its "
-  },
-  {
-   "titolo": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-   "data": "2026-12-28",
-   "url": "http://arxiv.org/abs/2612.45354v1",
-   "id": "2612.45354v1",
-   "sommario": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window boun"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30T23:34:54+00:00",
- "aggiornato_it": "30 dicembre 2026",
+ "aggiornato": "2026-12-31T03:20:00+00:00",
+ "aggiornato_it": "31 dicembre 2026",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 364,
  "modelli": [
@@ -836,9 +836,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -3680,9 +3680,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -5750,9 +5750,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006"
    },
    "top_provider": {
     "max_completion_tokens": 393216
@@ -6125,9 +6125,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000013",
-    "completion": "0.00000059",
-    "input_cache_read": "0.000000002"
+    "prompt": "0.00000005",
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000024"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -10205,12 +10205,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000089908",
-    "completion": "0.00000179816",
-    "input_cache_read": "0.00000007448"
+    "prompt": "0.0000013",
+    "completion": "0.0000026",
+    "input_cache_read": "0.0000001"
    },
    "top_provider": {
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    },
    "supported_parameters": [
     "reasoning",
@@ -10677,9 +10677,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000087",
-    "completion": "0.000000146",
-    "input_cache_read": "0.000000044"
+    "prompt": "0.000000107",
+    "completion": "0.00000018",
+    "input_cache_read": "0.000000054"
    },
    "top_provider": {
     "max_completion_tokens": 16384
@@ -15464,11 +15464,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.0000001"
+    "prompt": "0.00000004",
+    "completion": "0.00000005",
+    "input_cache_read": "0.00000002"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 117964
    },
    "supported_parameters": [
     "structured_outputs"
