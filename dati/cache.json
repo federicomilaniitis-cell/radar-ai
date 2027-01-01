@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31T22:26:51+00:00",
- "aggiornato_it": "31 dicembre 2026",
+ "aggiornato": "2027-01-01T03:27:46+00:00",
+ "aggiornato_it": "1 gennaio 2027",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
  "totale": 362,
  "modelli": [
@@ -3679,9 +3679,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -10063,12 +10063,11 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000045",
-    "completion": "0.0000032",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.00000032",
+    "completion": "0.0000032"
    },
    "top_provider": {
-    "max_completion_tokens": 32768
+    "max_completion_tokens": 81920
    },
    "supported_parameters": [
     "reasoning",
@@ -10568,9 +10567,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.0000000455",
-    "completion": "0.000000221",
-    "input_cache_read": "0.00000002275"
+    "prompt": "0.000000032878",
+    "completion": "0.000000120553",
+    "input_cache_read": "0.000000009225"
    },
    "top_provider": {
     "max_completion_tokens": 235929
@@ -10676,9 +10675,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000059",
-    "completion": "0.000000098",
-    "input_cache_read": "0.000000029"
+    "prompt": "0.000000079",
+    "completion": "0.000000132",
+    "input_cache_read": "0.000000039"
    },
    "top_provider": {
     "max_completion_tokens": 16384
@@ -11085,6 +11084,7 @@
    "context_length": 400000,
    "description": "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks. It supports text and image inputs and is designed for low-latency...",
    "hugging_face_id": "",
+   "expiration_date": "2027-04-01",
    "architecture": {
     "input_modalities": [
      "file",
@@ -11606,11 +11606,11 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000026",
-    "completion": "0.0000026"
+    "prompt": "0.000000195",
+    "completion": "0.00000156"
    },
    "top_provider": {
-    "max_completion_tokens": 81920
+    "max_completion_tokens": 65536
    },
    "supported_parameters": [
     "reasoning",
@@ -11781,6 +11781,7 @@
    "context_length": 400000,
    "description": "GPT-5.3-Codex is OpenAI’s most advanced agentic coding model, combining the frontier software engineering performance of GPT-5.2-Codex with the broader reasoning and professional knowledge capabilities of GPT-5.2. It achieves state-of-the-art results...",
    "hugging_face_id": "",
+   "expiration_date": "2027-04-01",
    "architecture": {
     "input_modalities": [
      "text",
@@ -13257,6 +13258,7 @@
    "context_length": 400000,
    "description": "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5. It uses adaptive reasoning...",
    "hugging_face_id": "",
+   "expiration_date": "2027-04-01",
    "architecture": {
     "input_modalities": [
      "image",
@@ -15431,11 +15433,12 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.0000001"
+    "prompt": "0.00000004",
+    "completion": "0.00000005",
+    "input_cache_read": "0.00000002"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 117964
    },
    "supported_parameters": [
     "structured_outputs"
@@ -16474,11 +16477,12 @@
     "modality": "text->text"
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000004"
+    "prompt": "0.00000005",
+    "completion": "0.00000008",
+    "input_cache_read": "0.000000025"
    },
    "top_provider": {
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 117964
    },
    "supported_parameters": [
     "structured_outputs",

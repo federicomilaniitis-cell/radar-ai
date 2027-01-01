@@ -1,6 +1,48 @@
 {
- "aggiornato": "2026-12-31T22:26:51+00:00",
+ "aggiornato": "2027-01-01T03:27:46+00:00",
  "paper": [
+  {
+   "titolo": "Teaching LLMs to Know What They Don't Know Before They Try",
+   "data": "2026-12-31",
+   "url": "http://arxiv.org/abs/2612.50123v1",
+   "id": "2612.50123v1",
+   "sommario": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require costly repeated sampling or couple confidence estimation with answer generation, l"
+  },
+  {
+   "titolo": "Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?",
+   "data": "2026-12-31",
+   "url": "http://arxiv.org/abs/2612.50015v1",
+   "id": "2612.50015v1",
+   "sommario": "Large language models store the keys and values of past tokens in a KV cache, which can be compressed to 2 bits per stored number. Mixed-precision methods keep a few key channels at 4 bits, and an offline method chooses these channels once, from a calibration text. We ask whether"
+  },
+  {
+   "titolo": "OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization",
+   "data": "2026-12-31",
+   "url": "http://arxiv.org/abs/2612.50003v1",
+   "id": "2612.50003v1",
+   "sommario": "Quantizing the key-value (KV) cache to 2 bits saves memory in large language models (LLMs) but costs accuracy. We propose OARS-KV (Output-Aware Ranking with Query-Aware Static Allocation), a mixed-precision method that keeps a few key channels at 4 bits and fixes them offline in "
+  },
+  {
+   "titolo": "PassFlow: Serving Looped LMs One Pass at a Time",
+   "data": "2026-12-31",
+   "url": "http://arxiv.org/abs/2612.49994v1",
+   "id": "2612.49994v1",
+   "sommario": "Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating this parameter efficiency into efficient inference serving remains challenging. Although recurrent passes share weights, each pass ma"
+  },
+  {
+   "titolo": "Timetable: Serving LLM Agents with Efficiency Contexts",
+   "data": "2026-12-31",
+   "url": "http://arxiv.org/abs/2612.49771v1",
+   "id": "2612.49771v1",
+   "sommario": "LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between turns, actions leave idle KV caches in GPU memory while other sessions wait. This forces a hard trade-off between prefix hit rate and c"
+  },
+  {
+   "titolo": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+   "data": "2026-12-31",
+   "url": "http://arxiv.org/abs/2612.49614v1",
+   "id": "2612.49614v1",
+   "sommario": "Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it. We propose PanAgre"
+  },
   {
    "titolo": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
    "data": "2026-12-30",
@@ -42,48 +84,6 @@
    "url": "http://arxiv.org/abs/2612.48839v1",
    "id": "2612.48839v1",
    "sommario": "Serving engines now offer reproducible inference: a request and seed give the same output at any load. It matters most on long reasoning chains, where load alone moves a 4B model's AIME score in vLLM between 38 and 47 of 60, but it costs speed: there vLLM's and SGLang's reproduci"
-  },
-  {
-   "titolo": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48579v1",
-   "id": "2612.48579v1",
-   "sommario": "Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated rounding. We observe that recurrent state ene"
-  },
-  {
-   "titolo": "Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48564v1",
-   "id": "2612.48564v1",
-   "sommario": "Large language models (LLMs) have been demonstrated to solve many graph problems on small-scale inputs, yet accuracy drops rapidly as graphs grow. Existing LLM-based systems sidestep this barrier with external tools or multi-agent workflows, leaving open where reasoning fails ins"
-  },
-  {
-   "titolo": "PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48432v1",
-   "id": "2612.48432v1",
-   "sommario": "Transformer-based spatiotemporal forecasting models have demonstrated substantial potential for learning complex physical dynamics, yet their deployment remains constrained by the growing memory and computational costs of key-value (KV) caches during long-horizon autoregressive i"
-  },
-  {
-   "titolo": "Micro-Dynamic Diffusion: Learning 4D Micro-Expression Dynamics via One-Step Conditional Denoising",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48139v1",
-   "id": "2612.48139v1",
-   "sommario": "The core challenge of 4D micro-expression recognition (4DMER) lies in modeling extremely subtle and brief facial dynamics. Conventional discriminative methods often lack explicit modeling of micro-expression (ME) intensity evolution and primarily rely on coarse-grained category s"
-  },
-  {
-   "titolo": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48131v1",
-   "id": "2612.48131v1",
-   "sommario": "Agents engaged in sustained interactions need to accurately recover dispersed and evolving facts from growing dialogue histories. Existing structured memory systems face two challenges: (1) how to construct memory cost-effectively while preserving fine-grained evidence; and (2) h"
-  },
-  {
-   "titolo": "S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences",
-   "data": "2026-12-30",
-   "url": "http://arxiv.org/abs/2612.48083v1",
-   "id": "2612.48083v1",
-   "sommario": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the task sequence grows. Brain-inspired short- and long-term content-addressable mem"
   }
  ]
 }
