@@ -1,9 +1,36 @@
 {
- "aggiornato": "2027-01-01T13:21:28+00:00",
+ "aggiornato": "2027-01-01T22:30:25+00:00",
  "aggiornato_it": "1 gennaio 2027",
  "fonte": "OpenRouter (openrouter.ai/api/v1/models)",
- "totale": 362,
+ "totale": 363,
  "modelli": [
+  {
+   "id": "river/river-1-base",
+   "name": "River: River-1 Base",
+   "created": 1798811598,
+   "context_length": 1048576,
+   "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+   "hugging_face_id": "riverai-org/River-1-Base",
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "modality": "text->text"
+   },
+   "pricing": {
+    "prompt": "0.0000005",
+    "completion": "0.0000025",
+    "input_cache_read": "0.00000005"
+   },
+   "top_provider": {
+    "max_completion_tokens": 131072
+   },
+   "supported_parameters": [],
+   "ha_versione_gratuita": false
+  },
   {
    "id": "moonshotai/kimi-k3.2-flash",
    "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -600,9 +627,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000084",
-    "completion": "0.00000024",
-    "input_cache_read": "0.00000001"
+    "prompt": "0.000000168",
+    "completion": "0.00000048",
+    "input_cache_read": "0.00000002"
    },
    "top_provider": {
     "max_completion_tokens": 262144
@@ -660,9 +687,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.000000042",
-    "completion": "0.00000012",
-    "input_cache_read": "0.000000005"
+    "prompt": "0.000000084",
+    "completion": "0.00000024",
+    "input_cache_read": "0.00000001"
    },
    "top_provider": {
     "max_completion_tokens": 262144
@@ -3679,9 +3706,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075"
    },
    "top_provider": {
     "max_completion_tokens": 524288
@@ -6124,9 +6151,9 @@
     "modality": "text+image->text"
    },
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000024",
-    "input_cache_read": "0.000000024"
+    "prompt": "0.00000013",
+    "completion": "0.00000059",
+    "input_cache_read": "0.000000002"
    },
    "top_provider": {
     "max_completion_tokens": 943718
@@ -10567,9 +10594,9 @@
     "modality": "text+image+video->text"
    },
    "pricing": {
-    "prompt": "0.000000032878",
-    "completion": "0.000000120553",
-    "input_cache_read": "0.000000009225"
+    "prompt": "0.0000000455",
+    "completion": "0.000000221",
+    "input_cache_read": "0.00000002275"
    },
    "top_provider": {
     "max_completion_tokens": 235929
